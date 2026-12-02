@@ -1,0 +1,143 @@
+name: Generate RSS Directly to rss_list.txt
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_count:
+        description: "Jumlah RSS yang ingin dimasukkan ke rss_list.txt (default: 1000000)"
+        required: false
+        default: "1000000"
+      append_to_existing:
+        description: "Tambahkan ke rss_list.txt yang sudah ada? (true/false)"
+        required: false
+        default: "true"
+
+permissions:
+  contents: write
+
+jobs:
+  write-to-rss-list:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate RSS into rss_list.txt
+        env:
+          TARGET_COUNT: ${{ github.event.inputs.target_count || '1000000' }}
+          APPEND_MODE: ${{ github.event.inputs.append_to_existing || 'true' }}
+        run: |
+          python - << 'EOF'
+          import os
+          import re
+          import itertools
+          from urllib.parse import quote_plus
+
+          RSS_FILE = "rss_list.txt"
+          TARGET = int(os.environ.get("TARGET_COUNT", "1000000"))
+          APPEND = os.environ.get("APPEND_MODE", "true").lower() == "true"
+
+          base_words = [
+              "ai", "tech", "crypto", "finance", "stock", "market", "health", "fitness",
+              "news", "world", "business", "startup", "cloud", "security", "cyber", "gaming",
+              "sports", "football", "soccer", "auto", "car", "ev", "energy", "climate",
+              "science", "space", "travel", "food", "recipe", "movie", "music", "design",
+              "marketing", "seo", "ecommerce", "law", "property", "education", "jobs", "career",
+              "apple", "google", "microsoft", "amazon", "meta", "nvidia", "tesla", "openai",
+              "linux", "python", "data", "analytics", "banking", "insurance", "retail", "media"
+          ]
+
+          modifiers = [
+              "latest", "update", "guide", "review", "analysis", "trend", "report", "alert",
+              "tips", "how to", "best", "top", "pro", "live", "daily", "weekly", "global",
+              "future", "smart", "fast", "new", "2026", "insights"
+          ]
+
+          locales = [
+              ("en-US", "US", "US:en"),
+              ("en-GB", "GB", "GB:en"),
+              ("en-CA", "CA", "CA:en"),
+              ("en-AU", "AU", "AU:en"),
+              ("id-ID", "ID", "ID:id"),
+          ]
+
+          def slug_sub(s):
+              return re.sub(r"[^a-zA-Z0-9]", "", s.lower())[:20] or "news"
+
+          phrases = []
+          if os.path.exists("keywords.txt"):
+              with open("keywords.txt", "r", encoding="utf-8-sig") as f:
+                  for line in f:
+                      k = line.strip()
+                      if k and not k.startswith("#"):
+                          phrases.append(k)
+
+          for w, m in itertools.product(base_words, modifiers):
+              phrases.append(f"{w} {m}")
+
+          for w1, w2 in itertools.product(base_words, base_words):
+              if w1 != w2:
+                  phrases.append(f"{w1} {w2}")
+                  if len(phrases) >= 220000:
+                      break
+              if len(phrases) >= 220000:
+                  break
+
+          def generate_urls():
+              for q in phrases:
+                  enc = quote_plus(q)
+                  for hl, gl, ceid in locales:
+                      yield f"https://news.google.com/rss/search?q={enc}&hl={hl}&gl={gl}&ceid={ceid}"
+                  yield f"https://www.bing.com/news/search?q={enc}&format=rss"
+                  yield f"https://www.reddit.com/search.rss?q={enc}&sort=new"
+                  yield f"https://www.reddit.com/r/{slug_sub(q)}/.rss"
+
+          seen = set()
+          if APPEND and os.path.exists(RSS_FILE):
+              with open(RSS_FILE, "r", encoding="utf-8-sig") as f:
+                  for line in f:
+                      u = line.strip()
+                      if u and not u.startswith("#"):
+                          seen.add(u)
+
+          mode = "a" if APPEND else "w"
+          added = 0
+          buf = []
+          with open(RSS_FILE, mode, encoding="utf-8") as out:
+              for u in generate_urls():
+                  if added >= TARGET:
+                      break
+                  if u in seen:
+                      continue
+                  seen.add(u)
+                  buf.append(u)
+                  added += 1
+                  if len(buf) >= 10000:
+                      out.write("\n".join(buf) + "\n")
+                      buf.clear()
+              if buf:
+                  out.write("\n".join(buf) + "\n")
+
+          print(f"[✓] Berhasil menulis {added} RSS baru ke {RSS_FILE} (Total unik: {len(seen)})")
+          EOF
+
+      - name: Commit rss_list.txt
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add rss_list.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "📡 Add generated RSS URLs to rss_list.txt"
+            git fetch origin main
+            git reset --soft origin/main
+            git add rss_list.txt
+            git commit -m "📡 Add generated RSS URLs to rss_list.txt"
+            git push origin main
+          fi
