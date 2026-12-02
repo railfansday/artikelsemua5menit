@@ -34953,3 +34953,4 @@ https://news.google.com/rss/search?q=media+retail&hl=id-ID&gl=ID&ceid=ID:id
 https://www.bing.com/news/search?q=media+retail&format=rss
 https://www.reddit.com/search.rss?q=media+retail&sort=new
 https://www.reddit.com/r/mediaretail/.rss
+https://www.bing.com/news/search?q=cybersecurity&format=rss&brdr=1
