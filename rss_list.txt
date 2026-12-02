@@ -8,3 +8,4 @@ https://news.google.com/rss/search?q=artificial+intelligence&hl=en-US&gl=US&ceid
 https://news.google.com/rss/search?q=cybersecurity&hl=en-US&gl=US&ceid=US:en
 https://news.google.com/rss/search?q=cloud+computing&hl=en-US&gl=US&ceid=US:en
 https://news.google.com/rss/search?q=electric+vehicles&hl=en-US&gl=US&ceid=US:en
+https://www.bing.com/news/search?q=artificial+intelligence&format=rss&brdr=1
