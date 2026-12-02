@@ -1,0 +1,214 @@
+name: Find & Validate RSS Feeds
+
+on:
+  push:
+    branches:
+      - main
+  schedule:
+    - cron: "0 */6 * * *" # Jalan otomatis setiap 6 jam
+  workflow_dispatch:
+    inputs:
+      queries:
+        description: "Kata kunci / topik (pisahkan dengan koma)"
+        required: false
+        default: "artificial intelligence, cybersecurity, electric vehicles, cloud computing"
+      domains:
+        description: "Domain/URL target untuk auto-discover RSS (pisahkan dengan koma)"
+        required: false
+        default: "https://techcrunch.com, https://www.theverge.com"
+      max_feeds:
+        description: "Batas maksimal RSS valid baru per run"
+        required: false
+        default: "80"
+
+permissions:
+  contents: write
+
+jobs:
+  find-rss:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests feedparser beautifulsoup4
+
+      - name: Search, Discover & Validate RSS Feeds
+        env:
+          RAW_QUERIES: ${{ github.event.inputs.queries || 'artificial intelligence, cybersecurity, electric vehicles, cloud computing' }}
+          RAW_DOMAINS: ${{ github.event.inputs.domains || 'https://techcrunch.com, https://www.theverge.com' }}
+          MAX_FEEDS: ${{ github.event.inputs.max_feeds || '80' }}
+        run: |
+          python - << 'EOF'
+          import os
+          import re
+          import time
+          from urllib.parse import quote_plus, urljoin, urlparse
+          from concurrent.futures import ThreadPoolExecutor, as_completed
+
+          import requests
+          import feedparser
+          from bs4 import BeautifulSoup
+
+          RSS_FILE = "rss_list.txt"
+          KEYWORDS_FILE = "keywords.txt"
+          MAX_FEEDS = int(os.environ.get("MAX_FEEDS", "80"))
+          HEADERS = {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+          }
+
+          def load_existing_feeds(path=RSS_FILE):
+              feeds = []
+              seen = set()
+              if os.path.exists(path):
+                  with open(path, "r", encoding="utf-8-sig") as f:
+                      for line in f:
+                          u = line.strip()
+                          if u and not u.startswith("#") and u not in seen:
+                              seen.add(u)
+                              feeds.append(u)
+              return feeds, seen
+
+          def collect_queries():
+              queries = []
+              raw_q = os.environ.get("RAW_QUERIES", "")
+              for part in re.split(r"[,\n]+", raw_q):
+                  q = part.strip()
+                  if q and q not in queries:
+                      queries.append(q)
+
+              # Ambil juga dari keywords.txt jika tersedia (maks 25 keyword per run agar cepat)
+              if os.path.exists(KEYWORDS_FILE):
+                  with open(KEYWORDS_FILE, "r", encoding="utf-8-sig") as f:
+                      for line in f:
+                          kw = line.strip()
+                          if kw and not kw.startswith("#") and kw not in queries:
+                              queries.append(kw)
+                          if len(queries) >= 25:
+                              break
+              return queries
+
+          def collect_domains():
+              domains = []
+              raw_d = os.environ.get("RAW_DOMAINS", "")
+              for part in re.split(r"[,\n]+", raw_d):
+                  d = part.strip()
+                  if not d:
+                      continue
+                  if not d.startswith(("http://", "https://")):
+                      d = "https://" + d
+                  if d not in domains:
+                      domains.append(d)
+              return domains
+
+          def generate_candidate_feeds(queries, domains):
+              candidates = []
+              for q in queries:
+                  enc = quote_plus(q)
+                  candidates.extend([
+                      f"https://news.google.com/rss/search?q={enc}&hl=en-US&gl=US&ceid=US:en",
+                      f"https://www.bing.com/news/search?q={enc}&format=rss",
+                      f"https://www.reddit.com/search.rss?q={enc}&sort=new",
+                  ])
+
+              common_paths = ["/feed", "/feed/", "/rss", "/rss.xml", "/feed.xml", "/atom.xml", "/feeds/posts/default?alt=rss"]
+              for dom in domains:
+                  for p in common_paths:
+                      candidates.append(urljoin(dom.rstrip("/") + "/", p.lstrip("/")))
+                  try:
+                      resp = requests.get(dom, headers=HEADERS, timeout=10)
+                      if resp.status_code == 200 and resp.text:
+                          soup = BeautifulSoup(resp.text, "html.parser")
+                          for link in soup.find_all("link", rel=True):
+                              rels = [r.lower() for r in (link.get("rel") or [])]
+                              ftype = (link.get("type") or "").lower()
+                              href = link.get("href")
+                              if href and ("alternate" in rels) and ("rss" in ftype or "atom" in ftype or "xml" in ftype):
+                                  candidates.append(urljoin(dom, href.strip()))
+                  except Exception:
+                      pass
+
+              # Deduplikasi kandidat sambil menjaga urutan
+              unique_cands = []
+              seen_c = set()
+              for c in candidates:
+                  parsed = urlparse(c)
+                  if parsed.scheme in ("http", "https") and parsed.netloc and c not in seen_c:
+                      seen_c.add(c)
+                      unique_cands.append(c)
+              return unique_cands
+
+          def validate_feed(url):
+              try:
+                  resp = requests.get(url, headers=HEADERS, timeout=10, allow_redirects=True)
+                  if resp.status_code != 200 or not resp.content:
+                      return None
+                  parsed = feedparser.parse(resp.content)
+                  entries = getattr(parsed, "entries", None) or []
+                  if len(entries) > 0:
+                      return resp.url
+              except Exception:
+                  return None
+              return None
+
+          existing_feeds, seen_feeds = load_existing_feeds(RSS_FILE)
+          queries = collect_queries()
+          domains = collect_domains()
+          candidates = generate_candidate_feeds(queries, domains)
+
+          print(f"[*] RSS eksisting : {len(existing_feeds)}")
+          print(f"[*] Topik/Keyword : {len(queries)} | Domain target: {len(domains)}")
+          print(f"[*] Kandidat feed : {len(candidates)} (target baru maks: {MAX_FEEDS})")
+
+          newly_added = []
+          with ThreadPoolExecutor(max_workers=12) as pool:
+              futures = [pool.submit(validate_feed, u) for u in candidates]
+              for fut in as_completed(futures):
+                  valid_url = fut.result()
+                  if valid_url and valid_url not in seen_feeds:
+                      seen_feeds.add(valid_url)
+                      newly_added.append(valid_url)
+                      print(f"[+] Valid RSS: {valid_url}")
+                      if len(newly_added) >= MAX_FEEDS:
+                          break
+
+          if newly_added:
+              all_feeds = existing_feeds + newly_added
+              with open(RSS_FILE, "w", encoding="utf-8") as f:
+                  f.write("\n".join(all_feeds) + "\n")
+
+          print(f"[✓] Selesai. Feed baru ditambahkan: {len(newly_added)} | Total RSS: {len(existing_feeds) + len(newly_added)}")
+
+          summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+          if summary_path:
+              with open(summary_path, "a", encoding="utf-8") as sf:
+                  sf.write("### RSS Finder Summary\n")
+                  sf.write(f"- **Feed baru valid**: {len(newly_added)}\n")
+                  sf.write(f"- **Total RSS di `{RSS_FILE}`**: {len(existing_feeds) + len(newly_added)}\n")
+                  for u in newly_added[:20]:
+                      sf.write(f"- `{u}`\n")
+          EOF
+
+      - name: Commit Updated rss_list.txt
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add rss_list.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "📡 Update rss_list.txt with newly discovered feeds"
+            git fetch origin main
+            git reset --soft origin/main
+            git add rss_list.txt
+            git commit -m "📡 Update rss_list.txt with newly discovered feeds"
+            git push origin main
+          fi
