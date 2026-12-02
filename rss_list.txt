@@ -1,0 +1,10 @@
+https://techcrunch.com/feed/
+https://www.bing.com/news/search?q=electric+vehicles&format=rss
+https://www.bing.com/news/search?q=cybersecurity&format=rss
+https://www.bing.com/news/search?q=artificial+intelligence&format=rss
+https://www.bing.com/news/search?q=cloud+computing&format=rss
+https://www.theverge.com/rss/index.xml
+https://news.google.com/rss/search?q=artificial+intelligence&hl=en-US&gl=US&ceid=US:en
+https://news.google.com/rss/search?q=cybersecurity&hl=en-US&gl=US&ceid=US:en
+https://news.google.com/rss/search?q=cloud+computing&hl=en-US&gl=US&ceid=US:en
+https://news.google.com/rss/search?q=electric+vehicles&hl=en-US&gl=US&ceid=US:en
