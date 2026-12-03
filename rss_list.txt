@@ -34954,3 +34954,4 @@ https://www.bing.com/news/search?q=media+retail&format=rss
 https://www.reddit.com/search.rss?q=media+retail&sort=new
 https://www.reddit.com/r/mediaretail/.rss
 https://www.bing.com/news/search?q=cybersecurity&format=rss&brdr=1
+https://www.bing.com/news/search?q=electric+vehicles&format=rss&brdr=1
