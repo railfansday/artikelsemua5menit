@@ -1,0 +1,185 @@
+name: Generate RSS Directly to rss_list.txt
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_count:
+        description: "Jumlah RSS baru yang ingin dimasukkan ke rss_list.txt (default: 1000000)"
+        required: false
+        default: "1000000"
+      append_to_existing:
+        description: "Tambahkan ke rss_list.txt yang sudah ada? (true/false)"
+        required: false
+        default: "true"
+
+permissions:
+  contents: write
+
+jobs:
+  write-to-rss-list:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate RSS into rss_list.txt
+        env:
+          TARGET_COUNT: ${{ github.event.inputs.target_count || '1000000' }}
+          APPEND_MODE: ${{ github.event.inputs.append_to_existing || 'true' }}
+        run: |
+          python - << 'EOF'
+          import os
+          import re
+          import json
+          import itertools
+          from urllib.parse import quote_plus
+
+          RSS_FILE = "rss_list.txt"
+          STATE_FILE = "rss_gen_state.json"
+          TARGET = max(1, int(os.environ.get("TARGET_COUNT", "1000000")))
+          APPEND = os.environ.get("APPEND_MODE", "true").lower() == "true"
+
+          base_words = [
+              "ai", "tech", "crypto", "finance", "stock", "market", "health", "fitness",
+              "news", "world", "business", "startup", "cloud", "security", "cyber", "gaming",
+              "sports", "football", "soccer", "auto", "car", "ev", "energy", "climate",
+              "science", "space", "travel", "food", "recipe", "movie", "music", "design",
+              "marketing", "seo", "ecommerce", "law", "property", "education", "jobs", "career",
+              "apple", "google", "microsoft", "amazon", "meta", "nvidia", "tesla", "openai",
+              "linux", "python", "data", "analytics", "banking", "insurance", "retail", "media",
+              "hardware", "semiconductor", "robotics", "biotech", "fintech", "saas", "economy",
+              "software", "android", "ios", "windows", "mac", "laptop", "smartphone", "camera",
+              "battery", "solar", "nuclear", "aviation", "railway", "logistics", "supply chain",
+              "real estate", "mortgage", "tax", "inflation", "interest rate", "gold", "oil",
+              "agriculture", "farming", "nutrition", "mental health", "medicine", "vaccine",
+              "university", "research", "quantum", "blockchain", "defi", "web3", "database",
+              "devops", "kubernetes", "docker", "cybersecurity", "privacy", "regulation",
+              "streaming", "podcast", "books", "photography", "architecture", "interior",
+              "fashion", "luxury", "automotive", "motorcycle", "electric vehicle", "autonomous"
+          ]
+
+          modifiers = [
+              "guide", "review", "analysis", "report", "in depth", "explained",
+              "case study", "tutorial", "comparison", "overview", "trends", "forecast",
+              "research", "strategy", "deep dive", "lessons", "best practices", "2026",
+              "benchmark", "architecture", "roadmap", "impact", "outlook", "breakdown",
+              "handbook", "whitepaper", "insights", "perspectives", "future", "evolution",
+              "challenges", "opportunities", "regulation", "policy", "statistics", "data",
+              "study", "survey", "findings", "history", "timeline", "fundamentals"
+          ]
+
+          locales = [
+              ("en-US", "US", "US:en"),
+              ("en-GB", "GB", "GB:en"),
+              ("en-CA", "CA", "CA:en"),
+              ("en-AU", "AU", "AU:en"),
+              ("en-IN", "IN", "IN:en"),
+              ("en-SG", "SG", "SG:en"),
+              ("id-ID", "ID", "ID:id"),
+          ]
+
+          def slug_sub(s):
+              return re.sub(r"[^a-zA-Z0-9]", "", s.lower())[:20] or "news"
+
+          seen = set()
+          if APPEND and os.path.exists(RSS_FILE):
+              with open(RSS_FILE, "r", encoding="utf-8-sig") as f:
+                  for line in f:
+                      u = line.strip()
+                      if u and not u.startswith("#"):
+                          seen.add(u)
+
+          state = {"phrase_offset": 0}
+          if APPEND and os.path.exists(STATE_FILE):
+              try:
+                  with open(STATE_FILE, "r", encoding="utf-8") as f:
+                      state = json.load(f)
+              except Exception:
+                  state = {"phrase_offset": 0}
+
+          all_phrases = []
+          if os.path.exists("keywords.txt"):
+              with open("keywords.txt", "r", encoding="utf-8-sig") as f:
+                  for line in f:
+                      k = line.strip()
+                      if k and not k.startswith("#"):
+                          all_phrases.append(k)
+
+          for w, m in itertools.product(base_words, modifiers):
+              all_phrases.append(f"{w} {m}")
+
+          for w1, w2 in itertools.product(base_words, base_words):
+              if w1 != w2:
+                  all_phrases.append(f"{w1} {w2}")
+
+          for w, m in itertools.product(base_words, modifiers):
+              all_phrases.append(f"{m} {w}")
+
+          for w1, w2, m in itertools.product(base_words[:45], base_words[:45], modifiers[:20]):
+              if w1 != w2:
+                  all_phrases.append(f"{w1} {w2} {m}")
+
+          all_phrases = list(dict.fromkeys(all_phrases))
+          total_phrases = len(all_phrases)
+          offset = int(state.get("phrase_offset", 0)) % max(1, total_phrases)
+          rotated_phrases = all_phrases[offset:] + all_phrases[:offset]
+
+          def generate_urls(phrases_list):
+              for q in phrases_list:
+                  enc = quote_plus(q)
+                  for hl, gl, ceid in locales:
+                      yield f"https://news.google.com/rss/search?q={enc}&hl={hl}&gl={gl}&ceid={ceid}"
+                  yield f"https://www.bing.com/news/search?q={enc}&format=rss"
+                  yield f"https://www.reddit.com/search.rss?q={enc}&sort=new"
+                  sub = slug_sub(q)
+                  if len(sub) >= 3:
+                      yield f"https://www.reddit.com/r/{sub}/.rss"
+
+          mode = "a" if APPEND else "w"
+          added = 0
+          consumed_phrases = 0
+          buf = []
+
+          with open(RSS_FILE, mode, encoding="utf-8") as out:
+              for q in rotated_phrases:
+                  consumed_phrases += 1
+                  for u in generate_urls([q]):
+                      if added >= TARGET:
+                          break
+                      if u in seen:
+                          continue
+                      seen.add(u)
+                      buf.append(u)
+                      added += 1
+                      if len(buf) >= 10000:
+                          out.write("\n".join(buf) + "\n")
+                          buf.clear()
+                  if added >= TARGET:
+                      break
+              if buf:
+                  out.write("\n".join(buf) + "\n")
+
+          new_offset = (offset + consumed_phrases) % max(1, total_phrases)
+          with open(STATE_FILE, "w", encoding="utf-8") as f:
+              json.dump({"phrase_offset": new_offset, "total_phrases": total_phrases}, f, indent=2)
+
+          print(f"[✓] Berhasil menulis {added} RSS baru ke {RSS_FILE} (Total unik: {len(seen)}, offset: {new_offset}/{total_phrases})")
+          EOF
+
+      - name: Commit rss_list.txt
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add rss_list.txt rss_gen_state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "📡 Add generated RSS URLs to rss_list.txt"
+            git pull --rebase origin main
+            git push origin main
+          fi
