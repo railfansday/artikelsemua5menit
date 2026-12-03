@@ -57467,3 +57467,4 @@ https://news.google.com/rss/search?q=2026+economy&hl=id-ID&gl=ID&ceid=ID:id
 https://www.bing.com/news/search?q=2026+economy&format=rss
 https://www.reddit.com/search.rss?q=2026+economy&sort=new
 https://www.reddit.com/r/2026economy/.rss
+https://www.bing.com/news/search?q=cloud+computing&format=rss&brdr=1
