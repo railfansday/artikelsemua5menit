@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industry News: Ask the Automation Pros: What Are Some Automation System Commissioning Best Practices?</title>
+    <meta name="description" content="The following discussion is part of an ongoing column called Ask the Automation Pros, authored by Greg McMillan, 2010 ISA Life Achievement Award recipient,">
+    <meta name="keywords" content="industry, automation, pros, some, system, commissioning">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-ask-the-automation-pros-what-are-some-automation-sy-537.html">
+    <meta property="og:title" content="Industry News: Ask the Automation Pros: What Are Some Automation System Commissioning Best Practices?">
+    <meta property="og:description" content="The following discussion is part of an ongoing column called Ask the Automation Pros, authored by Greg McMillan, 2010 ISA Life Achievement Award recipient,">
+    <meta property="og:image" content="https://www.automation.com/documents/33881/8699093/Ask-the-Pros-What-are+Some-Automation-System-Commissiong_AdobeStock_329667135_1518x950.jpg/67cde2c0-3230-8020-1cd8-a81c45990bb4?version=1.0&t=1795978912170&download=true">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-ask-the-automation-pros-what-are-some-automation-sy-537.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Industry News: Ask the Automation Pros: What Are Some Automation System Commissioning Best Practices?", "image": ["https://www.automation.com/documents/33881/8699093/Ask-the-Pros-What-are+Some-Automation-System-Commissiong_AdobeStock_329667135_1518x950.jpg/67cde2c0-3230-8020-1cd8-a81c45990bb4?version=1.0&t=1795978912170&download=true"], "datePublished": "2026-11-28T16:00:00", "dateModified": "2026-12-03T22:39:01.705314", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-ask-the-automation-pros-what-are-some-automation-sy-537.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua5menit/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Industry News: Ask the Automation Pros: What Are Some Automation System Commissioning Best Practices?", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-ask-the-automation-pros-what-are-some-automation-sy-537.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Industry News: Ask the Automation Pros: What Are Some Automation System Commissi?", "acceptedAnswer": {"@type": "Answer", "text": "The following discussion is part of an ongoing column called Ask the Automation Pros, authored by Greg McMillan, 2010 ISA Life Achievement Award recipient, industry consultant and author of numerous process control books and articles. Submit your questions to [email protected] with “Ask the Automati"}}, {"@type": "Question", "name": "What are the key details about Industry News: Ask the Automation Pros: What Are Some Automation System Commissi?", "acceptedAnswer": {"@type": "Answer", "text": "I’ve been working on a challenging commissioning project over the past few months and would be interested in gathering insights from the Automation Pros community on best practices, lessons learned, and tips for successful commissioning. In particular, please address topics such as sign-offs, team r"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-11-28T16:00:00">
+    <meta property="article:modified_time" content="2026-12-03T22:39:01.705314">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Industry News: Ask the Automation Pros: What Are Some Automation System Commissioning Best Practices?">
+    <meta name="twitter:description" content="The following discussion is part of an ongoing column called Ask the Automation Pros, authored by Greg McMillan, 2010 ISA Life Achievement Award recipient,">
+    <meta name="twitter:image" content="https://www.automation.com/documents/33881/8699093/Ask-the-Pros-What-are+Some-Automation-System-Commissiong_AdobeStock_329667135_1518x950.jpg/67cde2c0-3230-8020-1cd8-a81c45990bb4?version=1.0&t=1795978912170&download=true">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Industry News: Ask the Automation Pros: What Are Some Automation System Commissioning Best Practices?</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 28 Nov 2026 &bull; ⏱️ 16 min read (3241 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Industry News: Ask the Automation Pros: What Are Some Automation System Commissioning Best Practices?%20https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-ask-the-automation-pros-what-are-some-automation-sy-537.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Industry News: Ask the Automation Pros: What Are Some Automation System Commissioning Best Practices?&url=https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-ask-the-automation-pros-what-are-some-automation-sy-537.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>The following discussion is part of an ongoing column called Ask the Automation Pros, authored by Greg McMillan, 2010 ISA Life Achievement Award recipient, industry consultant and author of numerous process control books and articles.</li><li style='margin-bottom:6px;'>I’ve been working on a challenging commissioning project over the past few months and would be interested in gathering insights from the Automation Pros community on best practices, lessons learned, and tips for successful commissioning.</li><li style='margin-bottom:6px;'>Three factors determine the successful (no surprises) commissioning of a plant and/or control system (in fact, I did a joint presentation on this very subject last month at the Texas A&M Instrumentation & Automation Symposium):.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-537"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-537"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-537"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Industry News: Ask the Automation Pros: What Are Some Automation System Commissioning Best Practices?" loading="lazy" src="https://www.automation.com/documents/33881/8699093/Ask-the-Pros-What-are+Some-Automation-System-Commissiong_AdobeStock_329667135_1518x950.jpg/67cde2c0-3230-8020-1cd8-a81c45990bb4?version=1.0&amp;t=1795978912170&amp;download=true" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-537">The following discussion is part of an ongoing column called Ask the Automation Pros, authored by Greg McMillan, 2010 ISA Life Achievement Award recipient, industry consultant and author of numerous process control books and articles. Submit your questions to [email protected] with “Ask the Automation Pros” in the subject line. Browse previous questions and answers here. Past Q&amp;A videos are also available on the ISA YouTube channel; you can view the playlist here.</p>
+<p>I’ve been working on a challenging commissioning project over the past few months and would be interested in gathering insights from the Automation Pros community on best practices, lessons learned, and tips for successful commissioning. In particular, please address topics such as sign-offs, team responsibilities, documentation, interlocking, and sequencing testing.</p>
+<p>Three factors determine the successful (no surprises) commissioning of a plant and/or control system (in fact, I did a joint presentation on this very subject last month at the Texas A&amp;M Instrumentation &amp; Automation Symposium):.</p>
+<p>Industry observers note that all hyperbole aside, the necessity of usable documentation can’t be overstated. So much of what passes for documentation these days is comparable to “quality intends” that no one (except auditors) will ever read. Therefore, the documentation that is created for the project must be designed for everyday use by operations, maintenance, and engineering after the plant is commissioned and turned over to the client. In terms of functional checkouts, documentation should be thoroughly tested during factory acceptance testing (FAT). Complex applications (i.e., safety instrumented systems (SISs), sequence controls, interlocks, etc.) require more detailed documentation and testing before going to the site; if these tasks are not completed, you’re setting yourself up for a lot of trouble on site.</p>
+<p>FAT documentation can vary based on the nature of the loops: simple indicators and control loops should have a minimum of instrument range and engineering units, input characterization (linear, square root, etc.), loop description, alarm limits and priorities, and control action and preliminary tuning constants (where applicable). “Complex” applications require more exposition, usually as a control narrative document, cause and effect diagram, or in another form. Format and information content can vary depending on the nature of the application, but (again, under the auspices of “usable”) they should be written for use by the client once care, custody, and control of the plant is turned over to them.</p>
+<p>Team composition, while ostensibly the same regardless of project size or complexity, should be appropriate to the scope; team size is also based on the overall scope and scale of the project (i.e., a larger scope requires more and/or larger teams). Typically, engineering and operations are the main groups from the client, but instrumentation and electrical (I&amp;E) maintenance should be involved during, if not before, FAT: after all, they will be responsible for post-commissioning maintenance, so they should have some say in the design.</p>
+<p>In a recent development, as should be evident, FAT is the singularly most important aspect of any automation system project: everything is visually and functionally confirmed to conform to the client’s requirements. The format of the acceptance documentation can vary depending on the overall scope and scale of the project, but the operative phrase should be “keep it simple.” I’ve seen some projects classify document “quality” based on the weight of the paper used to print it. (Lawyers must’ve been involved in their creation.).</p>
+<p>Recent findings suggest that at a site, the most significant factor I’ve noticed that affects smooth commissioning is the folder organization for loops: there is one for every indicator loop and one for every control loop. At a minimum, these folders should include the following:.</p>
+<p>A sign-off sheet indicating results of scale testing (i.e., 25%, 50%, 75%, and 100%).</p>
+<p>Recent findings suggest that these loop folders can then provide the basis for ongoing maintenance records. While there is an obscene fascination with electronic files and documentation these days, good old-fashioned hard copy is far easier for a technician to grab at a 3:00 a.m. or weekend call-out.</p>
+<p>Building on Michael’s contribution, here is what that weekend call-out looks like without a loop folder. Shortly after I moved into pulp and paper as an instrumentation and control engineer, I was on a weekend shift supporting the integrated pulp plant and paper machines when the newly commissioned paper machine shut down. I was called in, and four hours later we traced the problem to a defective limit switch. When I was asked why it took so long, I answered that there was no documentation whatsoever on either the programmable logic controller (PLC) program or the equipment.</p>
+<p>Recent findings suggest that I later learned that the instrumentation and controls (I&amp;C) engineer in charge of the project had been asked to cut costs, and documentation appeared to be too expensive. As I have seen before, what was supposed to be a saving in capital expenditure (CapEx) became a cost to operational expenditure (OpEx). A contract was eventually awarded to a consulting company to produce the documentation that should have come with the project.</p>
+<p>As a veteran of countless commissioning teams, I can offer a few ideas that have proven to be very useful on large project commissioning efforts:.</p>
+<p>Originally, the list was for me because I was latest and might forget something. Later I found out that everyone was using it because it ensured a complete and consistent loop check and served as a commissioning document. Here are a few additional best practices that we implemented:.</p>
+<p>Having started numerous facilities in a validated pharma environment, I am going to agree with all of the above and add a little more.</p>
+<p>According to recent reports, start early—while construction is still ongoing. The easiest commissioning projects I ever had started with what we called the quality assurance (QA) mechanics: two people, a senior site pipefitter and a senior site instrument mechanic, who went out on the project with P&amp;IDs and wiring drawings, following up with the construction as it was ongoing. They checked the proper placement of the instruments in the line, not just for flow arrows and tags, but also to determine whether the maintenance person could reach the instrument to do their job later. The instrument person checked all the wire numbers, terminations, panel markings, locations, and many other things. Their master set of highlighted and red-lined drawings was the first part of the validation package. When the loop check was actually performed, the same instrument mechanic would be the field person (or one of them; I could easily sit on the console and drive two or three field teams) to go to each instrument and either force the signal into the system or watch the device when I did an output from the system. At this point, I had the instrument commissioning sheets derived from the instrument database to complete with the results of both the as-found and as-left for all the devices.</p>
+<p>According to recent reports, note: The software in the control system needs to be at least as far through the FAT as to check that the correct input and output show properly on the primary graphic. Loop check is the check of the full loop: outputs driven from the console and the correct response inputs from the field. Simply driving an output or input as far as the input/output (I/O) panel is not good enough.</p>
+<p>After completing these steps, plus the detailed software FAT with all the sequences and failures tested, the next step of your commissioning, your “water batching” (or whatever you use to do the testing), is usually pretty easy.</p>
+<p>Lucinda Weaver provided extensive details and guidance in the following Control Talk columns on how to achieve the best documentation for automation projects that is essential not only for design but for commissioning, maintenance, and continuous improvement.</p>
+<p>Lucinda also provided knowledge on how to best deal with packaged equipment in the following Control Talk Column.</p>
+<p>According to recent reports, I have experienced many situations where the packaged equipment supplier is using the cheapest automation system. You must be involved from the beginning and ensure that the supplier uses the transmitters and control valves that you have determined to be best for interfacing with your automation system controllers. I recommend doing FAT before it is shipped.</p>
+<p>Industry observers note that I have seen so many control valve, variable-frequency drive (VFD), measurement, configuration, and tuning problems that can mess up commissioning systems. I advocate knowing the watch-outs and rules of thumb at the end of each tip in 101 Tips for a Successful Automation Career (ISA) and the best practices at the end of each subsection in the Process/Industrial Instruments and Control Handbook, Sixth Edition (McGraw Hill), and paying particular attention to:.</p>
+<p>Sources indicate that commissioning, system performance, and safety could be much better if documentation included the accuracy and rangeability of measurements and the resolution, lost motion, and rangeability of control valves that take into account the installation and process conditions. Note that the lowest controllable flow in valve rangeability is set by the resolution and lost motion near the closed position of the installed flow characteristic, whereas the literature often says the lowest flow is where there is a specified deviation of actual valve flow characteristic seen in installation from the theoretical inherent flow characteristic in the literature.</p>
+<p>The successful commissioning of an automation system is almost entirely dependent on preparation. Unfortunately, activities that might be described as “preparation” are often undervalued and the target of cost-cutting measures and/or measures to advance commissioning. It should be understood that not being properly prepared for commissioning can lead to delays in commissioning or operating losses, and in extreme cases, a cascading outage and equipment damage.</p>
+<p id="sec-mid-537">Below is a list of the resources and activities that, for me, have proven to be the “gold standard” for success in commissioning.</p>
+<p>The control narrative is the reference for the design of the control systems, a resource for control system testing and commissioning, and a permanent record of the intended functionality of the control system.</p>
+<p>The control narrative describes the process control philosophy, and for each loop, special provisions to aid start-up, interlocks, alarms, overrides, discrete control, and interfaces to specialty control systems.</p>
+<p>The control narrative and functional logic diagrams should be used as reference documents for the tests, and they, together with the procedure and recorded results, form the record of compliance with the design intent.</p>
+<p>It has been revealed that loop diagrams document I/O for regulatory and discrete control, and inputs (analog and discrete) for indication and alarm. The alarm lists serve to record the process alarms and should include physical input references, controller internal references, and display references.</p>
+<p>Functional logic diagrams should form the reference document for the design, configuration, and testing of the control system, and serve as the resource describing the intended functionality of the control system. While control system configuration is typically self-documenting and function block status can be viewed in real time during testing (an asset for troubleshooting), the functional logic diagram, as the acknowledged record of intent, provides the reference for testing and a means to record acceptance.</p>
+<p>Essential to the execution of the FAT is a detailed written procedure with expected behavior described. The control narrative and functional logic diagrams should be used as reference documents for the tests, and they, together with the procedure and recorded results, form the record of compliance with the design intent.</p>
+<p>In a recent development, when implementing (configuring) complex control strategies, errors that will affect behavior can occur in the selection of configurable options at the function block level. If not discovered during testing, complications with controller initialization (e.g., in ganged or split range control and timing issues in Boolean logic, to name just a few) can be a challenge to resolve during commissioning and can add to commissioning cost or even delays in productive operation. Functional testing also provides the opportunity to verify the design of the operator interface and, with the participation of a control room operator, can provide the opportunity for refinement and early acceptance of the interface.</p>
+<p>FAT can be made less onerous and more efficient by configuring very simple feedback models using function blocks that are available for implementing applications. For example, in a motor control application, the motor control center (MCC) can be simulated with temporary logic to function as a latch, allowing the display, command fail, and trips to be readily tested without the need to monitor momentary commands and jumper inputs simultaneously, which can be a challenge.</p>
+<p>The FAT procedure should include a method for testing every I/O channel and verifying the engineering unit range and that values are properly presented at the human-machine interface (HMI). The loop diagrams and alarm lists serve as the reference for these tests and a record of progress during the tests.</p>
+<p>The FAT is usually (and best) carried out at the system integrator’s facility where a wide range of resources are available. If circumstances dictate that the tests be carried out at the plant site, risks should be assessed and mitigating actions put in place to minimize risk to persons and operations.</p>
+<p>The FAT should follow the test procedure, and any exceptions to the intended behavior should be recorded and resolved. Any revision to the logic, either to resolve challenges or improve functionality, should be incorporated in the control narrative and functional logic diagrams. Marking up the functional logic diagrams and test procedure is a good way to track the progress of the tests and record the successful test completion.</p>
+<p>The site acceptance test verifies that the functionality verified in the FAT is preserved in the on-site installation and provides the opportunity to test the I/O if not already tested at the FAT. The site acceptance tests should follow the procedure developed for the FAT and, with the engagement of panel operators, can provide an opportunity for refinement and early acceptance of the operator interface.</p>
+<p>In industrial projects, I have experienced detailed and focused management of mechanical, electrical, and construction scope, while automation is an afterthought. In one case, I begged for months for details on an alarm configuration, which I did not get until we were performing I/O tests. Bad alarm configuration is why ISA 18.2 was created. Any project that includes automation must include this scope at the start. If this responsibility is entirely within the manufacturer, appropriate attention may not be given to the automation scope. The magnitude of investment in concrete and steel can dwarf automation, yet automation will be critical on start-up. It will be very expensive when there are delays or failures in start-up, and the automation people are blamed for management oversights. At the risk of being zealously commercial, I have seen good results when an independent project manager focused on the automation scope is on the team. Getting the design, testing, and commissioning steps on the Gantt chart and having someone focused on managing that scope can ensure the priorities are proper and start-up surprises are mitigated.</p>
+<p>This long-running series of discussions, curated by 2010 ISA Life Achievement Award recipient Greg McMillan, gathers responses from ISA subject-matter experts on technical topics vital to industrial automation professionals, academics and students.</p>
+<p>Erik Cornelsen is an automation and process control engineer at DPS Group, a leading system integrator based in Scotland. With over a decade of experience, Erik has worked and lived in six countries, contributing to diverse industrial sectors, including food and beverages, logistics, and construction materials. He holds a master’s degree in mechanical engineering from INSA de Lyon (France). He is also a Chartered Engineer, a member of the Institution of Mechanical Engineers (UK), and an active member of ISA.</p>
+<p>Michael Taube is a principal consultant at S&amp;D Consulting, Inc. Serving the greater process industries as an independent consultant since 2002, he pursues his passion to make things better than they were yesterday by identifying the problems no one else sees or is willing to admit to and willingly “gets his hands dirty” to solve the problems no one else can. Due to the continued occurrence of individual injuries and fatalities, as well as large-scale industrial incidents, he collaborates with operational excellence and safety culture experts to promote a real and lasting cultural shift in the process industries to help make ZERO Incidents a reality. Michael graduated from Texas A&amp;M University with a B.S. degree in chemical engineering.</p>
+<p>Sources indicate that sigifredo Nino, P.Eng., is the founder and president of Summa Control Solutions Inc. in Canada. For more than 40 years, he has designed, commissioned, and tuned regulatory and advanced regulatory control strategies in power generation, oil refining, petrochemical, mineral processing, and pulp and paper plants. He coauthored the ISA-5.9 PID technical report and, with Greg McMillan, the “Best PID Control Strategies” chapter of the Process/Industrial Instruments and Controls Handbook, Sixth Edition. He teaches hands-on PID tuning courses for industry and publishes the newsletter Neglected Topics in Process Control.</p>
+<p>According to recent reports, hunter Vegas has worked in the automation industry for 40 years and has successfully executed thousands of automation projects in the nuclear, pulp and paper, pharmaceutical, and specialty chemistry industries. He has professional engineering licenses in seven states and a North Carolina unlimited electrical contractor license. He is a frequent contributor to several controls magazines and has published two books with Greg McMillan: 101 Tips for a Successful Automation Career (ISA) and the Process/Industrial Instruments and Control Handbook, sixth edition (McGraw Hill).</p>
+<p>Industry observers note that lucinda Weaver has worked on capital projects for over 45 years. She started as a programmer doing batch control on the Fisher DC2, and for the last 10 years of her career, she was a project technical lead supporting instruments, controls, and everything else with a wire attached to it. Her projects have been mostly pharmaceutical in the United States, the Maritimes in Canada, and Ireland. Lucinda retired at the end of 2025. She is a proud Oregon State chemical engineer.</p>
+<p>Gregory K. McMillan retired as a Senior Fellow from Solutia Inc. in 2002 and as a senior principal software engineer from Emerson Process Systems and Solutions Simulation R&amp;D in 2023. Greg is an ISA Fellow and the author of more than 200 articles and papers, 100 Q&amp;A posts, 80 blogs, 200 columns, and 20 books. He was one of the first inductees into the Control Process Automation Hall of Fame in 2001, and he received the ISA Lifetime Achievement Award in 2010, the ISA Mentor Award in 2020, and the ISA Standards Achievement Award in 2023.</p>
+<p>Peter Morgan is an ISA Senior Member with more than 40 years of experience designing and commissioning control systems for the power and process industries. He was a contributing member of the ISA-TR5.9 PID committee for which he won the ISA Standards Achievement Award, and he has had a number of feature articles published in Control magazine. He was inducted into the Control Process Automation Hall of Fame in 2026.</p>
+<p>Sources indicate that pat Dixon, PE, PMP, is president of Dixon Process Automation Services Inc., a system integrator with expertise in data analytics and advanced control. Pat began his career in industrial automation in 1984, and he developed and honed his skills working for SD Warren Paper, Honeywell, Pavilion Technologies, DuPont and Emerson, as well as system integrators. Pat is a professional engineer in four states and a certified project manager.</p>
+<p id="sec-end-537">International Society of Automation
+PO Box 12277 
+Research Triangle Park, NC 27709.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="technical-seo-should-you-worry-about-crawl-budget-guidelines-for--591.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">[Technical SEO] Should You Worry About &quot;Crawl Budget&quot;? | Guidelines for Affected Sites and 7 Best Practices to Avoid Wasting Crawls</a></li><li><a href="latest-update-cloud-data-security-best-practices-for-protecting-b-540.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: Cloud Data Security: Best Practices for Protecting Business Data in the Cloud</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b11ef84ad0248729b1a6432289260c1&amp;url=https%3a%2f%2fwww.automation.com%2farticle%2fask-the-automation-pros-what-are-some-automation-system-commissioning-best-practices-&amp;c=481707782707001523&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="industry-news-the-are-there-any-case-studies-syndrome-there-are-n-538.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #538. Industry News: The &quot;Are There Any Case Studies?&quot; Syndro</a></div>
+        <div><a href="azbil-earns-four-frost-sullivan-2026-best-practices-recognitions--536.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #536. Azbil Earns Four Frost &amp; Sullivan 2026 Best Practices R &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="industry-news-best-data-engineering-courses-to-enrol-in-before-20-1559.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1559. Industry News: Best Data Engineering Courses to Enrol in Before 2026 Ends
+        </a>
+        
+        <a href="industry-news-digital-logistics-market-global-forecast-2026-2032--1108.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1108. Industry News: Digital Logistics Market - Global Forecast 2026-2032 | AI, Cloud Platforms, and Automation Drive 18.83% CAGR as Market Reaches USD 165.22 Billion
+        </a>
+        
+        <a href="robot-digital-twin-commissioning-software-market-virtual-commissi-836.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #836. Robot Digital Twin Commissioning Software Market: Virtual Commissioning Transforms Industrial Automation
+        </a>
+        
+        <a href="industry-news-global-collaborative-robots-cobots-market-analysis--726.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #726. Industry News: Global Collaborative Robots (Cobots) Market Analysis and Forecast 2027-2037 | Palletising, Welding, Finishing, Quality Inspection, Laboratory Automation and Food Handling ...
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="gold-x2-hits-13-metres-of-870-gt-gold-inside-moss-main-zone-pit-s-1934.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1934. Gold X2 Hits 13 Metres of 8.70 g/t Gold Inside Moss Main Zone Pit Shell</a></li><li style="margin-bottom:5px;"><a href="breaking-ubs-cuts-gold-price-forecasts-to-reflect-a-disappointing-1933.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1933. Breaking: UBS cuts gold price forecasts to reflect &quot;a disappointing year&quot;</a></li><li style="margin-bottom:5px;"><a href="gold-price-forecast-ubs-cuts-year-end-target-but-keeps-5000-call-1932.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1932. Gold price forecast: UBS cuts year-end target but keeps $5,000 call</a></li><li style="margin-bottom:5px;"><a href="breaking-trx-gold-reports-q4-and-year-end-2026-results-1931.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1931. Breaking: TRX Gold Reports Q4 and Year-End 2026 Results</a></li><li style="margin-bottom:5px;"><a href="sranan-gold-reports-tapanahony-drill-results-and-identifies-seven-1930.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1930. Sranan Gold Reports Tapanahony Drill Results and Identifies Seven Potential Exploration Targets</a></li><li style="margin-bottom:5px;"><a href="gold-analysis-dec-1-evening-sharp-recovery-after-dipping-below-36-1929.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1929. Gold Analysis Dec 1 Evening: Sharp Recovery After Dipping Below $3,600 Reclaims MA600, Tonight&#x27;s ISM Is the Next Key</a></li><li style="margin-bottom:5px;"><a href="industry-news-gold-analysis-121-touched-the-3700s-but-lost-steam--1928.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1928. Industry News: Gold Analysis 12/1: Touched the 3,700s but Lost Steam… The 3,680 Wall and the Battle at the MA600 ⚔️</a></li><li style="margin-bottom:5px;"><a href="industry-news-why-real-estate-prices-arent-falling-even-as-intere-1927.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1927. Industry News: Why Real Estate Prices Aren&#x27;t Falling Even as Interest Rates Rise: Reading the &quot;Assumptions&quot; Behind Price Formation</a></li><li style="margin-bottom:5px;"><a href="breaking-even-if-the-bank-of-japan-raises-interest-rates-in-decem-1926.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1926. Breaking: Even If the Bank of Japan Raises Interest Rates in December, Most Floating-Rate Loan Payments Will Remain Fixed for Five Years: The Principal Repayment Portion Decreases First</a></li><li style="margin-bottom:5px;"><a href="industry-news-539-of-borrowers-changed-how-they-chose-mortgages-d-1925.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1925. Industry News: 53.9% of Borrowers Changed How They Chose Mortgages Due to Rising Interest Rates</a></li><li style="margin-bottom:5px;"><a href="latest-update-the-bojs-rate-hike-what-will-investors-ask-companie-1924.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1924. Latest Update: The BOJ&#x27;s Rate Hike: What Will Investors Ask Companies?</a></li><li style="margin-bottom:5px;"><a href="breaking-the-interest-rate-paradox-why-monetary-tightening-may-sl-1923.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1923. Breaking: The Interest Rate Paradox: Why Monetary Tightening May Slow Growth Without Bringing Down Prices</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
