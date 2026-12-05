@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latest Update: Docker’s fresh custom VMM leaves WSL 2 in the dust, running Windows codebase searches up to 19.5x faster</title>
+    <meta name="description" content="If you want to run Linux software but still use Windows or macOS as your daily driver, you have a few options. One of them is called Docker. While it has b">
+    <meta name="keywords" content="docker, fresh, custom, leaves, dust, running">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-dockers-fresh-custom-vmm-leaves-wsl-2-in-the-dust-r-5558.html">
+    <meta property="og:title" content="Latest Update: Docker’s fresh custom VMM leaves WSL 2 in the dust, running Windows codebase searches up to 19.5x faster">
+    <meta property="og:description" content="If you want to run Linux software but still use Windows or macOS as your daily driver, you have a few options. One of them is called Docker. While it has b">
+    <meta property="og:image" content="https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/omnitools-docker.jpg?w=1600&h=900&fit=crop">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-dockers-fresh-custom-vmm-leaves-wsl-2-in-the-dust-r-5558.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Latest Update: Docker’s fresh custom VMM leaves WSL 2 in the dust, running Windows codebase searches up to 19.", "image": ["https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/omnitools-docker.jpg?w=1600&h=900&fit=crop"], "datePublished": "2026-12-02T18:50:18Z", "dateModified": "2026-12-05T15:43:06.326323", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-dockers-fresh-custom-vmm-leaves-wsl-2-in-the-dust-r-5558.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua5menit/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Latest Update: Docker’s fresh custom VMM leaves WSL 2 in the dust, running Windows codebase searches up to 19.", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-dockers-fresh-custom-vmm-leaves-wsl-2-in-the-dust-r-5558.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Latest Update: Docker’s fresh custom VMM leaves WSL 2 in the dust, running Windo?", "acceptedAnswer": {"@type": "Answer", "text": "If you want to run Linux software but still use Windows or macOS as your daily driver, you have a few options."}}, {"@type": "Question", "name": "What are the key details about Latest Update: Docker’s fresh custom VMM leaves WSL 2 in the dust, running Windo?", "acceptedAnswer": {"@type": "Answer", "text": "One of them is called Docker. While it has been a trusted tool for developers for years, the people behind the software have released Docker VMM. The best part is that it indicates significant gains over Windows' own solution, WSL, with up to a 19.5x speed gain in one test."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-02T18:50:18Z">
+    <meta property="article:modified_time" content="2026-12-05T15:43:06.326323">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Latest Update: Docker’s fresh custom VMM leaves WSL 2 in the dust, running Windows codebase searches up to 19.5x faster">
+    <meta name="twitter:description" content="If you want to run Linux software but still use Windows or macOS as your daily driver, you have a few options. One of them is called Docker. While it has b">
+    <meta name="twitter:image" content="https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/omnitools-docker.jpg?w=1600&h=900&fit=crop">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">📈 Bullish</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Latest Update: Docker’s fresh custom VMM leaves WSL 2 in the dust, running Windows codebase searches up to 19.5x faster</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 02 Dec 2026 &bull; ⏱️ 2 min read (413 words, 📖 Standard, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Latest Update: Docker’s fresh custom VMM leaves WSL 2 in the dust, running Windows codebase searches up to 19.5x faster%20https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-dockers-fresh-custom-vmm-leaves-wsl-2-in-the-dust-r-5558.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Latest Update: Docker’s fresh custom VMM leaves WSL 2 in the dust, running Windows codebase searches up to 19.5x faster&url=https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-dockers-fresh-custom-vmm-leaves-wsl-2-in-the-dust-r-5558.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>If you want to run Linux software but still use Windows or macOS as your daily driver, you have a few options.</li><li style='margin-bottom:6px;'>While it has been a trusted tool for developers for years, the people behind the software have released Docker VMM.</li><li style='margin-bottom:6px;'>Industry observers note that as announced on the Docker website, the developers have released Docker VMM.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-5558"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-5558"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-5558"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Latest Update: Docker’s fresh custom VMM leaves WSL 2 in the dust, running Windows codebase searches up to 19.5x faster" loading="lazy" src="https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/omnitools-docker.jpg?w=1600&amp;h=900&amp;fit=crop" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-5558">If you want to run Linux software but still use Windows or macOS as your daily driver, you have a few options.</p>
+<p>One of them is called Docker. While it has been a trusted tool for developers for years, the people behind the software have released Docker VMM. The best part is that it indicates significant gains over Windows' own solution, WSL, with up to a 19.5x speed gain in one test.</p>
+<p>Industry observers note that as announced on the Docker website, the developers have released Docker VMM. The goal was to let users run a VMM with Docker without relying on third-party virtualization layers (like WSL 2, Hyper-V, or QEMU); now, everything is bundled in one package. Plus, Docker now controls all the moving parts, so it can focus on performance.</p>
+<p>You can see the results in the image above. Docker performed these tests by sharing code into the container. Docker VMM took the win from Apple Virtualization, WSL 2, and Hyper-V with a generous lead on each. The biggest gap was when searching a large codebase, which was 19.5x faster (a 2.4-minute process down to 7.4 seconds) than using WSL 2.</p>
+<p id="sec-mid-5558">Sources indicate that so how did they achieve those speeds? On Windows, a huge part of why WSL 2 slows down here is the 9P bridge 'tax'. WSL 2 customers learned pretty swiftly that you had to save your files within the Linux WSL filesystem; otherwise, lots of small transactions (like that large codebase search) add up to a huge delay. Docker VMM doesn't have this flaw, so people can save their files on Windows, access them in Linux via Docker, and keep things fast.</p>
+<p>Docker VMM also avoids the RAM-hogging behavior of some tech like Hyper-V:.</p>
+<p>Sources indicate that "With Docker VMM, your containers are still allocated more memory when they need it. However, now when those containers finish, that memory is returned to your machine, so Docker Desktop holds only what your containers are using, and the rest is free for everything else you run.".</p>
+<p id="sec-end-5558">It has been revealed that if you want to give it a spin, it's already live on Windows (x86), macOS, and Linux as a part of Docker Desktop v4.101. It won't be enabled by default for existing people, so you'll need to go to Settings &gt; General &gt; Virtual Machine Options to enable it. However, it is planned to be enabled by default for new installations in the future.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="dockers-upcoming-custom-vmm-leaves-wsl-2-in-the-dust-running-wind-4318.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Docker’s upcoming custom VMM leaves WSL 2 in the dust, running Windows codebase searches up to 19.5x faster</a></li><li><a href="breaking-dockers-newly-introduced-custom-vmm-leaves-wsl-2-in-the--3396.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Breaking: Docker’s newly introduced custom VMM leaves WSL 2 in the dust, running Windows codebase searches up to 19.5x faster</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b143109f38249809944d0ea13f3035a&amp;url=https%3a%2f%2fwww.xda-developers.com%2fdockers-new-custom-vmm-leaves-wsl-2-in-the-dust-running-windows-codebase-searches-up-to-195x-faster%2f&amp;c=2780799306028511101&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="trying-out-kiri-a-lightweight-container-runtime-written-in-rust-p-5559.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #5559. Trying Out &quot;Kiri,&quot; a Lightweight Container Runtime Writ</a></div>
+        <div><a href="kcna-study-time-is-the-official-courses-810-hours-enough-for-work-5557.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #5557. KCNA Study Time: Is the Official Course&#x27;s 8–10 Hours En &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="dockers-upcoming-custom-vmm-leaves-wsl-2-in-the-dust-running-wind-4318.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4318. Docker’s upcoming custom VMM leaves WSL 2 in the dust, running Windows codebase searches up to 19.5x faster
+        </a>
+        
+        <a href="breaking-dockers-newly-introduced-custom-vmm-leaves-wsl-2-in-the--3396.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3396. Breaking: Docker’s newly introduced custom VMM leaves WSL 2 in the dust, running Windows codebase searches up to 19.5x faster
+        </a>
+        
+        <a href="breaking-dockers-new-custom-vmm-leaves-wsl-2-in-the-dust-running--2154.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2154. Breaking: Docker’s new custom VMM leaves WSL 2 in the dust, running Windows codebase searches up to 19.5x faster
+        </a>
+        
+        <a href="industry-news-im-not-writing-anything-satya-nadella-reveals-he-vi-3468.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3468. Industry News: “I’m not writing anything”: Satya Nadella reveals he vibe-coded a native Windows 11 app, saying you can build “any app you want”, while Microsoft’s fresh Outlook and ...
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="the-25-best-movies-of-2026-6762.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6762. The 25 Best Movies of 2026</a></li><li style="margin-bottom:5px;"><a href="the-25-best-movies-of-2026-ranked-6761.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6761. The 25 Best Movies of 2026, Ranked</a></li><li style="margin-bottom:5px;"><a href="vetos-europe-wins-world-finance-carbon-award-2026-for-innovation--6760.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6760. Vetos Europe wins World Finance Carbon Award 2026 for innovation in beef supply-chain decarbonisation</a></li><li style="margin-bottom:5px;"><a href="breaking-global-food-cold-chain-market-report-trends-forecast-and-6759.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6759. Breaking: Global Food Cold Chain Market Report: Trends, Forecast, and Competitive Analysis to 2035 | $230 Billion Opportunity Driven by IoT Monitoring and Ready-to-Eat Demand</a></li><li style="margin-bottom:5px;"><a href="breaking-global-bioavailable-nutrient-food-market-report-2027-203-6758.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6758. Breaking: Global Bioavailable Nutrient Food Market Report, 2027-2035: Trends, Forecast, and Competitive Analysis | Market to Reach $78 Billion at 15% CAGR as Functional Foods Surge</a></li><li style="margin-bottom:5px;"><a href="breeze-airways-cyber-monday-and-travel-tuesday-2026-flight-deals--6757.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6757. Breeze Airways Cyber Monday and Travel Tuesday 2026 Flight Deals: 50% Off* Base Fares on Round-Trip Flights</a></li><li style="margin-bottom:5px;"><a href="kayak-decodes-how-to-turn-travel-trends-into-price-hacked-trips-f-6756.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6756. KAYAK Decodes: How to Turn Travel Trends into Price-Hacked Trips for 2027</a></li><li style="margin-bottom:5px;"><a href="bachelor-of-science-in-finance-6755.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6755. Bachelor of Science in Finance</a></li><li style="margin-bottom:5px;"><a href="asia-urged-to-boost-climate-finance-6754.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6754. Asia urged to boost climate finance</a></li><li style="margin-bottom:5px;"><a href="tech-report-climate-shocks-carbon-exposure-and-uncertainty-challe-6753.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6753. Tech Report: Climate Shocks, Carbon Exposure and Uncertainty Challenge Africa’s Banking Stability Metrics</a></li><li style="margin-bottom:5px;"><a href="tech-report-cdp-2026-mercialys-retains-its-place-on-the-climate-a-6752.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6752. Tech Report: CDP 2026: Mercialys retains its place on the Climate A List</a></li><li style="margin-bottom:5px;"><a href="cop31-and-bangladeshs-growing-climate-finance-dilemma-6751.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6751. COP31 and Bangladesh’s growing climate finance dilemma</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

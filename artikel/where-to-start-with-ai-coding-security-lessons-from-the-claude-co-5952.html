@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Where to Start with AI Coding Security? Lessons from the Claude Code Extension Tampering Incident and What You Can Do with Devin Security's 'Threats'</title>
+    <meta name="description" content="In a recent development, having AI write code for us with tools like Claude Code and Cursor has become the norm. From editor extensions and MCP servers to ">
+    <meta name="keywords" content="where, start, coding, security, lessons, claude">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/where-to-start-with-ai-coding-security-lessons-from-the-claude-co-5952.html">
+    <meta property="og:title" content="Where to Start with AI Coding Security? Lessons from the Claude Code Extension Tampering Incident and What You Can Do with Devin Security's 'Threats'">
+    <meta property="og:description" content="In a recent development, having AI write code for us with tools like Claude Code and Cursor has become the norm. From editor extensions and MCP servers to ">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/344636613/rectangle_large_type_2_59caec9dacc3ba6fd1a119ac3e80e530.jpeg?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/where-to-start-with-ai-coding-security-lessons-from-the-claude-co-5952.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Where to Start with AI Coding Security? Lessons from the Claude Code Extension Tampering Incident and What You", "image": ["https://assets.st-note.com/production/uploads/images/344636613/rectangle_large_type_2_59caec9dacc3ba6fd1a119ac3e80e530.jpeg?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-04T00:30:00", "dateModified": "2026-12-05T16:39:25.487612", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/where-to-start-with-ai-coding-security-lessons-from-the-claude-co-5952.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua5menit/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "Where to Start with AI Coding Security? Lessons from the Claude Code Extension Tampering Incident and What You", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/where-to-start-with-ai-coding-security-lessons-from-the-claude-co-5952.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Where to Start with AI Coding Security? Lessons from the Claude Code Extension T?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, having AI write code for us with tools like Claude Code and Cursor has become the norm. From editor extensions and MCP servers to AI tool installers, the more convenient tools we install, the more often we find ourselves running programs created by others on our own PCs."}}, {"@type": "Question", "name": "What are the key details about Where to Start with AI Coding Security? Lessons from the Claude Code Extension T?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that on October 29, a tampered Claude Code extension was distributed through the Cursor extension marketplace for approximately 11 hours. Because extensions update automatically, it is possible that the malicious version was installed without you doing anything at all."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-04T00:30:00">
+    <meta property="article:modified_time" content="2026-12-05T16:39:25.487612">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Where to Start with AI Coding Security? Lessons from the Claude Code Extension Tampering Incident and What You Can Do with Devin Security's 'Threats'">
+    <meta name="twitter:description" content="In a recent development, having AI write code for us with tools like Claude Code and Cursor has become the norm. From editor extensions and MCP servers to ">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/344636613/rectangle_large_type_2_59caec9dacc3ba6fd1a119ac3e80e530.jpeg?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚠️ Warning</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Where to Start with AI Coding Security? Lessons from the Claude Code Extension Tampering Incident and What You Can Do with Devin Security's 'Threats'</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 04 Dec 2026 &bull; ⏱️ 10 min read (1924 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Where to Start with AI Coding Security? Lessons from the Claude Code Extension Tampering Incident and What You Can Do with Devin Security's 'Threats'%20https://railfansday.github.io/artikelsemua5menit/artikel/where-to-start-with-ai-coding-security-lessons-from-the-claude-co-5952.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Where to Start with AI Coding Security? Lessons from the Claude Code Extension Tampering Incident and What You Can Do with Devin Security's 'Threats'&url=https://railfansday.github.io/artikelsemua5menit/artikel/where-to-start-with-ai-coding-security-lessons-from-the-claude-co-5952.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>In a recent development, having AI write code for us with tools like Claude Code and Cursor has become the norm.</li><li style='margin-bottom:6px;'>Sources indicate that on October 29, a tampered Claude Code extension was distributed through the Cursor extension marketplace for approximately 11 hours.</li><li style='margin-bottom:6px;'>Even if you think, 'I need to do something about this,' it can be difficult to know where to start.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-5952"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-5952"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-5952"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Where to Start with AI Coding Security? Lessons from the Claude Code Extension Tampering Incident and What You Can Do with Devin Security's 'Threats'" loading="lazy" src="https://assets.st-note.com/production/uploads/images/344636613/rectangle_large_type_2_59caec9dacc3ba6fd1a119ac3e80e530.jpeg?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-5952">In a recent development, having AI write code for us with tools like Claude Code and Cursor has become the norm. From editor extensions and MCP servers to AI tool installers, the more convenient tools we install, the more often we find ourselves running programs created by others on our own PCs.</p>
+<p>Sources indicate that on October 29, a tampered Claude Code extension was distributed through the Cursor extension marketplace for approximately 11 hours. Because extensions update automatically, it is possible that the malicious version was installed without you doing anything at all.</p>
+<p>Even if you think, 'I need to do something about this,' it can be difficult to know where to start.</p>
+<p>Cognition, the US-based developer of the AI engineer Devin (an AI that can write code, test it, and even submit pull requests when asked), published a guide on November 3 summarizing the recent incident and the steps you should take immediately. On December 3, Cognition raised over $3 billion at a $780 billion valuation, and they have listed 'securing the world's software' as one of their top priorities moving forward.</p>
+<p>In this article, based on that guide and announcements from various companies, I will introduce measures that individuals can take starting today, as well as what you can do with the security feature 'Devin Security' and its 'Threats' capability.</p>
+<p>According to Cursor's announcement, attackers obtained an access key that Cursor had issued to a partner, which they then used to infiltrate Cursor's internal tools. From the evening of October 29 (Japan Standard Time) until the following morning, they placed a tampered Claude Code extension (versions 2.1.312 and 2.1.313 for macOS and Windows) directly into the storage location used for distributing extensions on the Cursor marketplace. This was not released by Anthropic, nor was it a vulnerability in Anthropic's products. There was no malicious code in the original source (Open VSX) either. Up to 5,000 people may have received it.</p>
+<p>Recent findings suggest that at the cryptocurrency exchange Binance, what is considered the largest theft on record occurred. According to Cognition's summary, it was carried out by state-sponsored hackers from North Korea, and the damage amounted to over $6.3 billion.</p>
+<p>As reported by Cognition regarding Binance, multiple engineers' PCs were compromised through fake job interviews and a tampered installer. The attackers were reportedly able to infiltrate the wallet signing service using a deployment token found on one of those machines. Cognition states that it all began when an engineer searched for an AI coding tool and installed a tampered installer.</p>
+<p>Recent findings suggest that during the same period, critical vulnerabilities in PHP and GitLab were also announced one after another. Even so, Cognition maintains that the basic security measures that have been recommended for years are still effective. What has changed, they say, is that AI has made attacks faster and cheaper, leaving no room to wait and hope you aren't targeted.</p>
+<p>It has been revealed that the incident affected those who installed or updated the Claude Code extension to version 2.1.312 or 2.1.313 from the Cursor marketplace on macOS or Windows between approximately 18:27 on October 29 and 05:35 on October 30 (JST). If this applies to you, please check the announcement from Cursor.</p>
+<p>Commands to check if you were affected and scripts to perform cleanup are provided.</p>
+<p>Simply deleting the extension may not be enough (because the mechanism to keep it running may remain elsewhere).</p>
+<p>If you were affected, change any passwords or tokens that were accessible from that PC using a different, secure PC.</p>
+<p>A follow-up report on November 13 revealed that records of interactions with AI for some users who were not using Privacy Mode were also leaked. Some of these included API keys that had not been deleted. Cursor has contacted the affected individuals directly via in-app notifications or email. If you have not received a notification, your data was not included.</p>
+<p>While Cognition's guide is aimed at companies, I have selected points that also apply to individual developers and those building their own tools with AI.</p>
+<p>For GitHub, Google, and cloud (such as AWS) accounts, set up passkeys or hardware security keys instead of SMS authentication codes. This makes it harder for accounts to be hijacked even if you are deceived by phishing, and the guide considers this one of the simplest and most effective countermeasures.</p>
+<p>A password manager prevents password reuse and only autofills on the correct domain, making it easier to spot fake sites.</p>
+<p>An ad blocker might be surprising, but the guide identifies search ads and download pages that look identical to the real thing as typical entry points for malware. Make sure to install AI tools from official websites, not from search result ads.</p>
+<p>List the extensions for your editor or browser and the MCP servers registered in your AI tools, and delete any you are not using. Be especially careful with those that have access to files, the shell (command execution), and authentication credentials. For companies, the guide also recommends deciding which extensions are permitted and setting a grace period for automatic updates.</p>
+<p>On npm and PyPI, 'worm-type' attacks (such as Shai-Hulud) where hijacked packages spread rapidly are continuing. The guide recommends configuring your setup to only install versions that have been released for at least 7 days. This is because many malicious versions are discovered and removed within that time.</p>
+<p>For example, if you are using a new version of pnpm, write the following line in your project's pnpm-workspace.yaml (the unit is in minutes, and 10080 minutes is 7 days).</p>
+<p>It has been revealed that with this setting, installation will stop if there is no version that meets the criteria. If you need to install an urgent security fix, use pnpm's minimumReleaseAgeExclude to exclude it individually. At the same time, commit your lock files (package-lock.json or pnpm-lock.yaml) and delete any unused packages.</p>
+<p>Sources indicate that check your home folder, shell history, and repositories to see if any cloud credentials, API keys, SSH keys, or .env files remain (the guide mentions TruffleHog as an example of a tool for this). If you find any, change them to upcoming values and move them to a secret management system whenever possible.</p>
+<p>In the Cursor incident, an API key left in the history of interactions with the AI became a foothold for the attack. Avoid pasting API keys or passwords directly into AI chats or support inquiries.</p>
+<p>The guide recommends using the latest AI models to inspect code that is published on the internet or that handles logins, payments, or customer data. It notes that if you explain how it is published and what you want to protect, you will receive fewer irrelevant suggestions.</p>
+<p>You can ask coding agents like Claude Code or Codex as follows (replace XX and YY to match your own app).</p>
+<p>Since AI suggestions are not always correct, verify the flagged code yourself before making any fixes.</p>
+<p id="sec-mid-5952">In a recent development, cognition's "Devin Security" is designed to perform these checks at an enterprise scale. Devin finds vulnerabilities, prioritizes them, and even handles the fixes. In their December 3rd announcement, they stated that approximately 20% of Devin sessions are now dedicated to security-related tasks, and the number of scans has increased fivefold over the past two months.</p>
+<p>When you open "Security" in the Devin app and select a repository under "Start a scan," the process proceeds in the following order:.</p>
+<p>Sources indicate that create a threat model: Devin reads the repository and organizes what an attacker might target. It will ask questions about things not apparent from the code, such as which services are public or which data is sensitive. Once you approve the outlined content, the scan begins.</p>
+<p>Investigate: Devin splits the work into multiple sessions to search for vulnerabilities throughout the entire codebase.</p>
+<p>Verify: Candidates for which evidence cannot be provided are excluded.</p>
+<p>Report: The identified problems are ranked in order of importance based on the threat model.</p>
+<p>According to recent reports, in addition to the standard "Normal scan," there is a "Deep scan" that utilizes the latest security-focused models like Claude Mythos. Deep scans are more time-consuming and resource-intensive, and they must be enabled by the Cognition team.</p>
+<p>Threats is a screen for managing a list of specific risks you want to check against your code ("Security" &gt; "Threats"). You can register newly announced library vulnerabilities or attack techniques you are concerned about.</p>
+<p>Industry observers note that when a upcoming type of risk emerges, Cognition publishes the threat. You can also add them yourselves via "New threat" (be specific, as Devin uses the description to search the code).</p>
+<p>Opening a threat and selecting "Scan with Devin" will investigate only that specific threat. This finishes faster than a full scan.</p>
+<p>If you turn on "Auto-triage," Devin will automatically scan selected repositories whenever a upcoming threat is published.</p>
+<p>Recent findings suggest that devin does not automatically mark threats as mitigated. Once a fix is incorporated, you must select "Mark mitigated" yourself.</p>
+<p>It has been revealed that selecting "Fix with Devin" for an identified matter prompts Devin to begin the remediation process. According to the announcement, Devin reproduces the vulnerability in a dedicated virtual machine for each issue, writes a fix, runs tests, and then submits a pull request accompanied by supporting evidence.</p>
+<p>Industry observers note that in addition to fixes, Devin may also propose records of false positives or suggest re-evaluating risk levels. These proposals are not implemented until a human approves them. Depending on the integrations available to your organization, you can also import detection results from tools you already use, such as Snyk or Wiz.</p>
+<p>Devin Security is not listed under any plan on the pricing page, and adoption requires contacting Cognition. Features that use security-focused models are available only to enterprise customers, and there are specific countries and regions where they are provided. Japan is included in that list (availability will be confirmed at the time of contract). Cognition also provides enterprise customers with free scans using the latest models and credits that can be used for fixes.</p>
+<p>Devin itself can be used by individuals.</p>
+<p>Pro: $20/month (Devin running in the cloud starts from Pro).</p>
+<p>Teams: $80/month (flat rate for up to 100 people; $80 becomes shared team credits each month, and usage is paid from there).</p>
+<p>In a recent development, the code review feature 'Devin Review' can be used for free without an account for any public GitHub pull request. Simply replace 'github.com' with 'devinreview.com' in the pull request URL and open it.</p>
+<p>Recent findings suggest that devin Security is suited for company teams that manage many repositories and are overwhelmed by too many vulnerability reports to keep up with. Cognition claims it can narrow down which ones are truly dangerous based on your company's specific environment.</p>
+<p>For individuals and small teams, it is more realistic to start with the six measures mentioned above and inspections using the coding agents you already have on hand.</p>
+<p>Incidents using developer tools as an entry point, such as extension tampering and fake installers, have continued.</p>
+<p>According to Cognition, basic measures such as passkeys, password managers, auditing extensions, settings to avoid installing newly released packages, and organizing secrets remain effective today.</p>
+<p>Sources indicate that devin Security is an enterprise feature that finds vulnerabilities, prioritizes them, and even performs fixes. It also includes 'Threats' to check if you are affected by latest threats.</p>
+<p>Start today by checking your GitHub passkeys and your list of editor extensions.</p>
+<p>Cursor Announcement (Tampered Claude Code Extension Version).</p>
+<p id="sec-end-5952">Devin Security Threats Documentation.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="checking-my-personal-ai-assistant-against-the-official-claude-cod-5930.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Checking my personal AI assistant against the official Claude Code security guide: 6 questions and what was missing</a></li><li><a href="supply-chain-anatomy-where-is-the-hbm-bottleneck-december-2026-ed-5243.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">[Supply Chain Anatomy] Where is the HBM Bottleneck? December 2026 Edition: What Changed After the Start of HBM4 Mass Production</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b143e3cc83848c9a04601e17a7d7b0d&amp;url=https%3a%2f%2fnote.com%2fmiyamiya_miyata%2fn%2fnb22498329d88%3fhl%3den&amp;c=15853080163637741915&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="ai-app-builders-are-rewriting-the-software-security-model-5953.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #5953. AI App Builders Are Rewriting The Software Security Mod</a></div>
+        <div><a href="industry-news-openais-gpt-62-astra-conquers-a-hardened-mock-tech--5951.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #5951. Industry News: OpenAI&#x27;s GPT-6.2 Astra conquers a harden &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="checking-my-personal-ai-assistant-against-the-official-claude-cod-5930.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5930. Checking my personal AI assistant against the official Claude Code security guide: 6 questions and what was missing
+        </a>
+        
+        <a href="binance-accelerates-post-quantum-security-upgrades-amid-emerging--6602.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6602. Binance accelerates post quantum security upgrades amid emerging AI cryptography threats
+        </a>
+        
+        <a href="latest-google-gemini-4-neon-beats-claude-fable-52-in-coding-tests-6232.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6232. Latest Google Gemini 4 Neon Beats Claude Fable 5.2 in Coding Tests
+        </a>
+        
+        <a href="new-relic-unveils-cloud-sap-observability-plus-aws-integrations-f-5900.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5900. New Relic unveils cloud SAP observability plus AWS integrations for incident response and AI coding
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="the-25-best-movies-of-2026-6762.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6762. The 25 Best Movies of 2026</a></li><li style="margin-bottom:5px;"><a href="the-25-best-movies-of-2026-ranked-6761.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6761. The 25 Best Movies of 2026, Ranked</a></li><li style="margin-bottom:5px;"><a href="vetos-europe-wins-world-finance-carbon-award-2026-for-innovation--6760.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6760. Vetos Europe wins World Finance Carbon Award 2026 for innovation in beef supply-chain decarbonisation</a></li><li style="margin-bottom:5px;"><a href="breaking-global-food-cold-chain-market-report-trends-forecast-and-6759.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6759. Breaking: Global Food Cold Chain Market Report: Trends, Forecast, and Competitive Analysis to 2035 | $230 Billion Opportunity Driven by IoT Monitoring and Ready-to-Eat Demand</a></li><li style="margin-bottom:5px;"><a href="breaking-global-bioavailable-nutrient-food-market-report-2027-203-6758.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6758. Breaking: Global Bioavailable Nutrient Food Market Report, 2027-2035: Trends, Forecast, and Competitive Analysis | Market to Reach $78 Billion at 15% CAGR as Functional Foods Surge</a></li><li style="margin-bottom:5px;"><a href="breeze-airways-cyber-monday-and-travel-tuesday-2026-flight-deals--6757.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6757. Breeze Airways Cyber Monday and Travel Tuesday 2026 Flight Deals: 50% Off* Base Fares on Round-Trip Flights</a></li><li style="margin-bottom:5px;"><a href="kayak-decodes-how-to-turn-travel-trends-into-price-hacked-trips-f-6756.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6756. KAYAK Decodes: How to Turn Travel Trends into Price-Hacked Trips for 2027</a></li><li style="margin-bottom:5px;"><a href="bachelor-of-science-in-finance-6755.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6755. Bachelor of Science in Finance</a></li><li style="margin-bottom:5px;"><a href="asia-urged-to-boost-climate-finance-6754.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6754. Asia urged to boost climate finance</a></li><li style="margin-bottom:5px;"><a href="tech-report-climate-shocks-carbon-exposure-and-uncertainty-challe-6753.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6753. Tech Report: Climate Shocks, Carbon Exposure and Uncertainty Challenge Africa’s Banking Stability Metrics</a></li><li style="margin-bottom:5px;"><a href="tech-report-cdp-2026-mercialys-retains-its-place-on-the-climate-a-6752.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6752. Tech Report: CDP 2026: Mercialys retains its place on the Climate A List</a></li><li style="margin-bottom:5px;"><a href="cop31-and-bangladeshs-growing-climate-finance-dilemma-6751.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6751. COP31 and Bangladesh’s growing climate finance dilemma</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

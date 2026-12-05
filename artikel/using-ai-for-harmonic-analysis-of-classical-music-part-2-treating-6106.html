@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Using AI for Harmonic Analysis of Classical Music Part 2: Treating Sheet Music as Data</title>
+    <meta name="description" content="In my previous article, I attempted a harmonic analysis using ChatGPT, focusing on Mendelssohn's Piano Trio No. 1. Reading through the score again inspired">
+    <meta name="keywords" content="using, harmonic, analysis, classical, music, part">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/using-ai-for-harmonic-analysis-of-classical-music-part-2-treating-6106.html">
+    <meta property="og:title" content="Using AI for Harmonic Analysis of Classical Music Part 2: Treating Sheet Music as Data">
+    <meta property="og:description" content="In my previous article, I attempted a harmonic analysis using ChatGPT, focusing on Mendelssohn's Piano Trio No. 1. Reading through the score again inspired">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/343449211/rectangle_large_type_2_5afa4cdbbd02a7d5af91d565fa11f877.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/using-ai-for-harmonic-analysis-of-classical-music-part-2-treating-6106.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Using AI for Harmonic Analysis of Classical Music Part 2: Treating Sheet Music as Data", "image": ["https://assets.st-note.com/production/uploads/images/343449211/rectangle_large_type_2_5afa4cdbbd02a7d5af91d565fa11f877.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-01T06:57:00", "dateModified": "2026-12-05T17:00:29.605474", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/using-ai-for-harmonic-analysis-of-classical-music-part-2-treating-6106.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua5menit/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "Using AI for Harmonic Analysis of Classical Music Part 2: Treating Sheet Music as Data", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/using-ai-for-harmonic-analysis-of-classical-music-part-2-treating-6106.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Using AI for Harmonic Analysis of Classical Music Part 2: Treating Sheet Music a?", "acceptedAnswer": {"@type": "Answer", "text": "In my previous article, I attempted a harmonic analysis using ChatGPT, focusing on Mendelssohn's Piano Trio No. 1. Reading through the score again inspired by the AI's analysis results led to a variety of interesting discoveries. However, a question remains: is AI even reading the notes written on t"}}, {"@type": "Question", "name": "What are the key details about Using AI for Harmonic Analysis of Classical Music Part 2: Treating Sheet Music a?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that therefore, this time I decided to treat the musical score itself as data. When I actually inspected the contents of the data, it proved quite fascinating: even though the piece is in D minor, it was recorded as a major key, and I also found areas for improvement in the harmonic"}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-01T06:57:00">
+    <meta property="article:modified_time" content="2026-12-05T17:00:29.605474">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Using AI for Harmonic Analysis of Classical Music Part 2: Treating Sheet Music as Data">
+    <meta name="twitter:description" content="In my previous article, I attempted a harmonic analysis using ChatGPT, focusing on Mendelssohn's Piano Trio No. 1. Reading through the score again inspired">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/343449211/rectangle_large_type_2_5afa4cdbbd02a7d5af91d565fa11f877.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Using AI for Harmonic Analysis of Classical Music Part 2: Treating Sheet Music as Data</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 01 Dec 2026 &bull; ⏱️ 9 min read (1814 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Using AI for Harmonic Analysis of Classical Music Part 2: Treating Sheet Music as Data%20https://railfansday.github.io/artikelsemua5menit/artikel/using-ai-for-harmonic-analysis-of-classical-music-part-2-treating-6106.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Using AI for Harmonic Analysis of Classical Music Part 2: Treating Sheet Music as Data&url=https://railfansday.github.io/artikelsemua5menit/artikel/using-ai-for-harmonic-analysis-of-classical-music-part-2-treating-6106.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>In my previous article, I attempted a harmonic analysis using ChatGPT, focusing on Mendelssohn's Piano Trio No.</li><li style='margin-bottom:6px;'>Sources indicate that therefore, this time I decided to treat the musical score itself as data.</li><li style='margin-bottom:6px;'>I summarized the differences between PDF, MIDI, and MusicXML.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-6106"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-6106"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-6106"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Using AI for Harmonic Analysis of Classical Music Part 2: Treating Sheet Music as Data" loading="lazy" src="https://assets.st-note.com/production/uploads/images/343449211/rectangle_large_type_2_5afa4cdbbd02a7d5af91d565fa11f877.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-6106">In my previous article, I attempted a harmonic analysis using ChatGPT, focusing on Mendelssohn's Piano Trio No. 1. Reading through the score again inspired by the AI's analysis results led to a variety of interesting discoveries. However, a question remains: is AI even reading the notes written on the score correctly in the first place? Before performing harmonic analysis, I wanted to ensure that the information written on musical scores can be handled accurately.</p>
+<p>Sources indicate that therefore, this time I decided to treat the musical score itself as data. When I actually inspected the contents of the data, it proved quite fascinating: even though the piece is in D minor, it was recorded as a major key, and I also found areas for improvement in the harmonic analysis methodology from last time.</p>
+<p>I summarized the differences between PDF, MIDI, and MusicXML.</p>
+<p>Examining the MusicXML with Python revealed that the first movement contains 9,249 note data entries with pitches.</p>
+<p>I found that even with structured data, careful attention must be paid to the handling of tonality and measure numbers.</p>
+<p>Distinguishing between notes appearing within a beat and notes sounding simultaneously at a specific moment is necessary, revealing room for improvement in the previous harmonic analysis method.</p>
+<p>Moving forward, I would like to proceed with developing a musical analysis tool while dividing the roles between program code and generative AI.</p>
+<p>Normally, when we perform while looking at a score, we read a wide variety of information from the staff: pitch, duration, key signature, time signature, dynamics, slurs, articulation, and more. In chamber music, not only the notes we are playing ourselves but also what notes other instruments are playing are crucial. How can we handle this information on a computer?</p>
+<p>Recent findings suggest that formats for digitally handling musical scores and performance information include MIDI and MusicXML, in addition to the commonly used PDF. Roughly summarizing their respective characteristics yields the following.</p>
+<p>PDF is convenient for viewing and printing musical scores. However, even if notes are displayed on the screen, a program cannot necessarily extract what musical pitches those shapes represent directly. On the other hand, MIDI can handle performance-related information such as pitch, timing of sound generation, and velocity.However, for example, C# and D♭ are usually represented by the same MIDI note number.Playing them on a piano uses the same key, but in harmonic analysis, the distinction between whether a note is C# or D♭ can be critical.</p>
+<p>That is why I focused on MusicXML this time.</p>
+<p>Industry observers note that musicXML is a format that can represent not only pitch and duration in a structured manner, but also score notation information such as pitch spelling, measure numbers, voices, key signatures, ties, and slurs. Taking advantage of this, I decided to obtain the MusicXML for Mendelssohn's Piano Trio No. 1, which I am currently working on, and take a look at its contents.</p>
+<p>Sources indicate that let us focus on the cello melody in measure 2, which was also discussed in the previous article. There is a progression of D, C#, and D; how is the C# on the second beat represented in MusicXML?</p>
+<p>Extracting the main information from the actual data yields the following.</p>
+<p>*Based on the actual file's values, some elements have been omitted and restructured for explanatory purposes.</p>
+<p>Recent findings suggest that since step is C and alter is 1, we can see that it represents a C raised by a half step, or C-sharp (Cis). octave indicates the octave, and type is recorded as quarter, meaning a quarter note. What caught my attention was the number 768 for duration. In this section, divisions is set to 768, representing the length of a single quarter note in units of 768.</p>
+<p>In other words, the length of this note is.</p>
+<p>It is fascinating that a single note we casually read every day is represented by data like this.</p>
+<p>Since we can handle sheet music as data, I decided to use Python to examine the number of notes in the first movement.</p>
+<p>According to recent reports, in the MusicXML used this time, there were 9,249 pitched note elements in the first movement alone. Of course, this does not represent the number of times notes are actually sounded. Individual notes making up chords, tied notes, and grace notes are counted separately. Rests are excluded. I usually practice primarily on the cello, but seeing the whole picture in numbers like this makes the sheer volume of information in the piano part feel entirely expected.</p>
+<p>I had thought that using MusicXML would allow us to handle score information accurately, but examining the actual contents revealed a few points of concern.</p>
+<p>First is the data regarding the key signature at the beginning.</p>
+<p>A fifths value of -1 means that the key signature has one flat. Up to this point, it matches the score. However, mode was recorded as major. The first movement of this piece is in D minor. While a key signature of one flat is shared by F major and D minor, in this file, the major/minor designation does not match the actual tonality of the movement. The exact same value was recorded for the violin, cello, and piano parts. If we were to start harmonic analysis relying directly on this information, there is a risk that the analysis would be conducted based on F major.</p>
+<p id="sec-mid-6106">Industry observers note that there was also something concerning regarding measure numbers. In this MusicXML file, measure 2 on the score possesses the following attributes:.</p>
+<p>It has been revealed that in MusicXML, you can separately specify the number used to identify a measure and the number displayed on the score. When dealing with pieces that include an upbeat (anacrusis), as in this case, it seems necessary to confirm the correspondence between these numbers as well. If the measure numbers are off by one when you try to write the results of harmonic analysis onto the score, that would be problematic. This is similar to everyday IT work, but the fact that the data format is correct and that the data content is correct are two entirely different matters.</p>
+<p>It has been revealed that I haven't yet investigated the background of how the major/minor key designations found this time were recorded. Of course, this does not mean there is a problem with the MusicXML format itself. It seems necessary to consider how to handle the data while comparing it against the actual score.</p>
+<p>In the previous article, I organized what kinds of notes appear in each measure and beat, and attempted a harmonic analysis. However, while examining MusicXML this time, another thing caught my attention: If you gather all the notes that appear within a single beat, does that actually constitute the chord for that beat? As an experiment, I checked the start positions and durations of the notes in the second beat of the second measure. Organizing the pitch names appearing within that beat—excluding octave differences—yields C#, D, F, and A. However, looking a bit more closely, the combinations of notes sustained simultaneously in the notation are as follows.</p>
+<p>Second half of Beat 2: C#, D, A.</p>
+<p>Industry observers note that even while the cello's C# is sustained, the piano's notes are changing. The result of gathering all the notes contained within a single beat is not necessarily the same as the combination of notes sounding simultaneously at a given moment. Of course, this discussion is based on the notated start positions and durations of the notes; in an actual performance, there are also factors like the piano pedal and reverberation.</p>
+<p>Furthermore, it is necessary to consider whether to treat this C# as a constituent tone of the chord, or to interpret it as an auxiliary note (neighboring tone) based on its relationship with the surrounding D's.</p>
+<p>Last time, I attempted harmonic analysis on a beat-by-beat basis, but it seems we need to be a bit more creative with the time units used for analysis as well. Analyzing more finely does not necessarily mean it will be more accurate; there is a risk that passing tones or auxiliary notes might be judged as separate chords. Conversely, if the time unit for analysis is too long, harmonic changes occurring along the way might be overlooked.</p>
+<p>From where to where should be treated as a single harmony? This is a problem that cannot be solved simply by extracting notes from the score.</p>
+<p>In a recent development, after trying various things this time, I felt that there is no need to leave all of harmonic analysis to generative AI. For example, the process of extracting pitch names, note values, and note start positions from MusicXML can be handled by a program. The process of listing candidate chords from constituent tones also seems implementable to some extent using rules. On the other hand, there seems to be room to utilize generative AI for aspects such as considering what interpretations are plausible in light of surrounding harmonic progressions and voice leading.</p>
+<p>Up to what point should be processed by a program, and from what point should it be assigned to generative AI? This is something I would also like to examine going forward. However, rather than just leaving the analysis to the AI and calling it a day, I want to be able to verify the rationale behind that analysis myself while checking it against the score. Also, as I wrote in the previous article, I ultimately want to apply harmonic analysis to my own playing.</p>
+<p>Not just displaying harmonic degree numbers, but understanding what role each individual note forming the melody plays within the harmony, and what choices can be considered when performing.</p>
+<p>It would be fascinating if this could be turned into a tool used as material for thinking about such things.</p>
+<p>It has been revealed that this time, we looked at sheet music as data that computers can handle. While we can extract note information using MusicXML, that alone does not mean we can perform harmonic analysis; it seems there are various things to consider. Next time, I would like to delve a bit deeper into how we actually extract note information using Python, and how we organize information about measures and beats.</p>
+<p>Being able to study music theory while building programs makes this quite an interesting endeavor for me.</p>
+<p>*Note names in the text are written using German notation. The published analysis results are currently in the middle of development and testing.</p>
+<p>MusicXML 4.0 — W3C Music Notation Community Group.</p>
+<p>https://www.w3.org/2021/06/musicxml40/.</p>
+<p>Sheet music images: Mendelssohn's Piano Trio No. 1, Op. 49 available on IMSLP.</p>
+<p>https://imslp.org/wiki/Piano_Trio_No.1,_Op.49_(Mendelssohn,_Felix).</p>
+<p>The charts and tables shown were created based on verification results.</p>
+<p>Using AI for Harmonic Analysis of Classical Music (1): Mendelssohn's Piano Trio.</p>
+<p>https://note.com/akhrhym/n/nc8fe56128af4.</p>
+<p id="sec-end-6106">I also post on X about my daily musical activities and trial-and-error experiences with IT and AI.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="using-ai-for-harmonic-analysis-of-classical-music-part-2-treating-1164.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Using AI for Harmonic Analysis of Classical Music Part 2: Treating Sheet Music as Data</a></li><li><a href="industry-news-investigating-the-best-social-media-platforms-to-pr-6111.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: Investigating the Best Social Media Platforms to Promote AI Music Using 2026 Data</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b14432ce0e84ccc817681aa04d7d61e&amp;url=https%3a%2f%2fnote.com%2fakhrhym%2fn%2fn4691b5276394%3fhl%3den&amp;c=3410915250203460570&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="11-best-music-video-generator-platforms-in-2026-agent-vs-manual-6107.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #6107. 11 Best Music Video Generator Platforms in 2026: Agent </a></div>
+        <div><a href="youtube-cuts-subscription-payouts-for-fully-ai-generated-music-6105.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #6105. YouTube Cuts Subscription Payouts for Fully AI-Generate &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="using-ai-for-harmonic-analysis-of-classical-music-part-2-treating-1164.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1164. Using AI for Harmonic Analysis of Classical Music Part 2: Treating Sheet Music as Data
+        </a>
+        
+        <a href="industry-news-investigating-the-best-social-media-platforms-to-pr-6111.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6111. Industry News: Investigating the Best Social Media Platforms to Promote AI Music Using 2026 Data
+        </a>
+        
+        <a href="ja-rule-in-favor-of-ai-music-making-considers-using-it-to-remake--6103.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6103. Ja Rule In Favor of AI Music-Making, Considers Using It to Remake Old Album
+        </a>
+        
+        <a href="data-center-automation-software-and-services-market-report-trends-5541.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5541. Data Center Automation Software and Services Market Report, Trends, Forecast, and Competitive Analysis to 2035 | AI and Cloud Adoption Drive 19.7% CAGR and $107.4B Opportunity
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="the-25-best-movies-of-2026-6762.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6762. The 25 Best Movies of 2026</a></li><li style="margin-bottom:5px;"><a href="the-25-best-movies-of-2026-ranked-6761.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6761. The 25 Best Movies of 2026, Ranked</a></li><li style="margin-bottom:5px;"><a href="vetos-europe-wins-world-finance-carbon-award-2026-for-innovation--6760.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6760. Vetos Europe wins World Finance Carbon Award 2026 for innovation in beef supply-chain decarbonisation</a></li><li style="margin-bottom:5px;"><a href="breaking-global-food-cold-chain-market-report-trends-forecast-and-6759.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6759. Breaking: Global Food Cold Chain Market Report: Trends, Forecast, and Competitive Analysis to 2035 | $230 Billion Opportunity Driven by IoT Monitoring and Ready-to-Eat Demand</a></li><li style="margin-bottom:5px;"><a href="breaking-global-bioavailable-nutrient-food-market-report-2027-203-6758.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6758. Breaking: Global Bioavailable Nutrient Food Market Report, 2027-2035: Trends, Forecast, and Competitive Analysis | Market to Reach $78 Billion at 15% CAGR as Functional Foods Surge</a></li><li style="margin-bottom:5px;"><a href="breeze-airways-cyber-monday-and-travel-tuesday-2026-flight-deals--6757.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6757. Breeze Airways Cyber Monday and Travel Tuesday 2026 Flight Deals: 50% Off* Base Fares on Round-Trip Flights</a></li><li style="margin-bottom:5px;"><a href="kayak-decodes-how-to-turn-travel-trends-into-price-hacked-trips-f-6756.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6756. KAYAK Decodes: How to Turn Travel Trends into Price-Hacked Trips for 2027</a></li><li style="margin-bottom:5px;"><a href="bachelor-of-science-in-finance-6755.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6755. Bachelor of Science in Finance</a></li><li style="margin-bottom:5px;"><a href="asia-urged-to-boost-climate-finance-6754.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6754. Asia urged to boost climate finance</a></li><li style="margin-bottom:5px;"><a href="tech-report-climate-shocks-carbon-exposure-and-uncertainty-challe-6753.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6753. Tech Report: Climate Shocks, Carbon Exposure and Uncertainty Challenge Africa’s Banking Stability Metrics</a></li><li style="margin-bottom:5px;"><a href="tech-report-cdp-2026-mercialys-retains-its-place-on-the-climate-a-6752.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6752. Tech Report: CDP 2026: Mercialys retains its place on the Climate A List</a></li><li style="margin-bottom:5px;"><a href="cop31-and-bangladeshs-growing-climate-finance-dilemma-6751.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6751. COP31 and Bangladesh’s growing climate finance dilemma</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

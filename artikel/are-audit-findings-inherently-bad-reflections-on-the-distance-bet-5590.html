@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Are &quot;Audit Findings&quot; Inherently Bad? — Reflections on the Distance Between Auditing and On-Site Operations from an Account Inventory</title>
+    <meta name="description" content="The other day, I was consulted about internal auditing, which gave me a lot to think about, so I'm jotting this down casually. Rather than being about a sp">
+    <meta name="keywords" content="audit, findings, inherently, reflections, distance, between">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/are-audit-findings-inherently-bad-reflections-on-the-distance-bet-5590.html">
+    <meta property="og:title" content="Are &quot;Audit Findings&quot; Inherently Bad? — Reflections on the Distance Between Auditing and On-Site Operations from an Account Inventory">
+    <meta property="og:description" content="The other day, I was consulted about internal auditing, which gave me a lot to think about, so I'm jotting this down casually. Rather than being about a sp">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/342738314/rectangle_large_type_2_c2cbb969db4f9f42652e6f6e1ed336b3.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/are-audit-findings-inherently-bad-reflections-on-the-distance-bet-5590.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Are \"Audit Findings\" Inherently Bad? — Reflections on the Distance Between Auditing and On-Site Operations fro", "image": ["https://assets.st-note.com/production/uploads/images/342738314/rectangle_large_type_2_c2cbb969db4f9f42652e6f6e1ed336b3.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-11-29T22:31:00", "dateModified": "2026-12-05T15:52:40.147536", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/are-audit-findings-inherently-bad-reflections-on-the-distance-bet-5590.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua5menit/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Are \"Audit Findings\" Inherently Bad? — Reflections on the Distance Between Auditing and On-Site Operations fro", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/are-audit-findings-inherently-bad-reflections-on-the-distance-bet-5590.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Are \"Audit Findings\" Inherently Bad? — Reflections on the Distance Between Audit?", "acceptedAnswer": {"@type": "Answer", "text": "The other day, I was consulted about internal auditing, which gave me a lot to think about, so I'm jotting this down casually. Rather than being about a specific organization, I hope you can read it as a \"relatable scenario.\"."}}, {"@type": "Question", "name": "What are the key details about Are \"Audit Findings\" Inherently Bad? — Reflections on the Distance Between Audit?", "acceptedAnswer": {"@type": "Answer", "text": "During an inventory of system user accounts, situations were uncovered where accounts of former employees remained, or old permissions were still left active after personnel transfers. It's a common story."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-11-29T22:31:00">
+    <meta property="article:modified_time" content="2026-12-05T15:52:40.147536">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Are &quot;Audit Findings&quot; Inherently Bad? — Reflections on the Distance Between Auditing and On-Site Operations from an Account Inventory">
+    <meta name="twitter:description" content="The other day, I was consulted about internal auditing, which gave me a lot to think about, so I'm jotting this down casually. Rather than being about a sp">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/342738314/rectangle_large_type_2_c2cbb969db4f9f42652e6f6e1ed336b3.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Are "Audit Findings" Inherently Bad? — Reflections on the Distance Between Auditing and On-Site Operations from an Account Inventory</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 29 Nov 2026 &bull; ⏱️ 6 min read (1128 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Are &quot;Audit Findings&quot; Inherently Bad? — Reflections on the Distance Between Auditing and On-Site Operations from an Account Inventory%20https://railfansday.github.io/artikelsemua5menit/artikel/are-audit-findings-inherently-bad-reflections-on-the-distance-bet-5590.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Are &quot;Audit Findings&quot; Inherently Bad? — Reflections on the Distance Between Auditing and On-Site Operations from an Account Inventory&url=https://railfansday.github.io/artikelsemua5menit/artikel/are-audit-findings-inherently-bad-reflections-on-the-distance-bet-5590.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>The other day, I was consulted about internal auditing, which gave me a lot to think about, so I'm jotting this down casually.</li><li style='margin-bottom:6px;'>During an inventory of system user accounts, situations were uncovered where accounts of former employees remained, or old permissions were still left active after personnel transfers.</li><li style='margin-bottom:6px;'>According to recent reports, the prerequisite here is the internal regulations regarding account management.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-5590"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-5590"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-5590"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" account="" alt="Are " an="" and="" audit="" auditing="" bad?="" between="" distance="" findings"="" from="" inherently="" inventory"="" loading="lazy" on="" on-site="" operations="" reflections="" src="https://assets.st-note.com/production/uploads/images/342738314/rectangle_large_type_2_c2cbb969db4f9f42652e6f6e1ed336b3.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;" the="" —=""/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-5590">The other day, I was consulted about internal auditing, which gave me a lot to think about, so I'm jotting this down casually. Rather than being about a specific organization, I hope you can read it as a "relatable scenario.".</p>
+<p>During an inventory of system user accounts, situations were uncovered where accounts of former employees remained, or old permissions were still left active after personnel transfers. It's a common story.</p>
+<p>According to recent reports, the prerequisite here is the internal regulations regarding account management. In this organization, it was stipulated that on-site managers were responsible for managing the deletion of accounts for departing employees and the granting or revoking of file and folder permissions associated with personnel transfers.</p>
+<p>It has been revealed that if internal regulations stipulate that "on-site managers manage it," then the responsibility for execution lies with the on-site managers. It only makes sense that interviews, direct findings, and requests for corrective action should first be directed to the on-site managers.</p>
+<p>Furthermore, in this case, the following conditions were all present:.</p>
+<p>Permissions were being granted on a daily basis, so it wasn't a matter of not knowing how to do it.</p>
+<p>It wasn't as if proper notice hadn't been given.</p>
+<p>The on-site managers were department-level managers, so there was no way they couldn't be aware of retirements or transfers.</p>
+<p>Recent findings suggest that in other words, excuses like "I didn't know" or "I couldn't do it" hardly hold water. There is sufficient basis to flag this as an operational deficiency.</p>
+<p>So, what about the IT department that created the internal regulations for account management?</p>
+<p>According to recent reports, the internal regulations were officially approved within the organization. If the IT department is operating in accordance with them, no regulatory violation (compliance breach) has occurred. Violations can only be pointed out to the party that failed to fulfill its obligations.</p>
+<p>However, even after operating according to internal regulations, the fact emerged that permission management was still not being carried out. This is not a "violation," but rather an problem of "control design not functioning properly." Although it is of a different nature, raising it as an issue in itself is entirely legitimate.</p>
+<p>So, breaking it down, it looks like this:.</p>
+<p>For on-site managers, point out non-compliance with internal regulations and request corrective action.</p>
+<p>For the IT department, concern a request for improvement to review the internal regulations as a design issue.</p>
+<p>This set of internal regulations was essentially designed to rely on self-regulation (self-checks). And the following three things were not defined:.</p>
+<p>Trigger: When should the inventory take place?</p>
+<p>Reporting: To whom and how should the completed work be reported?</p>
+<p>Verification: Who alerts personnel who have failed to carry it out?</p>
+<p>The greatest vulnerability of controls that rely solely on self-inspections is that nobody notices when they are not carried out. Adding triggers, reporting, and verification is, I believe, the baseline approach to preventing recurrence.</p>
+<p>Another factor I consider crucial is the tone of voice.</p>
+<p>It has been revealed that if you just tell the IT department to "manage accounts properly," it sounds as though the IT department is expected to shoulder everything. However, the right way to manage permissions aligned with actual business operations can only be determined on the ground. Only operational leaders who understand the work can judge who needs access to which folder and for what purpose. Therefore, the internal policy itself—that the business units manage permissions—is actually quite sensible.</p>
+<p id="sec-mid-5590">Thus, the requests for improvement should be phrased not to refute the existing policy, but to reinforce it.</p>
+<p>Maintain the policy that "operational leaders handle management".</p>
+<p>Build mechanisms on top of that for triggers, reporting, and verification.</p>
+<p>Lead with facts: instead of saying "there is a problem with the internal rules," state that "as a result of leaving operation solely to internal rules, it was confirmed that permission management was not being carried out".</p>
+<p>State the verified facts and link them to their root causes, rather than using evaluative language. I believe this is the key to having recommendations accepted.</p>
+<p>I also heard that in this case, the audit department issued a draft report framed as an "audit finding" directly to the IT department from the start, which began causing friction in their relationship.</p>
+<p>Recent findings suggest that the term "audit finding" is inevitably disliked. It also raises concerns about whether receiving a finding will lower performance evaluations, but since this depends on the specific organization's system, there is no universal answer.</p>
+<p>This is merely my speculation, but perhaps the feeling of being blamed plays a much larger role in sparking defensiveness than whether it directly affects performance reviews.</p>
+<p>Personally, I believe that having findings arise is not inherently unnatural. In an organization running complex operations, failing to find a single control deficiency is something that should actually be viewed with caution. However, having zero findings does not necessarily mean there is a problem, either. There are cases where controls genuinely function well, so this must be evaluated alongside the scope and depth of the audit.</p>
+<p>It is just my guess, but whether an organization is healthy or not seems to be reflected less in the number of findings and more in how repeatedly it improves upon receiving them. Findings are simply the raw material for making an organization better.</p>
+<p>In terms of standard audit practices, the following measures can be considered.</p>
+<p>Align the facts with frontline teams and related departments before issuing the report.</p>
+<p>It has been revealed that categorize the nature of the findings (e.g., operational deficiency vs. design glitch) for each counterpart.</p>
+<p>Confirm in advance whether improvement requests entail response deadlines or follow-ups.</p>
+<p>According to recent reports, the second point is particularly crucial. If things end up taking the form of "pointing out a violation to a department that was merely acting in accordance with internal regulations," as occurred this time, it becomes difficult for them to accept the finding. Clarifying what is being called into question, whose responsibility it is, and what kind of responsibility is at stake also serves to protect working relationships.</p>
+<p>Point out the glitch to the frontline manager as an operational deficiency and request corrective action.</p>
+<p>Submit an improvement request to the Information Systems Department as a design issue to revise internal regulations.</p>
+<p>Maintain the policy of frontline teams managing privileges, while adding triggers, reporting, and reviews.</p>
+<p>Frame descriptions starting with facts rather than evaluative judgments.</p>
+<p>Findings are not tools for blame, but materials for driving continuous improvement.</p>
+<p>I believe the best outcome is when we can establish a structure where auditors and auditees do not have to view each other as adversaries.</p>
+<p id="sec-end-5590">*This article outlines general perspectives and does not presuppose the audit regulations or systems of any specific organization.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="even-after-planting-5-vulnerabilities-the-standard-procedure-yiel-4865.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Even After Planting 5 Vulnerabilities, the Standard Procedure Yielded 0 &quot;Confirmed&quot; Findings: Testing Cloudflare&#x27;s security-audit-skill</a></li><li><a href="tech-report-the-unsolved-problems-ai-solved-were-they-actually-so-6059.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: The &#x27;Unsolved Problems&#x27; AI Solved: Were They Actually Solved Long Ago? The True Distance Between AI and Mathematics Seen Through the Erdős Problems</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b143347d7b44c398a681766f0a9a51f&amp;url=https%3a%2f%2fnote.com%2fogaru_rep%2fn%2fn5d66d9079ac8%3fhl%3den&amp;c=17888094247842859366&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="budget-conscious-viewers-decrease-spending-on-streaming-5591.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #5591. Budget-Conscious Viewers Decrease Spending on Streaming</a></div>
+        <div><a href="new-nfu-cymru-survey-outlines-family-farms-overwhelmed-by-burdens-5589.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #5589. New NFU Cymru survey outlines family farms overwhelmed  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-the-unsolved-problems-ai-solved-were-they-actually-so-6059.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6059. Tech Report: The 'Unsolved Problems' AI Solved: Were They Actually Solved Long Ago? The True Distance Between AI and Mathematics Seen Through the Erdős Problems
+        </a>
+        
+        <a href="even-after-planting-5-vulnerabilities-the-standard-procedure-yiel-4865.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4865. Even After Planting 5 Vulnerabilities, the Standard Procedure Yielded 0 "Confirmed" Findings: Testing Cloudflare's security-audit-skill
+        </a>
+        
+        <a href="industry-news-the-distance-between-creating-strategy-and-executin-1128.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1128. Industry News: The Distance Between "Creating" Strategy and "Executing" It
+        </a>
+        
+        <a href="latest-update-whats-the-difference-between-btc-coin-and-strategy--6637.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6637. Latest Update: What's the Difference Between BTC, COIN, and Strategy? Comparing 3 Gateways to Crypto Investing
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="the-25-best-movies-of-2026-6762.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6762. The 25 Best Movies of 2026</a></li><li style="margin-bottom:5px;"><a href="the-25-best-movies-of-2026-ranked-6761.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6761. The 25 Best Movies of 2026, Ranked</a></li><li style="margin-bottom:5px;"><a href="vetos-europe-wins-world-finance-carbon-award-2026-for-innovation--6760.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6760. Vetos Europe wins World Finance Carbon Award 2026 for innovation in beef supply-chain decarbonisation</a></li><li style="margin-bottom:5px;"><a href="breaking-global-food-cold-chain-market-report-trends-forecast-and-6759.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6759. Breaking: Global Food Cold Chain Market Report: Trends, Forecast, and Competitive Analysis to 2035 | $230 Billion Opportunity Driven by IoT Monitoring and Ready-to-Eat Demand</a></li><li style="margin-bottom:5px;"><a href="breaking-global-bioavailable-nutrient-food-market-report-2027-203-6758.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6758. Breaking: Global Bioavailable Nutrient Food Market Report, 2027-2035: Trends, Forecast, and Competitive Analysis | Market to Reach $78 Billion at 15% CAGR as Functional Foods Surge</a></li><li style="margin-bottom:5px;"><a href="breeze-airways-cyber-monday-and-travel-tuesday-2026-flight-deals--6757.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6757. Breeze Airways Cyber Monday and Travel Tuesday 2026 Flight Deals: 50% Off* Base Fares on Round-Trip Flights</a></li><li style="margin-bottom:5px;"><a href="kayak-decodes-how-to-turn-travel-trends-into-price-hacked-trips-f-6756.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6756. KAYAK Decodes: How to Turn Travel Trends into Price-Hacked Trips for 2027</a></li><li style="margin-bottom:5px;"><a href="bachelor-of-science-in-finance-6755.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6755. Bachelor of Science in Finance</a></li><li style="margin-bottom:5px;"><a href="asia-urged-to-boost-climate-finance-6754.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6754. Asia urged to boost climate finance</a></li><li style="margin-bottom:5px;"><a href="tech-report-climate-shocks-carbon-exposure-and-uncertainty-challe-6753.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6753. Tech Report: Climate Shocks, Carbon Exposure and Uncertainty Challenge Africa’s Banking Stability Metrics</a></li><li style="margin-bottom:5px;"><a href="tech-report-cdp-2026-mercialys-retains-its-place-on-the-climate-a-6752.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6752. Tech Report: CDP 2026: Mercialys retains its place on the Climate A List</a></li><li style="margin-bottom:5px;"><a href="cop31-and-bangladeshs-growing-climate-finance-dilemma-6751.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6751. COP31 and Bangladesh’s growing climate finance dilemma</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
