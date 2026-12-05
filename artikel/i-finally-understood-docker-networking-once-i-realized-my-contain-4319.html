@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I finally understood Docker networking once I realized my containers only need three network types</title>
+    <meta name="description" content="Recent findings suggest that last month I was migrating from Trilium to Wiki.js as my homelab’s central hub, and while deploying, it threw a &quot;failed to cre">
+    <meta name="keywords" content="finally, understood, docker, networking, once, realized">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/i-finally-understood-docker-networking-once-i-realized-my-contain-4319.html">
+    <meta property="og:title" content="I finally understood Docker networking once I realized my containers only need three network types">
+    <meta property="og:description" content="Recent findings suggest that last month I was migrating from Trilium to Wiki.js as my homelab’s central hub, and while deploying, it threw a &quot;failed to cre">
+    <meta property="og:image" content="https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/docker-networking-docs-on-monitor.jpeg?w=1600&h=900&fit=crop">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/i-finally-understood-docker-networking-once-i-realized-my-contain-4319.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "I finally understood Docker networking once I realized my containers only need three network types", "image": ["https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/docker-networking-docs-on-monitor.jpeg?w=1600&h=900&fit=crop"], "datePublished": "2026-12-04T18:00:22Z", "dateModified": "2026-12-05T05:33:11.470441", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/i-finally-understood-docker-networking-once-i-realized-my-contain-4319.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua5menit/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "I finally understood Docker networking once I realized my containers only need three network types", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/i-finally-understood-docker-networking-once-i-realized-my-contain-4319.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding I finally understood Docker networking once I realized my containers only need t?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that last month I was migrating from Trilium to Wiki.js as my homelab’s central hub, and while deploying, it threw a \"failed to create network wikijs_wikinet: ... all predefined address pools have been fully subnetted\" error. After going through my notes, I noticed this wasn’"}}, {"@type": "Question", "name": "What are the key details about I finally understood Docker networking once I realized my containers only need t?", "acceptedAnswer": {"@type": "Answer", "text": "After all these past events, I decided to dig deeper into Docker networks and make sense of all these complications by assigning my stacks to only three network types."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-04T18:00:22Z">
+    <meta property="article:modified_time" content="2026-12-05T05:33:11.470441">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="I finally understood Docker networking once I realized my containers only need three network types">
+    <meta name="twitter:description" content="Recent findings suggest that last month I was migrating from Trilium to Wiki.js as my homelab’s central hub, and while deploying, it threw a &quot;failed to cre">
+    <meta name="twitter:image" content="https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/docker-networking-docs-on-monitor.jpeg?w=1600&h=900&fit=crop">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>I finally understood Docker networking once I realized my containers only need three network types</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 04 Dec 2026 &bull; ⏱️ 6 min read (1102 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=I finally understood Docker networking once I realized my containers only need three network types%20https://railfansday.github.io/artikelsemua5menit/artikel/i-finally-understood-docker-networking-once-i-realized-my-contain-4319.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=I finally understood Docker networking once I realized my containers only need three network types&url=https://railfansday.github.io/artikelsemua5menit/artikel/i-finally-understood-docker-networking-once-i-realized-my-contain-4319.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Recent findings suggest that last month I was migrating from Trilium to Wiki.js as my homelab’s central hub, and while deploying, it threw a "failed to create network wikijs_wikinet: ...</li><li style='margin-bottom:6px;'>After all these past events, I decided to dig deeper into Docker networks and make sense of all these complications by assigning my stacks to only three network types.</li><li style='margin-bottom:6px;'>On paper Docker networking looks simple enough to understand at first glance.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-4319"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-4319"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-4319"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="I finally understood Docker networking once I realized my containers only need three network types" loading="lazy" src="https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/docker-networking-docs-on-monitor.jpeg?w=1600&amp;h=900&amp;fit=crop" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-4319">Recent findings suggest that last month I was migrating from Trilium to Wiki.js as my homelab’s central hub, and while deploying, it threw a "failed to create network wikijs_wikinet: ... all predefined address pools have been fully subnetted" error. After going through my notes, I noticed this wasn’t the first time a deployment was interrupted by similar errors. Even more disturbing, last week I randomly tried to open the AdGuard Home (AGH) admin dashboard, but it didn’t open. When I checked the container, it was showing as running in Portainer. Later I found out that after a reboot AGH detached itself from the Docker network.</p>
+<p>After all these past events, I decided to dig deeper into Docker networks and make sense of all these complications by assigning my stacks to only three network types.</p>
+<p>On paper Docker networking looks simple enough to understand at first glance. Docker creates a new virtual switch on the host while installing, called docker0, which docker run uses. After that, every new network gets its own switch, br-xxxx, and most of the time, at least for me, that's where my containers sit (when deployed via Compose). And when we create a new container, it gets connected to that virtual switch and gets its own private IP from its subnet, usually 172.x.x.x.</p>
+<p>According to recent reports, now, why even a fresh network each time? It is Docker’s default nature to create a new network for each stack, _default by default, or a custom name if you define one. And via that network a virtual bridge is created to talk between the containers inside the stack and to another container/stack if configured (I will explain this in the later section).</p>
+<p>For instance, with my Wiki.js situation, I asked an AI agent to give me the compose file, and it gave me one with the wikijs_wikinet network inside it. That was why instead of wikijs_default, the error showed the custom name. Now, why the “pool exhausted” error? With every new stack deployment, Docker assigns a huge /16-sized block from a pool with room for around 30 networks, so, in my case, I already had more than 30 stacks (20+ running) in my homelab, and the list was most probably already used up.</p>
+<p>Honestly, before these recurring errors, I never intentionally used networks: blocks, or if I used them, I didn’t try to understand them. AGH's detach was solved by giving its network a fixed name in the YAML. The story doesn’t end here; that was only the first half. The second half is ports:, and AGH taught me that one too. In my previous deployments I used a plain mapping, 8443:443, which opened the port on every address the server had, including LAN and Tailscale. So, when I set up encrypted DNS, since Tailscale already had 8443, AGH couldn’t claim it. The fix was simple: binding to LAN IP worked in my case.</p>
+<p>No doubt an isolated private network is good for those stacks that usually don't need to talk to other stacks. But it started creating a problem when I put a reverse proxy in front. Problem because a proxy's whole purpose is to reach every app. For instance, I use Pangolin’s connector and Nginx Proxy Manager (NPM) as reverse proxies in my homelab. Why both, and which one is better? I have already covered it many times previously, so I won’t explain today.</p>
+<p id="sec-mid-4319">There are usually two ways to do it. Either have my proxies join every stack’s network, which is messy, or use the easy way: create a shared network and have the stacks and the proxies join that shared network. In my case, I went with the second method, created a shared network “homelab_net,” and redeployed the stacks with it as an external network.</p>
+<p>It looks straightforward and all good, but it comes with a few costs. The first and most overlooked one is name collision. You might already know that two containers can’t be named the same, but the rule doesn't apply to services. Two or more services can be named the same as long as they are in different stacks. So, if two stacks’ database services are named db, and they are in the same shared network, a single lookup can return both containers.</p>
+<p>In a recent development, another cost is that everything can reach everything if they share the same network, and it can be harmful and extend the blast radius. For example, if my qBittorrent is ever compromised, the radius extends to the other sensitive containers sitting inside the same network, like Vaultwarden. Note that it is not an open door; it is just a wider path to attack. A simple fix? The app on the shared network, and its database on a private stack network.</p>
+<p>Recent findings suggest that first isolated private network and then shared, both look good and justified, right? But it doesn’t go well with every container. Some are built to run alongside the server without any secondary layer, but these networks push the containers behind Docker’s NAT. For those containers, host mode is the only solution.</p>
+<p>Sources indicate that host mode lets containers skip the virtual bridge entirely and use the server’s network directly. The benefit? It looks like an app installed directly on the server, but still containerized. No private IP, no NAT, ports: are ignored, and the app listens on the server’s ports. The best examples in my stacks are Beszel, Home Assistant (HA), and NetAlertX.</p>
+<p>Sources indicate that beszel has to measure the real network interfaces, HA has to hear devices announcing themselves, and NetAlertX has to scan the LAN directly. With a NAT in-between, these won’t work properly. But again, in this way, these see everything on the server, every container, and every network interface, and they can use any ports. So, the responsibility falls on my shoulders to manage things like port clashes, etc.</p>
+<p>After a lot of experiments, failures, and errors, I settled on these three network types. For most homelab owners like me, these three are enough, but other drivers exist and are useful in specific scenarios. The other four are none, overlay, ipvlan, and macvlan. Each solves different problems like several hosts or a strict switch, but those don't fit a single home server. I am not saying nobody needs them. In more than a year of homelabbing, I haven’t needed them. Today, I understand each container’s needs and the network it requires.</p>
+<p id="sec-end-4319">Docker runs apps in isolated containers and connects them through its own virtual networks, from per-stack bridges to the host's network directly.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="latest-update-does-mounting-a-camera-on-a-motorcycle-make-riders--3602.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: Does Mounting a Camera on a Motorcycle Make Riders Calmer or More Aggressive? An Exploration of the Differences Among Three Types of Cameras Based on Psychology</a></li><li><a href="what-is-the-physical-internet-explaining-the-upcoming-network-con-5230.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">What Is the Physical Internet? Explaining the Upcoming Network Concept That Will Transform the Future of Logistics</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b13a216bbb74596903649551a4178ec&amp;url=https%3a%2f%2fwww.xda-developers.com%2funderstood-docker-networking-realized-containers-need-three-network-types%2f&amp;c=1652602085746964764&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="docker-sandboxes-flaw-could-leak-ai-api-keys-through-agent-kits-4320.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #4320. Docker Sandboxes Flaw Could Leak AI API Keys Through Ag</a></div>
+        <div><a href="dockers-upcoming-custom-vmm-leaves-wsl-2-in-the-dust-running-wind-4318.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #4318. Docker’s upcoming custom VMM leaves WSL 2 in the dust,  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="latest-update-does-mounting-a-camera-on-a-motorcycle-make-riders--3602.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3602. Latest Update: Does Mounting a Camera on a Motorcycle Make Riders Calmer or More Aggressive? An Exploration of the Differences Among Three Types of Cameras Based on Psychology
+        </a>
+        
+        <a href="perspectives-on-choosing-a-condo-without-regrets-learned-from-exp-5264.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5264. Perspectives on 'Choosing a Condo Without Regrets' Learned from Experience in Three Fields: Upcoming Construction Sales, Real Estate Brokerage, and Property Management
+        </a>
+        
+        <a href="latest-update-why-supply-chains-need-to-prepare-for-a-different-k-5238.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5238. Latest Update: Why Supply Chains Need To Prepare For A Different Kind Of Peak Holiday Season
+        </a>
+        
+        <a href="tech-report-the-16-trillion-problem-hiding-in-plain-sight-why-sup-5236.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5236. Tech Report: The $1.6 Trillion Problem Hiding In Plain Sight: Why Supply Chains Need Orchestration Beyond Visibility
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="zillow-forecasts-2027-to-be-slowest-year-for-home-sales-since-201-5274.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5274. Zillow forecasts 2027 to be slowest year for home sales since 2011</a></li><li style="margin-bottom:5px;"><a href="latest-update-2027-housing-forecast-released-heres-what-to-expect-5273.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5273. Latest Update: 2027 housing forecast released: Here&#x27;s what to expect next year</a></li><li style="margin-bottom:5px;"><a href="tech-report-mortgage-rates-to-average-71-in-2027-redfin-forecasts-5272.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5272. Tech Report: Mortgage rates to average 7.1% in 2027, Redfin forecasts</a></li><li style="margin-bottom:5px;"><a href="tangerine-mortgage-review-2026-5271.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5271. Tangerine Mortgage Review 2026</a></li><li style="margin-bottom:5px;"><a href="average-us-real-estate-commission-dips-to-546-as-discount-models--5270.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5270. Average U.S. real estate commission dips to 5.46% as discount models gain ground</a></li><li style="margin-bottom:5px;"><a href="how-the-mandatory-registration-of-inherited-property-will-be-test-5269.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5269. How the Mandatory Registration of Inherited Property Will Be Tested in the Real Estate Notary Exam</a></li><li style="margin-bottom:5px;"><a href="tech-report-how-to-start-and-progress-with-real-estate-notary-tak-5268.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5268. Tech Report: How to Start and Progress with Real Estate Notary (Takken) Study? Explaining the 5 Steps to Passing</a></li><li style="margin-bottom:5px;"><a href="latest-update-where-the-major-real-estate-commission-lawsuits-sta-5267.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5267. Latest Update: Where the major real estate commission lawsuits stand now</a></li><li style="margin-bottom:5px;"><a href="howard-hanna-agents-know-the-future-of-real-estate-is-already-her-5266.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5266. Howard Hanna agents know the future of real estate is already here</a></li><li style="margin-bottom:5px;"><a href="what-can-retaining-corporate-legal-counsel-prevent-3-perspectives-5265.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5265. What Can Retaining Corporate Legal Counsel Prevent? 3 Perspectives for Real Estate Companies Considering Legal Counsel</a></li><li style="margin-bottom:5px;"><a href="perspectives-on-choosing-a-condo-without-regrets-learned-from-exp-5264.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5264. Perspectives on &#x27;Choosing a Condo Without Regrets&#x27; Learned from Experience in Three Fields: Upcoming Construction Sales, Real Estate Brokerage, and Property Management</a></li><li style="margin-bottom:5px;"><a href="hellonation-explains-reynolds-lake-oconee-living-options-with-ins-5263.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5263. HelloNation Explains Reynolds Lake Oconee Living Options With Insights From Real Estate Expert Brian Quinn</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
