@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RSA Was Not Broken. But Mac's SSH Put Post-Quantum Cryptography on the Back Burner</title>
+    <meta name="description" content="Rumors that &quot;Anthropic broke cryptography with AI&quot; had been circulating since around November 30. On Hacker News, a leaked paper title scored over 400 poin">
+    <meta name="keywords" content="broken, post, quantum, cryptography, back, burner">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/rsa-was-not-broken-but-macs-ssh-put-post-quantum-cryptography-on--3509.html">
+    <meta property="og:title" content="RSA Was Not Broken. But Mac's SSH Put Post-Quantum Cryptography on the Back Burner">
+    <meta property="og:description" content="Rumors that &quot;Anthropic broke cryptography with AI&quot; had been circulating since around November 30. On Hacker News, a leaked paper title scored over 400 poin">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/343400906/rectangle_large_type_2_b6db1678e06e40e3ca1357087c4ac261.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/rsa-was-not-broken-but-macs-ssh-put-post-quantum-cryptography-on--3509.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "RSA Was Not Broken. But Mac's SSH Put Post-Quantum Cryptography on the Back Burner", "image": ["https://assets.st-note.com/production/uploads/images/343400906/rectangle_large_type_2_b6db1678e06e40e3ca1357087c4ac261.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-01T05:03:00", "dateModified": "2026-12-04T21:36:49.741938", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/rsa-was-not-broken-but-macs-ssh-put-post-quantum-cryptography-on--3509.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua5menit/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "RSA Was Not Broken. But Mac's SSH Put Post-Quantum Cryptography on the Back Burner", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/rsa-was-not-broken-but-macs-ssh-put-post-quantum-cryptography-on--3509.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding RSA Was Not Broken. But Mac's SSH Put Post-Quantum Cryptography on the Back Burn?", "acceptedAnswer": {"@type": "Answer", "text": "Rumors that \"Anthropic broke cryptography with AI\" had been circulating since around November 30. On Hacker News, a leaked paper title scored over 400 points, and in the Japanese-speaking community, an article titled \"RSA encryption was not broken\" gathered 244 bookmarks on Hatena Bookmark."}}, {"@type": "Question", "name": "What are the key details about RSA Was Not Broken. But Mac's SSH Put Post-Quantum Cryptography on the Back Burn?", "acceptedAnswer": {"@type": "Answer", "text": "To state the conclusion first: RSA was not broken, nor is the post-quantum cryptography currently in use in any imminent danger. However, just in case, I checked whether my own Mac was properly using post-quantum cryptography, and found that only macOS's default ssh failed to select a post-quantum s"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-01T05:03:00">
+    <meta property="article:modified_time" content="2026-12-04T21:36:49.741938">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="RSA Was Not Broken. But Mac's SSH Put Post-Quantum Cryptography on the Back Burner">
+    <meta name="twitter:description" content="Rumors that &quot;Anthropic broke cryptography with AI&quot; had been circulating since around November 30. On Hacker News, a leaked paper title scored over 400 poin">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/343400906/rectangle_large_type_2_b6db1678e06e40e3ca1357087c4ac261.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>RSA Was Not Broken. But Mac's SSH Put Post-Quantum Cryptography on the Back Burner</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 01 Dec 2026 &bull; ⏱️ 5 min read (999 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=RSA Was Not Broken. But Mac's SSH Put Post-Quantum Cryptography on the Back Burner%20https://railfansday.github.io/artikelsemua5menit/artikel/rsa-was-not-broken-but-macs-ssh-put-post-quantum-cryptography-on--3509.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=RSA Was Not Broken. But Mac's SSH Put Post-Quantum Cryptography on the Back Burner&url=https://railfansday.github.io/artikelsemua5menit/artikel/rsa-was-not-broken-but-macs-ssh-put-post-quantum-cryptography-on--3509.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Rumors that "Anthropic broke cryptography with AI" had been circulating since around November 30.</li><li style='margin-bottom:6px;'>To state the conclusion first: RSA was not broken, nor is the post-quantum cryptography currently in use in any imminent danger.</li><li style='margin-bottom:6px;'>How to check whether your Mac's ssh and HTTPS connections use post-quantum cryptography.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-3509"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-3509"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-3509"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="RSA Was Not Broken. But Mac's SSH Put Post-Quantum Cryptography on the Back Burner" loading="lazy" src="https://assets.st-note.com/production/uploads/images/343400906/rectangle_large_type_2_b6db1678e06e40e3ca1357087c4ac261.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-3509">Rumors that "Anthropic broke cryptography with AI" had been circulating since around November 30. On Hacker News, a leaked paper title scored over 400 points, and in the Japanese-speaking community, an article titled "RSA encryption was not broken" gathered 244 bookmarks on Hatena Bookmark.</p>
+<p>To state the conclusion first: RSA was not broken, nor is the post-quantum cryptography currently in use in any imminent danger. However, just in case, I checked whether my own Mac was properly using post-quantum cryptography, and found that only macOS's default ssh failed to select a post-quantum scheme, even when the remote server supported it.</p>
+<p>What you will learn in this article:.</p>
+<p>What actually happened with Anthropic's paper.</p>
+<p>How to check whether your Mac's ssh and HTTPS connections use post-quantum cryptography.</p>
+<p>A one-line configuration to switch macOS's ssh to a post-quantum scheme.</p>
+<p>The test environment was macOS 26.4, OpenSSH_10.2p1 (standard macOS build), Python 3 (OpenSSL 3.6.4), and Node.js v26.5.1.</p>
+<p>According to an initial evaluation published on November 30 by the cryptography research group CIRG, what Anthropic demonstrated was an algorithm to solve certain lattice-based cryptography problems (parts of Ring-LWE and Module-LWE) using a quantum computer.</p>
+<p>There are three key takeaways from CIRG's evaluation:.</p>
+<p>Attacks on classical computers have not gotten any faster.</p>
+<p>When applied to NIST's post-quantum standards (ML-KEM and ML-DSA), it requires far more computation than previously known attacks. CIRG describes it as "galactic" in scale.</p>
+<p>The transition to post-quantum cryptography should continue, and they recommend using "hybrid" approaches that combine multiple schemes.</p>
+<p>Cloudflare also published an article on December 1 stating that "post-quantum cryptography is still safe," noting that an attack would require a quantum computer that doesn't exist yet and a computation time longer than the lifetime of the galaxy. RSA wasn't even the subject of this paper to begin with.</p>
+<p>So, there's no need to panic and shut anything down. Following CIRG's recommendation to verify "whether you are properly using hybrid post-quantum schemes" is a far more worthwhile effort. The reason to hurry into post-quantum cryptography is to prepare against "harvest now, decrypt later" attacks—recording today's traffic to crack it once quantum computers arrive—so if you aren't using it yet, now is a good time to switch.</p>
+<p>First, let's see if Mac's ssh supports post-quantum schemes.</p>
+<p>In my environment running OpenSSH_10.2p1, both `mlkem768x25519-sha256` and `sntrup761x25519-sha512` were supported. Both are hybrid schemes combining classical and post-quantum methods.</p>
+<p>Next, let's check which scheme was actually chosen upon connecting. Adding `-v` outputs connection details.</p>
+<p>Recent findings suggest that this is a conventional method, not post-quantum cryptography. GitHub supports post-quantum algorithms, so the glitch does not lie on their end. I also tested with GitLab and Bitbucket, and in both cases, `ecdh-sha2-nistp256` was selected as well.</p>
+<p>You can check the configuration that ssh ultimately uses with the following command.</p>
+<p>Sources indicate that at the very top of the list was `ecdh-sha2-nistp256`. In OpenSSH 10's original defaults, the top entry is the post-quantum `mlkem768x25519-sha256`.</p>
+<p id="sec-mid-3509">Tracing the configuration files revealed that `/etc/ssh/ssh_config.d/100-macos.conf` includes `/etc/ssh/crypto.conf`, and its actual file `/etc/ssh/crypto/apple.conf` contained the following.</p>
+<p>`^` means "place at the top of the default list." Because ssh chooses the first algorithm in the list that the other side also supports, the leading `ecdh-sha2-nistp256` is chosen first even if the other side supports post-quantum cryptography. Since there is no explanation for why Apple arranges them in this order, I will refrain from speculating here. What can be stated as fact is that if you use macOS's default ssh as is, a post-quantum algorithm will not be selected when connecting to GitHub, GitLab, or Bitbucket.</p>
+<p>Add the following two lines to the top of your `~/.ssh/config`.</p>
+<p>Since ssh operates on a "first configuration read wins" basis, what you write in your own config file takes precedence over the macOS settings read later. Because it merely places the post-quantum algorithm at the top using `^`, `ecdh-sha2-nistp256` remains further down the list, so there is no concern about being unable to connect to older servers.</p>
+<p>All three—GitHub, GitLab, and Bitbucket—switched to `mlkem768x25519-sha256`. Authentication continues to pass without issue.</p>
+<p>It has been revealed that on the other hand, my home NAS (OpenSSH_9.2p1) remained on `curve25519-sha256` even after changing the settings. This is because the NAS side does not offer post-quantum algorithms, so it cannot be fixed via settings on the Mac side. You will need to upgrade the ssh on the NAS side or review its configuration.</p>
+<p>In a recent development, I took the opportunity to inspect HTTPS as well. Cloudflare's test page returns which key exchange was used for the connection.</p>
+<p>macOS default curl (LibreSSL 3.3.6): `kex=X25519` (no post-quantum protection).</p>
+<p>Apple's default networking API URLSession (the mechanism used by Safari and apps): `kex=X25519MLKEM768`.</p>
+<p>Python 3 (OpenSSL 3.6.4): `kex=X25519MLKEM768`.</p>
+<p>Node.js v26.5.1: `kex=X25519MLKEM768`.</p>
+<p>URLSession, Python, and Node all used post-quantum hybrid methods, working fine out of the box. Only the default curl remains on an older LibreSSL and lacks post-quantum algorithms. If you are transmitting sensitive data from shell scripts, it is safer to use a newer curl from Homebrew or a similar source.</p>
+<p>Anthropic's paper did not break RSA, and the post-quantum cryptography right now in use (ML-KEM) is not in any immediate danger either.</p>
+<p>However, macOS's default ssh prioritizes conventional methods in `apple.conf`, meaning post-quantum algorithms were not being selected when connecting to GitHub, GitLab, and Bitbucket.</p>
+<p>Adding `KexAlgorithms ^mlkem768x25519-sha256` to `~/.ssh/config` switched connections to all three services over to post-quantum methods.</p>
+<p>For HTTPS, URLSession, Python, and Node are already supported, with only the default curl still lacking support.</p>
+<p>In a recent development, rather than trying to verify the rumors, it's faster to run `ssh -v` once on your own Mac. First, check which algorithm your connection is using by running `ssh -v -T git@github.com 2&gt;&amp;1 | grep "kex: algorithm"`.</p>
+<p>CIRG, "Initial Assessment of Anthropic's Findings on Lattice Cryptography" https://cirg.org/statements/1/.</p>
+<p>Cloudflare, "Post-quantum cryptography is still safe" https://blog.cloudflare.com/pq-is-still-safe/.</p>
+<p id="sec-end-3509">Related (Paid): Summarizes defensive settings you should configure in advance on the Claude Code side, based on real-world examples of attacker compromise.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="microsoft-google-anthropic-amazon-openai-and-more-back-urgent-shi-3460.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Microsoft, Google, Anthropic, Amazon, OpenAI, and more back urgent shift to post-quantum cryptography</a></li><li><a href="microsoft-google-anthropic-amazon-openai-and-more-back-urgent-shi-1236.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Microsoft, Google, Anthropic, Amazon, OpenAI, and more back urgent shift to post-quantum cryptography</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b133270247541e093d2c834744a17c8&amp;url=https%3a%2f%2fnote.com%2fhacklog_stealth%2fn%2fneb8820d34599%3fhl%3den&amp;c=11193487390132011123&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="mac-championship-game-2026-matchup-kickoff-time-tv-channel-stream-3510.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #3510. MAC Championship Game: 2026 matchup, kickoff time, TV c</a></div>
+        <div><a href="farmer-mac-announces-tender-offer-for-any-and-all-of-certain-farm-3508.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #3508. Farmer Mac Announces Tender Offer for Any and All of Ce &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="microsoft-google-anthropic-amazon-openai-and-more-back-urgent-shi-3460.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3460. Microsoft, Google, Anthropic, Amazon, OpenAI, and more back urgent shift to post-quantum cryptography
+        </a>
+        
+        <a href="microsoft-google-anthropic-amazon-openai-and-more-back-urgent-shi-1236.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1236. Microsoft, Google, Anthropic, Amazon, OpenAI, and more back urgent shift to post-quantum cryptography
+        </a>
+        
+        <a href="industry-news-cybersecurity-community-calls-for-faster-transition-4173.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4173. Industry News: Cybersecurity Community Calls for Faster Transition to Post-Quantum Cryptography
+        </a>
+        
+        <a href="cleanstart-introduces-post-quantum-cryptography-pqc-readiness-cap-4164.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4164. CleanStart Introduces Post-Quantum Cryptography (PQC) Readiness Capabilities for Containerized Software
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="will-cryptocurrency-disappear-with-the-evolution-of-ai-3-reasons--4194.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4194. Will Cryptocurrency Disappear with the Evolution of AI? 3 Reasons Why Blockchain Is Needed in the AI Era</a></li><li style="margin-bottom:5px;"><a href="employee-interview-wanting-to-show-the-world-the-immense-potentia-4193.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4193. [Employee Interview] Wanting to Show the World the Immense Potential of Blockchain: Striving to Build Better Products in an Autonomous Environment</a></li><li style="margin-bottom:5px;"><a href="breaking-major-crypto-political-donors-lend-trump-media-450-milli-4192.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4192. Breaking: Major crypto political donors lend Trump Media $450 million to help repay debt</a></li><li style="margin-bottom:5px;"><a href="latest-update-bitcoin-sell-off-tests-trump-medias-new-200-million-4191.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4191. Latest Update: Bitcoin sell-off tests Trump Media’s new $200 million loan</a></li><li style="margin-bottom:5px;"><a href="tech-report-trump-media-reportedly-hit-with-margin-call-on-200-mi-4190.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4190. Tech Report: Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets</a></li><li style="margin-bottom:5px;"><a href="tesla-stock-valuation-is-194x-earnings-too-high-as-robotaxi-rival-4189.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4189. Tesla Stock Valuation: Is 194x Earnings Too High As Robotaxi Rivals Multiply?</a></li><li style="margin-bottom:5px;"><a href="industry-news-spacex-stock-forecast-as-tesla-merger-talks-raise-y-4188.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4188. Industry News: SpaceX Stock Forecast as Tesla Merger Talks Raise Year-End Deal Hopes</a></li><li style="margin-bottom:5px;"><a href="tech-report-spacex-tesla-merger-is-getting-closerand-with-it-a-18-4187.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4187. Tech Report: SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile</a></li><li style="margin-bottom:5px;"><a href="the-jomon-philosophy-of-non-ownership-and-its-resonance-with-bloc-4186.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4186. The Jomon Philosophy of &quot;Non-Ownership&quot; and Its Resonance with Blockchain</a></li><li style="margin-bottom:5px;"><a href="5-best-online-casinos-highlighting-blockchain-gamings-potential-4185.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4185. 5 Best Online Casinos Highlighting Blockchain Gaming’s Potential</a></li><li style="margin-bottom:5px;"><a href="latest-update-do-north-korean-hackers-take-weekends-off-a-blockch-4184.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4184. Latest Update: Do North Korean Hackers Take Weekends Off? A Blockchain Study Finds a Pattern</a></li><li style="margin-bottom:5px;"><a href="top-10-web3-development-companies-in-the-world-4183.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4183. Top 10 Web3 Development Companies in the World</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

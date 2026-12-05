@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Story of How My AI-Built Windows App Was Falsely Detected as a &quot;Trojan.&quot; The Full Record of Submitting a Dispute to Microsoft and Getting Approved in About a Day and a Half</title>
+    <meta name="description" content="Last month, I released RefreshDesk, an app exclusively for Windows 11 that cleans up cluttered desktops with a single click. Just before releasing this app">
+    <meta name="keywords" content="story, built, windows, falsely, detected, trojan">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/the-story-of-how-my-ai-built-windows-app-was-falsely-detected-as--3457.html">
+    <meta property="og:title" content="The Story of How My AI-Built Windows App Was Falsely Detected as a &quot;Trojan.&quot; The Full Record of Submitting a Dispute to Microsoft and Getting Approved in About a Day and a Half">
+    <meta property="og:description" content="Last month, I released RefreshDesk, an app exclusively for Windows 11 that cleans up cluttered desktops with a single click. Just before releasing this app">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/343862937/rectangle_large_type_2_47d38cb280eddfd8550b665c565f3d16.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/the-story-of-how-my-ai-built-windows-app-was-falsely-detected-as--3457.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "The Story of How My AI-Built Windows App Was Falsely Detected as a \"Trojan.\" The Full Record of Submitting a D", "image": ["https://assets.st-note.com/production/uploads/images/343862937/rectangle_large_type_2_47d38cb280eddfd8550b665c565f3d16.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-02T05:07:00", "dateModified": "2026-12-04T21:23:39.236678", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/the-story-of-how-my-ai-built-windows-app-was-falsely-detected-as--3457.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua5menit/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "The Story of How My AI-Built Windows App Was Falsely Detected as a \"Trojan.\" The Full Record of Submitting a D", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/the-story-of-how-my-ai-built-windows-app-was-falsely-detected-as--3457.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding The Story of How My AI-Built Windows App Was Falsely Detected as a \"Trojan.\" The?", "acceptedAnswer": {"@type": "Answer", "text": "Last month, I released RefreshDesk, an app exclusively for Windows 11 that cleans up cluttered desktops with a single click."}}, {"@type": "Question", "name": "What are the key details about The Story of How My AI-Built Windows App Was Falsely Detected as a \"Trojan.\" The?", "acceptedAnswer": {"@type": "Answer", "text": "Just before releasing this app, I hit a troublesome wall common in indie development. That was a \"false positive virus detection\" triggered by the standard Windows security feature (Windows Defender)."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-02T05:07:00">
+    <meta property="article:modified_time" content="2026-12-04T21:23:39.236678">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="The Story of How My AI-Built Windows App Was Falsely Detected as a &quot;Trojan.&quot; The Full Record of Submitting a Dispute to Microsoft and Getting Approved in About a Day and a Half">
+    <meta name="twitter:description" content="Last month, I released RefreshDesk, an app exclusively for Windows 11 that cleans up cluttered desktops with a single click. Just before releasing this app">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/343862937/rectangle_large_type_2_47d38cb280eddfd8550b665c565f3d16.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">📈 Bullish</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>The Story of How My AI-Built Windows App Was Falsely Detected as a "Trojan." The Full Record of Submitting a Dispute to Microsoft and Getting Approved in About a Day and a Half</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 02 Dec 2026 &bull; ⏱️ 7 min read (1324 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=The Story of How My AI-Built Windows App Was Falsely Detected as a &quot;Trojan.&quot; The Full Record of Submitting a Dispute to Microsoft and Getting Approved in About a Day and a Half%20https://railfansday.github.io/artikelsemua5menit/artikel/the-story-of-how-my-ai-built-windows-app-was-falsely-detected-as--3457.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=The Story of How My AI-Built Windows App Was Falsely Detected as a &quot;Trojan.&quot; The Full Record of Submitting a Dispute to Microsoft and Getting Approved in About a Day and a Half&url=https://railfansday.github.io/artikelsemua5menit/artikel/the-story-of-how-my-ai-built-windows-app-was-falsely-detected-as--3457.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Last month, I released RefreshDesk, an app exclusively for Windows 11 that cleans up cluttered desktops with a single click.</li><li style='margin-bottom:6px;'>Just before releasing this app, I hit a troublesome wall common in indie development.</li><li style='margin-bottom:6px;'>I touched on this briefly in my previous introductory and development process articles, but this time, for anyone thinking, "I want to use AI to build and distribute my own app!", I have put together an easy-to-understand summary detailing everything from the specific cause of the false positive to the step-by-step procedure and actual record of submitting an appeal in English through Microsoft's dedicated portal until the file was officially recognized as safe.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-3457"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-3457"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-3457"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" a="" about="" alt="The Story of How My AI-Built Windows App Was Falsely Detected as a " and="" approved="" day="" dispute="" full="" getting="" half"="" in="" loading="lazy" microsoft="" of="" record="" src="https://assets.st-note.com/production/uploads/images/343862937/rectangle_large_type_2_47d38cb280eddfd8550b665c565f3d16.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;" submitting="" the="" to="" trojan."=""/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-3457">Last month, I released RefreshDesk, an app exclusively for Windows 11 that cleans up cluttered desktops with a single click.</p>
+<p>Just before releasing this app, I hit a troublesome wall common in indie development. That was a "false positive virus detection" triggered by the standard Windows security feature (Windows Defender).</p>
+<p>I touched on this briefly in my previous introductory and development process articles, but this time, for anyone thinking, "I want to use AI to build and distribute my own app!", I have put together an easy-to-understand summary detailing everything from the specific cause of the false positive to the step-by-step procedure and actual record of submitting an appeal in English through Microsoft's dedicated portal until the file was officially recognized as safe.</p>
+<p>This happened when I finished writing the code (Python) while conversing with AI and packaged it into an installer format (RefreshDesk_Free_Setup.exe / approx. 10MB) that anyone could use simply by clicking "Next" on their computer.</p>
+<p>Sources indicate that actually, when I scanned the file directly in my local computer environment, no threats were detected at all. However, as a pre-release test, the moment I uploaded the file online and downloaded it back onto my computer, Windows Defender reacted and threw up a warning.</p>
+<p>Detected threat name: Trojan:Win32/Bearfoos.A!ml.</p>
+<p>Alert level: Severe / Category: Trojan.</p>
+<p>At first, I was shocked: why was it flagged as a Trojan the moment it was downloaded from the web when it was fine locally?! But when I investigated the cause with AI, the reason turned out to be hidden in the "!ml" at the end of the detection name.</p>
+<p>!ml = Machine Learning (predictive detection by Microsoft's cloud AI).</p>
+<p>Files downloaded over the internet (files flagged with the "Mark of the Web") undergo much stricter security checks by Windows. Due to how Microsoft's cloud AI operates, a combination of factors like the following tends to make it wary of such files as "unknown programs":.</p>
+<p>Because it's a upcoming file unknown to the world: Newly distributed indie apps have few users, so Windows' database has no track record of their safety.</p>
+<p>Because it's bundled into a single executable: Due to the nature of packaging Python programs into standalone .exe files or installers, security software sometimes evaluates them with extra caution.</p>
+<p>To be honest, one option was simply to write "It's a false positive, so please ignore the warning and run it anyway" in the instructions and release it as is.</p>
+<p>However, putting myself in the user's shoes, if someone who isn't very tech-savvy downloads an app and immediately gets a "Trojan" warning, they will undoubtedly become anxious and delete it right away.</p>
+<p>Wanting users to feel safe and confident when using the app I created, I decided to submit a false positive dispute through the dedicated file submission portal of Microsoft's security analysis team (Microsoft Security Intelligence).</p>
+<p>You can access the submission desk, the Microsoft Security Intelligence File Submission portal, via the following official page (signing in with a Microsoft account is required upon submission).</p>
+<p>▼ Microsoft Security Intelligence File Submission Portal (Official) https://www.microsoft.com/en-us/wdsi/filesubmission/.</p>
+<p>On the portal screen, I uploaded the installer I had created directly and configured the following settings before submitting.</p>
+<p>Submit file as a: Software developer.</p>
+<p>Product: Microsoft Defender Antivirus (Windows 11).</p>
+<p>What do you believe this file is?: Incorrectly detected as malware/malicious.</p>
+<p id="sec-mid-3457">Detection name: Trojan:Win32/Bearfoos.A!ml.</p>
+<p>In the "Additional information" field, I entered and submitted the following English message, drafted with the help of AI.</p>
+<p>According to recent reports, [Actual English additional information submitted] This is a legitimate installer for RefreshDesk (a Windows desktop file organizer built with Python/Nuitka and packaged with Inno Setup), prepared for release. It only organizes desktop files locally and does not execute remote commands. Please remove the false positive detection.</p>
+<p>(Japanese translation: This is the legitimate installer for "RefreshDesk" [a desktop organizing tool for Windows built with Python/Nuitka and packaged with Inno Setup], right now being prepared for release. It only organizes desktop files in a local environment and does not execute any remote commands. Please remove the false positive detection.).</p>
+<p>If you've similarly built a Windows app using Python or AI and ran into a false positive, you should be able to use this template as-is simply by swapping out the app name and description.</p>
+<p>I submitted the application late at night on November 17, 2026, and waited for the review results.</p>
+<p>In a recent development, here is one vital point I want to share with anyone planning to submit a request. At first, I kept waiting, thinking, "Once the review is finished, a completion notification will probably be sent to the email address I entered when applying." In reality, however, no email notification ever arrived.</p>
+<p>Thinking, "Surely the results must be out by now," I went to check the portal's Submission history myself on the evening of the following day, and found that the status had already switched to "Completed" (for anyone submitting a similar request, I recommend periodically checking the portal screen yourself).</p>
+<p>And when I opened the screen, the following official response from the Microsoft analysis team was waiting:.</p>
+<p>[Actual response from the Microsoft analysis team] At this time, the submitted files do not meet our criteria for malware or potentially unwanted applications. The detection has been removed. Please follow the steps below to clear cached detections and obtain the latest malware definitions.</p>
+<p>Sources indicate that (Japanese translation: At this time, the submitted files do not meet our criteria for malware or potentially unwanted applications. The detection has been removed. Please follow the steps below to clear cached detections and obtain the latest malware definitions.).</p>
+<p>After updating my PC's security definitions to the latest version and running the scan again, I confirmed that it passed safely this time with zero threats (no detections).</p>
+<p>Being able to confirm the fact that it had "officially passed Microsoft's formal review" finally allowed me to stand at the starting line ready to release it with confidence.</p>
+<p>Starting app development with zero programming experience using AI made me realize that the greatest value lies not just in "making something that works," but in "refining it into a state where users can use it intuitively and with peace of mind.".</p>
+<p>Recent findings suggest that if anyone is planning to build and release Windows tools or apps using AI, I strongly encourage you to do a test download and run Windows' standard scan before publishing. If you get a false positive like !ml, don't hesitate to submit a dispute to Microsoft's official portal (you can even ask AI to draft your English submission in just a minute!).</p>
+<p>The desktop cleanup app "RefreshDesk," which was released after passing Microsoft's official review as introduced here, can first be tested on your PC with the free version (0 yen, no login required).</p>
+<p>Furthermore, we also offer a Pro license (100 yen, one-time purchase) that unlocks all convenient features, such as "automatic sorting rules by filename," "automatic year/month folder creation," and "automatic cleanup on PC startup.".</p>
+<p>If you think, "This looks pretty handy!" or "I want to support a solo developer!", trying out the Pro version for just 100 yen would be a huge encouragement for my future development!</p>
+<p>▼ [Free Version Available] A Total Beginner with Zero Dev Experience Built a Windows App That Cleans Up a Cluttered Desktop in One Click (Pro License: 100 Yen).</p>
+<p>Industry observers note that ▼ [Time-Saving Tips] Cluttered Documents, Images, and Screenshots Clean Themselves Up! 3 Ways to Utilize "RefreshDesk" Automatic Sorting.</p>
+<p>▼ The Complete Record of How I, Unable to Write a Single Line of Code, Completed My Own Custom Windows App Alongside AI.</p>
+<p id="sec-end-3457">Industry observers note that *The contents of this article reflect the author's personal opinions based on actual submission experience and research as of December 2026. Because specifications for Microsoft's portal screens and evaluation criteria are updated periodically, please check the latest information on the official website when actually submitting a request.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="industry-news-im-not-writing-anything-satya-nadella-reveals-he-vi-3468.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: “I’m not writing anything”: Satya Nadella reveals he vibe-coded a native Windows 11 app, saying you can build “any app you want”, while Microsoft’s fresh Outlook and ...</a></li><li><a href="im-not-writing-anything-satya-nadella-reveals-he-vibe-coded-a-nat-2956.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">“I’m not writing anything”: Satya Nadella reveals he vibe-coded a native Windows 11 app, saying you can build “any app you want”, while Microsoft’s upcoming Outlook and ...</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b132f587f5d4cb1be0539bd5c9e1b8f&amp;url=https%3a%2f%2fnote.com%2fkyde_works%2fn%2fn25dbd9ad126b%3fhl%3den&amp;c=5882854417035226744&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="a-thorough-guide-to-using-metas-ai-muse-on-pc-windowsmac-and-init-3458.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #3458. A Thorough Guide to Using Meta&#x27;s AI &#x27;Muse&#x27; on PC (Windo</a></div>
+        <div><a href="tech-report-microsoft-ai-ceo-reveals-ai-models-used-cpu-cache-and-3456.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #3456. Tech Report: Microsoft AI CEO Reveals AI Models Used CP &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="industry-news-im-not-writing-anything-satya-nadella-reveals-he-vi-3468.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3468. Industry News: “I’m not writing anything”: Satya Nadella reveals he vibe-coded a native Windows 11 app, saying you can build “any app you want”, while Microsoft’s fresh Outlook and ...
+        </a>
+        
+        <a href="im-not-writing-anything-satya-nadella-reveals-he-vibe-coded-a-nat-2956.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2956. “I’m not writing anything”: Satya Nadella reveals he vibe-coded a native Windows 11 app, saying you can build “any app you want”, while Microsoft’s upcoming Outlook and ...
+        </a>
+        
+        <a href="microsoft-once-admitted-windows-allow-this-app-to-make-changes-po-2955.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2955. Microsoft once admitted Windows’ “allow this app to make changes” pop-up, which you still see on Windows 11, was designed to annoy you
+        </a>
+        
+        <a href="i-installed-this-free-app-on-my-windows-pc-mac-and-android-phone--3502.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3502. I installed this free app on my Windows PC, Mac, and Android phone and never looked back at cloud syncing
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="will-cryptocurrency-disappear-with-the-evolution-of-ai-3-reasons--4194.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4194. Will Cryptocurrency Disappear with the Evolution of AI? 3 Reasons Why Blockchain Is Needed in the AI Era</a></li><li style="margin-bottom:5px;"><a href="employee-interview-wanting-to-show-the-world-the-immense-potentia-4193.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4193. [Employee Interview] Wanting to Show the World the Immense Potential of Blockchain: Striving to Build Better Products in an Autonomous Environment</a></li><li style="margin-bottom:5px;"><a href="breaking-major-crypto-political-donors-lend-trump-media-450-milli-4192.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4192. Breaking: Major crypto political donors lend Trump Media $450 million to help repay debt</a></li><li style="margin-bottom:5px;"><a href="latest-update-bitcoin-sell-off-tests-trump-medias-new-200-million-4191.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4191. Latest Update: Bitcoin sell-off tests Trump Media’s new $200 million loan</a></li><li style="margin-bottom:5px;"><a href="tech-report-trump-media-reportedly-hit-with-margin-call-on-200-mi-4190.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4190. Tech Report: Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets</a></li><li style="margin-bottom:5px;"><a href="tesla-stock-valuation-is-194x-earnings-too-high-as-robotaxi-rival-4189.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4189. Tesla Stock Valuation: Is 194x Earnings Too High As Robotaxi Rivals Multiply?</a></li><li style="margin-bottom:5px;"><a href="industry-news-spacex-stock-forecast-as-tesla-merger-talks-raise-y-4188.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4188. Industry News: SpaceX Stock Forecast as Tesla Merger Talks Raise Year-End Deal Hopes</a></li><li style="margin-bottom:5px;"><a href="tech-report-spacex-tesla-merger-is-getting-closerand-with-it-a-18-4187.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4187. Tech Report: SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile</a></li><li style="margin-bottom:5px;"><a href="the-jomon-philosophy-of-non-ownership-and-its-resonance-with-bloc-4186.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4186. The Jomon Philosophy of &quot;Non-Ownership&quot; and Its Resonance with Blockchain</a></li><li style="margin-bottom:5px;"><a href="5-best-online-casinos-highlighting-blockchain-gamings-potential-4185.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4185. 5 Best Online Casinos Highlighting Blockchain Gaming’s Potential</a></li><li style="margin-bottom:5px;"><a href="latest-update-do-north-korean-hackers-take-weekends-off-a-blockch-4184.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4184. Latest Update: Do North Korean Hackers Take Weekends Off? A Blockchain Study Finds a Pattern</a></li><li style="margin-bottom:5px;"><a href="top-10-web3-development-companies-in-the-world-4183.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4183. Top 10 Web3 Development Companies in the World</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
