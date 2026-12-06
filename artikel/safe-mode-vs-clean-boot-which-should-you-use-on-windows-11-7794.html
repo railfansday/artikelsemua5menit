@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safe Mode vs Clean Boot: Which Should You Use On Windows 11</title>
+    <meta name="description" content="Applies to: Windows 11 (Windows 10 follows the same general process). Safe Mode and clean boot are both Microsoft tools for finding what is breaking Window">
+    <meta name="keywords" content="safe, mode, clean, boot, which, should">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/safe-mode-vs-clean-boot-which-should-you-use-on-windows-11-7794.html">
+    <meta property="og:title" content="Safe Mode vs Clean Boot: Which Should You Use On Windows 11">
+    <meta property="og:description" content="Applies to: Windows 11 (Windows 10 follows the same general process). Safe Mode and clean boot are both Microsoft tools for finding what is breaking Window">
+    <meta property="og:image" content="https://thedroidguy.com/wp-content/uploads/2026/12/safe-mode-vs-clean-boot.jpg">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/safe-mode-vs-clean-boot-which-should-you-use-on-windows-11-7794.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Safe Mode vs Clean Boot: Which Should You Use On Windows 11", "image": ["https://thedroidguy.com/wp-content/uploads/2026/12/safe-mode-vs-clean-boot.jpg"], "datePublished": "2026-12-05T04:21:13+00:00", "dateModified": "2026-12-06T17:26:01.797432", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/safe-mode-vs-clean-boot-which-should-you-use-on-windows-11-7794.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua5menit/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Safe Mode vs Clean Boot: Which Should You Use On Windows 11", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/safe-mode-vs-clean-boot-which-should-you-use-on-windows-11-7794.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Safe Mode vs Clean Boot: Which Should You Use On Windows 11?", "acceptedAnswer": {"@type": "Answer", "text": "Applies to: Windows 11 (Windows 10 follows the same general process)."}}, {"@type": "Question", "name": "What are the key details about Safe Mode vs Clean Boot: Which Should You Use On Windows 11?", "acceptedAnswer": {"@type": "Answer", "text": "Safe Mode and clean boot are both Microsoft tools for finding what is breaking Windows, but they solve different problems."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-05T04:21:13+00:00">
+    <meta property="article:modified_time" content="2026-12-06T17:26:01.797432">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Safe Mode vs Clean Boot: Which Should You Use On Windows 11">
+    <meta name="twitter:description" content="Applies to: Windows 11 (Windows 10 follows the same general process). Safe Mode and clean boot are both Microsoft tools for finding what is breaking Window">
+    <meta name="twitter:image" content="https://thedroidguy.com/wp-content/uploads/2026/12/safe-mode-vs-clean-boot.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">📈 Bullish</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Safe Mode vs Clean Boot: Which Should You Use On Windows 11</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 05 Dec 2026 &bull; ⏱️ 3 min read (609 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Safe Mode vs Clean Boot: Which Should You Use On Windows 11%20https://railfansday.github.io/artikelsemua5menit/artikel/safe-mode-vs-clean-boot-which-should-you-use-on-windows-11-7794.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Safe Mode vs Clean Boot: Which Should You Use On Windows 11&url=https://railfansday.github.io/artikelsemua5menit/artikel/safe-mode-vs-clean-boot-which-should-you-use-on-windows-11-7794.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Applies to: Windows 11 (Windows 10 follows the same general process).</li><li style='margin-bottom:6px;'>Safe Mode and clean boot are both Microsoft tools for finding what is breaking Windows, but they solve different problems.</li><li style='margin-bottom:6px;'>Picking the wrong one wastes time, because each one removes a different set of things from startup.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-7794"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-7794"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-7794"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Safe Mode vs Clean Boot: Which Should You Use On Windows 11" loading="lazy" src="https://thedroidguy.com/wp-content/uploads/2026/12/safe-mode-vs-clean-boot.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-7794">Applies to: Windows 11 (Windows 10 follows the same general process).</p>
+<p>Safe Mode and clean boot are both Microsoft tools for finding what is breaking Windows, but they solve different problems.</p>
+<p>Picking the wrong one wastes time, because each one removes a different set of things from startup.</p>
+<p>This guide follows Microsoft’s Windows startup settings page and Microsoft’s clean boot page to show when each one fits.</p>
+<p>Safe Mode uses a limited set of files and drivers, and Microsoft says that if the problem does not happen there, default settings and basic drivers are less likely to be the cause.</p>
+<p>A clean boot keeps Windows running normally but turns off non-essential services and startup apps.</p>
+<p>Microsoft claims a clean boot gives you more control than Safe Mode when you are isolating the source of a problem.</p>
+<p>Winner: Clean boot for app and game problems, Safe Mode for system-level problems.</p>
+<p>For Safe Mode on Windows 11, Microsoft notes to open the Windows Recovery Environment, go to Troubleshoot &gt; Advanced options &gt; Startup Settings, and select Restart.</p>
+<p>After the restart, press 4 for Safe Mode, 5 for Safe Mode with Networking or 6 for Safe Mode with Command Prompt.</p>
+<p>If the device is encrypted, Microsoft states to have your BitLocker recovery key ready.</p>
+<p>For a clean boot, you sign in as an administrator, open System Configuration by searching for msconfig, and work through the Services and Startup tabs.</p>
+<p>Our own guides cover starting Windows 11 in Safe Mode and performing a clean boot in Windows 11 step by step.</p>
+<p>Winner: Safe Mode, because the steps are shorter.</p>
+<p>Microsoft’s page also lists other Startup Settings, such as boot logging, low-resolution video and disabling automatic restart after a failure.</p>
+<p>Winner: Safe Mode, because it offers more ready-made variants.</p>
+<p id="sec-mid-7794">Microsoft then claims to test the app again and, if the problem is gone, turn items back on in halves until one is found.</p>
+<p>Microsoft warns that the computer may temporarily lose some functionality during a clean boot.</p>
+<p>Winner: Clean boot, because it can point at the exact service or startup app.</p>
+<p>For Safe Mode, Microsoft says restarting normally usually returns you to regular mode.</p>
+<p>If the device keeps booting into Safe Mode, press Windows key + R, type msconfig, open the Boot tab and clear the Safe boot checkbox.</p>
+<p>After a clean boot, open System Configuration, choose Normal Startup on the General tab, clear Hide all Microsoft services and click Enable all on the Services tab, then re-enable your startup apps in Task Manager.</p>
+<p>Winner: Safe Mode, because it usually only needs a restart.</p>
+<p>If Windows will not start normally, go straight to Safe Mode, because Microsoft says a clean boot cannot be done when the problem stops Windows from booting.</p>
+<p>If Windows starts but one program will not install, uninstall or run, a clean boot is the better first step.</p>
+<p>Microsoft indicates that if an install that failed before works during a clean boot, the cause was a service or app, and if it still fails, the cause likely is not one.</p>
+<p>In that case Microsoft states you may need to contact the program’s maker.</p>
+<p>Winner: Tie, because the right tool depends on whether Windows starts.</p>
+<p>Winner: Safe Mode, because it carries fewer settings you can get wrong.</p>
+<p>If neither helps, Microsoft says the concern may involve a Microsoft service and points you to its recovery options.</p>
+<p>Our picks are editorial and based on Microsoft’s published support pages, not on our own testing.</p>
+<p id="sec-end-7794">In a recent development, found this guide useful? Add The Droid Guy to your favorites on Google to see our guides more often in Google Search.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="local-vs-microsoft-account-on-windows-11-which-to-use-2027-7528.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Local vs Microsoft Account On Windows 11: Which To Use (2027)</a></li><li><a href="which-ai-tool-should-i-use-a-comparison-of-ai-promotional-tools-t-7257.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Which AI tool should I use? A comparison of &quot;AI promotional tools to start for free&quot; for small businesses</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b159aa917bb47749a8454151d37c6ba&amp;url=https%3a%2f%2fthedroidguy.com%2fsafe-mode-vs-clean-boot-1308804&amp;c=574856896593344326&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="reviewing-my-pc-is-slow-to-start-while-verifying-with-numbers-org-7795.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #7795. Reviewing &quot;My PC is slow to start&quot; while verifying with</a></div>
+        <div><a href="restart-vs-shut-down-on-windows-11-whats-the-difference-7793.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #7793. Restart vs Shut Down On Windows 11: What’s The Differen &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="local-vs-microsoft-account-on-windows-11-which-to-use-2027-7528.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #7528. Local vs Microsoft Account On Windows 11: Which To Use (2027)
+        </a>
+        
+        <a href="which-ai-tool-should-i-use-a-comparison-of-ai-promotional-tools-t-7257.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #7257. Which AI tool should I use? A comparison of "AI promotional tools to start for free" for small businesses
+        </a>
+        
+        <a href="nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you--7927.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #7927. NSA advises immediate transition to quantum-safe crypto. What you should know.
+        </a>
+        
+        <a href="meta-muse-vs-chatgpt-dots-which-should-you-choose-comparing-fees--7884.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #7884. Meta Muse vs. ChatGPT dots: Which Should You Choose? Comparing Fees and Target Owners Across 4 Differences
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="tradewinds-universal-trwd-to-enter-cybersecurity-and-energy-infra-8090.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8090. Tradewinds Universal (TRWD) to Enter Cybersecurity and Energy Infrastructure Protection Sector</a></li><li style="margin-bottom:5px;"><a href="openais-gpt-6-and-gpt-62-astra-models-crack-aisis-hardest-cyber-r-8089.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8089. OpenAI’s GPT-6 and GPT-6.2 Astra models crack AISI’s hardest cyber range, Zero Energy</a></li><li style="margin-bottom:5px;"><a href="tech-report-cybersecurity-and-the-architecture-of-modern-grid-equ-8088.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8088. Tech Report: Cybersecurity and the architecture of modern grid equipment</a></li><li style="margin-bottom:5px;"><a href="ecoflow-cyber-week-sale-offers-5kwh-titan-5000-station-at-3039-lo-8087.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8087. EcoFlow Cyber Week Sale offers 5kWh TITAN 5000 station at $3,039 low, Anker S4 4-cam kit + display $1,140 low, EGO, more</a></li><li style="margin-bottom:5px;"><a href="tech-report-cyber-week-2026-green-deals-evs-e-bikes-power-station-8086.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8086. Tech Report: Cyber Week 2026 Green Deals: EVs, e-bikes, power stations, tools, and so much more [Updated]</a></li><li style="margin-bottom:5px;"><a href="industry-news-is-car-hacking-a-real-threat-risks-vulnerabilities--8085.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8085. Industry News: Is car hacking a real threat? Risks, vulnerabilities and expert cyber attack security tips</a></li><li style="margin-bottom:5px;"><a href="grand-theft-auto-vi-newly-introduced-gadgets-expected-to-push-cyb-8084.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8084. Grand Theft Auto VI, newly introduced gadgets expected to push Cyber Monday sales over US$15b, data highlights</a></li><li style="margin-bottom:5px;"><a href="best-cyber-monday-monitor-deals-the-perfect-pc-upgrade-for-2026-8083.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8083. Best Cyber Monday monitor deals: The perfect PC upgrade for 2026</a></li><li style="margin-bottom:5px;"><a href="the-kid-favorite-nex-playground-is-209-for-cyber-monday-8082.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8082. The Kid Favorite, Nex Playground, Is $209 for Cyber Monday</a></li><li style="margin-bottom:5px;"><a href="best-cyber-monday-laptop-deals-save-on-notebooks-while-you-still--8081.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8081. Best Cyber Monday laptop deals: Save on notebooks while you still can</a></li><li style="margin-bottom:5px;"><a href="i-love-this-gaming-laptop-and-now-that-its-500-off-for-cyber-mond-8080.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8080. I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too</a></li><li style="margin-bottom:5px;"><a href="the-oled-gaming-monitor-deals-are-plentiful-during-cyber-monday-8079.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8079. The OLED gaming monitor deals are plentiful during Cyber Monday</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

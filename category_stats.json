@@ -1,19 +1,16 @@
 {
-  "generated_at": "2026-12-06T04:34:21.843420",
-  "total_articles": 4874,
+  "generated_at": "2026-12-06T19:48:56.660030",
+  "total_articles": 4602,
   "by_category": {
-    "AI & Tech": 1704,
-    "General": 1915,
-    "Hardware & Chips": 183,
-    "Gadgets": 249,
-    "Business & Policy": 510,
-    "EV & Auto": 313
+    "General": 1797,
+    "AI & Tech": 1747,
+    "EV & Auto": 234,
+    "Hardware & Chips": 141,
+    "Business & Policy": 509,
+    "Gadgets": 174
   },
   "top_sources": {
-    "Bing": 4869,
-    "Fool": 2,
-    "Wccftech": 1,
-    "Note": 1,
-    "Mashable": 1
+    "Bing": 4601,
+    "Fool": 1
   }
 }

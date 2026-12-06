@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What is Post-Quantum Cryptography? An Overview Based on the 8-Company Joint Statement and Anthropic's Research</title>
+    <meta name="description" content="Sources indicate that I am a science student who develops projects in circles and on my own, but I stopped in my tracks when I saw the news. Amazon, Anthro">
+    <meta name="keywords" content="post, quantum, cryptography, overview, based, company">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/what-is-post-quantum-cryptography-an-overview-based-on-the-8-comp-7935.html">
+    <meta property="og:title" content="What is Post-Quantum Cryptography? An Overview Based on the 8-Company Joint Statement and Anthropic's Research">
+    <meta property="og:description" content="Sources indicate that I am a science student who develops projects in circles and on my own, but I stopped in my tracks when I saw the news. Amazon, Anthro">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/344435745/rectangle_large_type_2_e36263a06f30ef0d08b11854243c32b6.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/what-is-post-quantum-cryptography-an-overview-based-on-the-8-comp-7935.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "What is Post-Quantum Cryptography? An Overview Based on the 8-Company Joint Statement and Anthropic's Research", "image": ["https://assets.st-note.com/production/uploads/images/344435745/rectangle_large_type_2_e36263a06f30ef0d08b11854243c32b6.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-04T00:02:00", "dateModified": "2026-12-06T18:27:43.092635", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/what-is-post-quantum-cryptography-an-overview-based-on-the-8-comp-7935.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua5menit/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "What is Post-Quantum Cryptography? An Overview Based on the 8-Company Joint Statement and Anthropic's Research", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/what-is-post-quantum-cryptography-an-overview-based-on-the-8-comp-7935.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding What is Post-Quantum Cryptography? An Overview Based on the 8-Company Joint Stat?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that I am a science student who develops projects in circles and on my own, but I stopped in my tracks when I saw the news. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle—eight companies that usually compete with each other—all had their names listed tog"}}, {"@type": "Question", "name": "What are the key details about What is Post-Quantum Cryptography? An Overview Based on the 8-Company Joint Stat?", "acceptedAnswer": {"@type": "Answer", "text": "Even though I had heard the name, I didn't really know what it meant. So, with the help of Claude, I read the primary sources and checked them in my own browser."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-04T00:02:00">
+    <meta property="article:modified_time" content="2026-12-06T18:27:43.092635">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="What is Post-Quantum Cryptography? An Overview Based on the 8-Company Joint Statement and Anthropic's Research">
+    <meta name="twitter:description" content="Sources indicate that I am a science student who develops projects in circles and on my own, but I stopped in my tracks when I saw the news. Amazon, Anthro">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/344435745/rectangle_large_type_2_e36263a06f30ef0d08b11854243c32b6.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>What is Post-Quantum Cryptography? An Overview Based on the 8-Company Joint Statement and Anthropic's Research</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 04 Dec 2026 &bull; ⏱️ 9 min read (1784 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=What is Post-Quantum Cryptography? An Overview Based on the 8-Company Joint Statement and Anthropic's Research%20https://railfansday.github.io/artikelsemua5menit/artikel/what-is-post-quantum-cryptography-an-overview-based-on-the-8-comp-7935.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=What is Post-Quantum Cryptography? An Overview Based on the 8-Company Joint Statement and Anthropic's Research&url=https://railfansday.github.io/artikelsemua5menit/artikel/what-is-post-quantum-cryptography-an-overview-based-on-the-8-comp-7935.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Sources indicate that I am a science student who develops projects in circles and on my own, but I stopped in my tracks when I saw the news.</li><li style='margin-bottom:6px;'>Even though I had heard the name, I didn't really know what it meant.</li><li style='margin-bottom:6px;'>There are three things you will understand from this article.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-7935"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-7935"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-7935"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="What is Post-Quantum Cryptography? An Overview Based on the 8-Company Joint Statement and Anthropic's Research" loading="lazy" src="https://assets.st-note.com/production/uploads/images/344435745/rectangle_large_type_2_e36263a06f30ef0d08b11854243c32b6.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-7935">Sources indicate that I am a science student who develops projects in circles and on my own, but I stopped in my tracks when I saw the news. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle—eight companies that usually compete with each other—all had their names listed together on a single statement. The theme was "post-quantum cryptography.".</p>
+<p>Even though I had heard the name, I didn't really know what it meant. So, with the help of Claude, I read the primary sources and checked them in my own browser.</p>
+<p>There are three things you will understand from this article.</p>
+<p>What was mentioned in the December 2nd joint statement by the eight companies.</p>
+<p>What post-quantum cryptography is in the first place, and why it is needed "right now".</p>
+<p>How to check if post-quantum cryptography is already being used in your own browser.</p>
+<p>Industry observers note that I am studying cryptography, but I am not an expert. This article is a summary of official announcements from each manufacturer and U.S. government agencies, along with evaluations from cryptography researchers and the media, which I read together with Claude.</p>
+<p>I will keep official announcements and third-party evaluations as separate as possible.</p>
+<p>The title of the statement is "Joint statement on transition to post-quantum cryptography." The same text is posted on the Anthropic and OpenAI websites.</p>
+<p>Sources indicate that the content is surprisingly short, consisting of only two sentences. In summary, it covers the following two points:.</p>
+<p>Sources indicate that strong support for U.S. government guidance. The guidance states, "Transition to the post-quantum cryptographic standard algorithms defined by NIST, and proceed as quickly as possible".</p>
+<p>Each tech giant is supporting organizations and the government in advancing this transition.</p>
+<p>Conversely, no deadlines, specific algorithm names, or standard names are mentioned. It is not a law or a rule, but strictly a "statement of support.".</p>
+<p>It has been revealed that even so, it is unusual for AI companies to join forces with major cloud, OS, and browser providers. This means that the companies controlling the entry and exit points of internet communication are now aligned in the same direction.</p>
+<p>The statement did not come out of nowhere. Two events occurred just before it.</p>
+<p>In a recent development, on November 30, Anthropic published four theoretical papers on lattice-based cryptography. The content describes how an unreleased Claude model discovered a fresh algorithm for quantum computers.</p>
+<p>The target was the mathematical problem underlying ML-KEM and ML-DSA, which are NIST's standards for post-quantum cryptography. In other words, a new theoretical method of attack has been found at the foundation of what was supposed to be "cryptography resistant to quantum computers.".</p>
+<p>Industry observers note that however, it only becomes faster when the key size is far larger than those actually in use. An independent group of cryptography researchers, the Cryptography Incident Review Group (CIRG), has described the required computational effort as "galactic." This does not mean that current cryptography will be broken anytime soon.</p>
+<p>On December 2, the NSA (National Security Agency), CISA (Cybersecurity and Infrastructure Security Agency), and the Office of the National Cyber Director all issued guidance. They urged prioritizing the transition away from legacy cryptography, citing "discoveries disclosed by AI companies" as the reason. On the other hand, it also states that one should not overreact, as it does not pose a widespread threat immediately.</p>
+<p>The statement from the eight companies was released on the same day in response to this guidance. The CEO of Cloudflare revealed on X that they had been briefed by the government. Furthermore, he made statements to the effect that anything using RSA or elliptic curve cryptography should be considered at risk.</p>
+<p>According to recent reports, let's go back to the basics here. This was what I wanted to know the most.</p>
+<p>Sources indicate that the security of the current internet is supported by public-key cryptography such as RSA and elliptic curve cryptography. This includes HTTPS communication, digital signatures, and logins.</p>
+<p>RSA bases its security on the fact that "factoring large numbers is difficult," while elliptic curve cryptography bases it on the fact that "the discrete logarithm problem is difficult." For ordinary computers, these are problems that take an astronomical amount of time.</p>
+<p>However, in 1994, it was shown that both could be solved in a realistic amount of time using "Shor's algorithm," which runs on a quantum computer. The only reason it is safe now is that there are no quantum computers large enough to run it yet.</p>
+<p>Summarizing the flow so far into one page, it looks like this.</p>
+<p>According to recent reports, so, can we just take measures after quantum computers are built? It's not that simple. This is because an attack is conceivable where encrypted communications are saved now and decrypted in the future once quantum computers are available. This is called Harvest Now, Decrypt Later (HNDL).</p>
+<p>Data that must be kept secret for decades, such as medical records and confidential information, needs to be protected at this point in time. This is the reason why it is stated to be "urgent.".</p>
+<p>Quantum computers cannot solve everything quickly. Shor's algorithm only works on problems with specific structures. Post-quantum cryptography uses different mathematical problems for which no efficient method of solving them with a quantum computer is known.</p>
+<p>According to recent reports, at the center of this is lattice-based cryptography. I think it is easy to visualize as a problem of finding the closest grid point from a slightly shifted position within a massive grid with hundreds of dimensions. If you have the secret key, it is easy to solve, and if you don't, it is very difficult. This difference becomes the cryptography.</p>
+<p>Sources indicate that the U.S. NIST (National Institute of Standards and Technology) has been soliciting and evaluating candidates from around the world since 2016, and in 2024, it finalized its first set of standards.</p>
+<p>ML-KEM (formerly Kyber): Used for securely sharing encryption keys for communication.</p>
+<p>ML-DSA (formerly Dilithium): For digital signatures.</p>
+<p id="sec-mid-7935">Sources indicate that SLH-DSA (formerly SPHINCS+): For digital signatures. A backup created using a mechanism different from lattices.</p>
+<p>Anthropic's paper addressed the problems underlying ML-KEM and ML-DSA among these.</p>
+<p>After looking into this, I became curious about the state of my own communications. In fact, Chrome, iOS, Cloudflare, and others have already begun using a hybrid approach. This combines traditional elliptic curve cryptography (X25519) with ML-KEM, ensuring that security is maintained even if one of them is compromised.</p>
+<p>Open the site you want to check in Chrome.</p>
+<p>Open DevTools with the F12 key and select the "Security" tab (or "Privacy and security" depending on the version).</p>
+<p>Look at the name of the key exchange in the "Connection" section.</p>
+<p>If this indicates "X25519MLKEM768", then a key exchange combining post-quantum cryptography is being used.</p>
+<p>In a recent development, when I checked a few sites myself, I found some that were already using X25519MLKEM768. I haven't made any special settings. Without me knowing, part of my communication was already protected by post-quantum cryptography.</p>
+<p>However, the reason the statement says "now" is also because there are still many areas that have not yet been addressed. Compared to key exchange, the transition for digital signatures such as server certificates seems to be a task for the future.</p>
+<p>While researching, I found three points that could be misunderstood if one only reads the headlines.</p>
+<p>Recent findings suggest that the 8-tech giant statement is merely an expression of support for government guidance. You need to look at each company's individual announcements to see what they will do and by when. For example, Google, Cloudflare, and Microsoft have each moved their transition targets forward to 2029, from the spring and summer of 2026.</p>
+<p>Recent findings suggest that furthermore, on December 3rd, the day after the statement, Cloudflare confirmed "Project Quantum Leap," moving its target forward by another two years, from 2029 to the end of 2027. They cited the acceleration of cryptographic research due to AI and the U.S. government's announcement on December 2nd as reasons. They also plan to begin issuing certificates that support post-quantum cryptography early in 2027. Even if no deadline is written in the statement, the actions of each tech giant have already begun.</p>
+<p>If you only read the headlines, you might get the impression that "post-quantum cryptography has been broken," but that is not the case. CIRG actually recommends that we should not delay the transition. This is because current RSA and elliptic curve cryptography require far fewer quantum computing resources to break.</p>
+<p>The conclusion is that even if a newly introduced theoretical attack method is found for lattice-based cryptography, it is still safer to switch over.</p>
+<p>The CEO of Cloudflare has stated that they received some kind of briefing from the government, but they have not revealed the details. While the government claims it is "not an immediate threat," they are urging a transition with an unusually strong tone.</p>
+<p>How to interpret this discrepancy seems to be a point of debate even among experts. Since I cannot say for sure, I intend to follow up on this by focusing on primary sources.</p>
+<p>There are three things I learned from my research this time.</p>
+<p>Industry observers note that on December 2, eight companies issued a joint statement supporting the U.S. government's guidance to "transition to post-quantum cryptography quickly".</p>
+<p>One of the triggers was a new theoretical algorithm for lattice-based cryptography discovered by Claude. However, it is not a practical threat.</p>
+<p>The most vulnerable are current RSA and elliptic curve cryptography. Because of "harvest now, decrypt later" attacks, the sooner the transition, the better.</p>
+<p>According to recent reports, first, try looking at the key exchange name in your browser's DevTools. The news will suddenly feel much more relevant.</p>
+<p>I used to think that "quantum computers" and "cryptography" were distant topics. But seeing "X25519MLKEM768" in my DevTools made me realize that it is already running right on my own machine.</p>
+<p>Next time, I initiative to try out and summarize what needs to be done to make personal websites and servers compatible with post-quantum cryptography.</p>
+<p>Sources indicate that I write articles that interpret technical news from my own perspective. I would be happy if you followed me.</p>
+<p>OpenAI "Joint statement on transition to post-quantum cryptography" (8-company joint statement)https://openai.com/index/joint-statement-post-quantum-cryptography/.</p>
+<p>MIT Technology Review "Anthropic's bombshell cryptography breakthrough is kind of fine, actually"https://technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually.</p>
+<p>BetaNews "Anthropic Claude lattice cryptography papers"https://betanews.com/article/anthropic-claude-lattice-cryptography-papers/.</p>
+<p>NPR (KUOW) "Anthropic has found a theoretical way to crack advanced encryption"https://www.kuow.org/npr-news/2026-11-30/anthropic-has-found-a-theoretical-way-to-crack-advanced-encryption.</p>
+<p>Product Watch "Eight Tech Giants Issue Rare Joint Statement Urging Fast Move to Post-Quantum Cryptography"https://productwatch.io/stories/eight-tech-giants-issue-rare-joint-statement-urging-fast-move-to-post-quantum-cryptography.</p>
+<p>Cloudflare Blog "Cloudflare is accelerating its post-quantum roadmap"https://blog.cloudflare.com/post-quantum-roadmap.</p>
+<p>Unite.AI "Cloudflare Accelerates Full Post-Quantum Migration by Two Years" (Explanation of Project Quantum Leap)https://www.unite.ai/cloudflare-accelerates-full-post-quantum-migration-by-two-years/.</p>
+<p id="sec-end-7935">NIST "FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard"https://csrc.nist.gov/pubs/fips/203/final.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="what-is-post-quantum-cryptography-an-overview-based-on-the-8-comp-5472.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">What is Post-Quantum Cryptography? An Overview Based on the 8-Company Joint Statement and Anthropic&#x27;s Research</a></li><li><a href="20261204-ai-news-8-major-it-companies-including-openai-anthropic--5560.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">[2026/12/04 AI News] 8 Major IT Companies Including OpenAI, Anthropic, and Google Matter Joint Statement on Urgent Transition to Post-Quantum Cryptography—Docker API Key Leak ...</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b15a91c22704e7283e0846244c9a3e4&amp;url=https%3a%2f%2fnote.com%2ftechblogie%2fn%2fn3a79224351a9%3fhl%3den&amp;c=11749183686148674508&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="december-3-2026-security-stocks-surge-on-ai-encryption-threat-war-7936.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #7936. [December 3, 2026] Security stocks surge on AI encrypti</a></div>
+        <div><a href="industry-news-dcent-wallet-vs-trezor-comparison-2026-7934.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #7934. Industry News: D’CENT Wallet vs Trezor Comparison 2026 &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="what-is-post-quantum-cryptography-an-overview-based-on-the-8-comp-5472.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5472. What is Post-Quantum Cryptography? An Overview Based on the 8-Company Joint Statement and Anthropic's Research
+        </a>
+        
+        <a href="20261204-ai-news-8-major-it-companies-including-openai-anthropic--5560.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5560. [2026/12/04 AI News] 8 Major IT Companies Including OpenAI, Anthropic, and Google Matter Joint Statement on Urgent Transition to Post-Quantum Cryptography—Docker API Key Leak ...
+        </a>
+        
+        <a href="breaking-sealsq-finds-no-practical-impact-on-its-products-from-an-6624.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6624. Breaking: SEALSQ Finds No Practical Impact on Its Products from Anthropic’s Post-Quantum Cryptography Research
+        </a>
+        
+        <a href="microsoft-google-anthropic-amazon-openai-and-more-back-urgent-shi-7993.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #7993. Microsoft, Google, Anthropic, Amazon, OpenAI, and more back urgent shift to post-quantum cryptography
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="tradewinds-universal-trwd-to-enter-cybersecurity-and-energy-infra-8090.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8090. Tradewinds Universal (TRWD) to Enter Cybersecurity and Energy Infrastructure Protection Sector</a></li><li style="margin-bottom:5px;"><a href="openais-gpt-6-and-gpt-62-astra-models-crack-aisis-hardest-cyber-r-8089.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8089. OpenAI’s GPT-6 and GPT-6.2 Astra models crack AISI’s hardest cyber range, Zero Energy</a></li><li style="margin-bottom:5px;"><a href="tech-report-cybersecurity-and-the-architecture-of-modern-grid-equ-8088.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8088. Tech Report: Cybersecurity and the architecture of modern grid equipment</a></li><li style="margin-bottom:5px;"><a href="ecoflow-cyber-week-sale-offers-5kwh-titan-5000-station-at-3039-lo-8087.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8087. EcoFlow Cyber Week Sale offers 5kWh TITAN 5000 station at $3,039 low, Anker S4 4-cam kit + display $1,140 low, EGO, more</a></li><li style="margin-bottom:5px;"><a href="tech-report-cyber-week-2026-green-deals-evs-e-bikes-power-station-8086.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8086. Tech Report: Cyber Week 2026 Green Deals: EVs, e-bikes, power stations, tools, and so much more [Updated]</a></li><li style="margin-bottom:5px;"><a href="industry-news-is-car-hacking-a-real-threat-risks-vulnerabilities--8085.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8085. Industry News: Is car hacking a real threat? Risks, vulnerabilities and expert cyber attack security tips</a></li><li style="margin-bottom:5px;"><a href="grand-theft-auto-vi-newly-introduced-gadgets-expected-to-push-cyb-8084.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8084. Grand Theft Auto VI, newly introduced gadgets expected to push Cyber Monday sales over US$15b, data highlights</a></li><li style="margin-bottom:5px;"><a href="best-cyber-monday-monitor-deals-the-perfect-pc-upgrade-for-2026-8083.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8083. Best Cyber Monday monitor deals: The perfect PC upgrade for 2026</a></li><li style="margin-bottom:5px;"><a href="the-kid-favorite-nex-playground-is-209-for-cyber-monday-8082.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8082. The Kid Favorite, Nex Playground, Is $209 for Cyber Monday</a></li><li style="margin-bottom:5px;"><a href="best-cyber-monday-laptop-deals-save-on-notebooks-while-you-still--8081.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8081. Best Cyber Monday laptop deals: Save on notebooks while you still can</a></li><li style="margin-bottom:5px;"><a href="i-love-this-gaming-laptop-and-now-that-its-500-off-for-cyber-mond-8080.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8080. I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too</a></li><li style="margin-bottom:5px;"><a href="the-oled-gaming-monitor-deals-are-plentiful-during-cyber-monday-8079.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8079. The OLED gaming monitor deals are plentiful during Cyber Monday</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
