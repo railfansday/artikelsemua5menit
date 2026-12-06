@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Things to Check Before Looking at Performance When Building a Stock Backtest with AI</title>
+    <meta name="description" content="Making AI investing a verifiable technology. It has been revealed that when you generate stock backtesting code using generative AI, the execution results ">
+    <meta name="keywords" content="things, check, before, looking, performance, building">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/things-to-check-before-looking-at-performance-when-building-a-sto-6821.html">
+    <meta property="og:title" content="Things to Check Before Looking at Performance When Building a Stock Backtest with AI">
+    <meta property="og:description" content="Making AI investing a verifiable technology. It has been revealed that when you generate stock backtesting code using generative AI, the execution results ">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/343852453/rectangle_large_type_2_3a23fc14ee9a0d816c0ac3e185434057.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/things-to-check-before-looking-at-performance-when-building-a-sto-6821.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Things to Check Before Looking at Performance When Building a Stock Backtest with AI", "image": ["https://assets.st-note.com/production/uploads/images/343852453/rectangle_large_type_2_3a23fc14ee9a0d816c0ac3e185434057.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-02T04:56:00", "dateModified": "2026-12-05T23:50:31.619992", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/things-to-check-before-looking-at-performance-when-building-a-sto-6821.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua5menit/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "Things to Check Before Looking at Performance When Building a Stock Backtest with AI", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/things-to-check-before-looking-at-performance-when-building-a-sto-6821.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Things to Check Before Looking at Performance When Building a Stock Backtest wit?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that when you generate stock backtesting code using generative AI, the execution results display returns and asset transitions. Before looking at the performance, let's verify the calculations and evaluation conditions."}}, {"@type": "Question", "name": "What are the key details about Things to Check Before Looking at Performance When Building a Stock Backtest wit?", "acceptedAnswer": {"@type": "Answer", "text": "So, how far can we actually trust those results? Even if the code runs without errors, it does not necessarily mean that the calculations or evaluation methods are correct."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-02T04:56:00">
+    <meta property="article:modified_time" content="2026-12-05T23:50:31.619992">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Things to Check Before Looking at Performance When Building a Stock Backtest with AI">
+    <meta name="twitter:description" content="Making AI investing a verifiable technology. It has been revealed that when you generate stock backtesting code using generative AI, the execution results ">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/343852453/rectangle_large_type_2_3a23fc14ee9a0d816c0ac3e185434057.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Things to Check Before Looking at Performance When Building a Stock Backtest with AI</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 02 Dec 2026 &bull; ⏱️ 6 min read (1231 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Things to Check Before Looking at Performance When Building a Stock Backtest with AI%20https://railfansday.github.io/artikelsemua5menit/artikel/things-to-check-before-looking-at-performance-when-building-a-sto-6821.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Things to Check Before Looking at Performance When Building a Stock Backtest with AI&url=https://railfansday.github.io/artikelsemua5menit/artikel/things-to-check-before-looking-at-performance-when-building-a-sto-6821.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>It has been revealed that when you generate stock backtesting code using generative AI, the execution results display returns and asset transitions.</li><li style='margin-bottom:6px;'>So, how far can we actually trust those results?</li><li style='margin-bottom:6px;'>I personally develop stock investment analysis systems.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-6821"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-6821"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-6821"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Things to Check Before Looking at Performance When Building a Stock Backtest with AI" loading="lazy" src="https://assets.st-note.com/production/uploads/images/343852453/rectangle_large_type_2_3a23fc14ee9a0d816c0ac3e185434057.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-6821">Making AI investing a verifiable technology.</p>
+<p>It has been revealed that when you generate stock backtesting code using generative AI, the execution results display returns and asset transitions. Before looking at the performance, let's verify the calculations and evaluation conditions.</p>
+<p>So, how far can we actually trust those results? Even if the code runs without errors, it does not necessarily mean that the calculations or evaluation methods are correct.</p>
+<p>I personally develop stock investment analysis systems. I place great importance on being able to verify not just the performance, but also which data and conditions produced those results. In this article, I will introduce key problems to watch out for in backtesting and verification methods you can perform yourself.</p>
+<p>According to recent reports, backtesting is a method of evaluating results by applying investment rules to historical market data. The basic process follows this flow: acquiring and saving stock price data → calculating indicators → simulated trading → accounting and asset valuation → performance evaluation.</p>
+<p>Industry observers note that generative AI can be used to write code or brainstorm revision ideas. However, the following three points must be verified separately:.</p>
+<p>That the calculations and evaluation conditions can be technically verified.</p>
+<p>That the strategy is effective as an investment method.</p>
+<p>Even if the calculations are completely accurate, it does not guarantee that the investment strategy will be effective in the future.</p>
+<p>In a recent development, the following are general complications. This does not mean that all of them occurred in my own development.</p>
+<p>Recent findings suggest that look-ahead bias is the problem of using information that was not available at the decision point. An example is deciding on a trade after the closing price is finalized, yet assuming the execution occurred at that finalized closing price. Although conditions vary depending on the order type, you cannot automatically assume you could have traded at that price.</p>
+<p>According to recent reports, with financial results, the end of the fiscal period and the actual release time also differ. Let's align and check the decision time, the information availability time, and the assumed execution time. [1].</p>
+<p>This is the problem of overfitting. You can repeatedly ask an AI to refine rules to find conditions that improve historical performance. However, there is no guarantee that those conditions will be effective on unseen data. [2].</p>
+<p>Sources indicate that divide your periods into development and evaluation sets along a chronological timeline. If you change conditions after seeing the evaluation results, that evaluation period effectively becomes part of development. It is important to set evaluation conditions in advance. [3].</p>
+<p>Sources indicate that this is the problem of survivorship bias. If you evaluate the past using only the current index components, delisted stocks that existed at the time may be excluded.</p>
+<p>The stocks investors could choose from at the time are not the same as the stocks known today. Check what point in time the information used to select the target universe came from. [1].</p>
+<p>Sources indicate that in addition to trading commissions, factors such as the difference between the benchmark price and the actual execution price (slippage) also affect evaluation results. Even if commissions are free, there is no guarantee that trades will execute at the expected price. If you assume costs are zero, clearly state that assumption and its limitations.</p>
+<p>The system I am developing implements everything from processing daily data to simulated trading based on quantitative rules and evaluation output. In technical verification, I performed the following checks.</p>
+<p>It has been revealed that I fixed the input data and execution conditions and re-ran the process in an isolated environment. The recalculated results were cross-checked against recorded outputs.</p>
+<p>While reproducing results is not a sufficient condition for correctness, it serves as a baseline for examining the impact of changes.</p>
+<p>According to recent reports, for the target output under fixed conditions, I cross-checked the accounting logic using an alternative calculation method. The philosophy is to avoid relying on a single calculation path. This does not mean it underwent a third-party audit.</p>
+<p>Sources indicate that the fixed series subject to auditing contained no relevant stock split events. In the technical audit records, behavior during stock splits was separately verified using synthetic inputs.</p>
+<p id="sec-mid-6821">To explain the mechanism, consider a hypothetical example of a 1-for-2 stock split.</p>
+<p>Preparing conditions with clear expected outcomes like this makes it easier to verify behavior. Merely running tests on historical data does not mean every process has been verified.</p>
+<p>You can start by manually calculating and checking the results of a small number of trades. When asking an AI to perform a code review, be specific about what you want reviewed.</p>
+<p>Recent findings suggest that please review this backtest code for consistency between the availability time of information used for decisions and the execution time. If you suspect any challenges, indicate the relevant code, the reason, and how to verify it. Mark any items that cannot be determined from the code alone as unverified.</p>
+<p>It has been revealed that when passing code to an external AI, verify credentials, proprietary information, and usage licenses. Even if the AI responds that there are no issues, do not consider verification complete; inspect both the code and the actual calculation results.</p>
+<p>In a recent development, technical verification under fixed conditions involves specific inputs and verification ranges used. Past performance depends on conditions such as time period, data, and costs, and does not guarantee future returns.</p>
+<p>In my development, procedures for evaluating across independent periods have already been designed. As of December 2, 2026, formal forward testing using live data has not yet commenced, and investment effectiveness over independent evaluation periods remains unverified.</p>
+<p>Currently, simulated evaluations based on quantitative rules are distinguished from investment analysis using generative AI. The latter is a concept for a separate phase, and its effectiveness has not been confirmed.</p>
+<p>What data and conditions were used for the calculation? Can it be verified through an alternative method? What has been confirmed, and what remains unconfirmed?</p>
+<p>Rather than simply seeking answers from AI, empower yourself to independently verify those answers. That is the approach to AI investing aimed for in this series.</p>
+<p>To systematically advance backtest verification, I have released the "AI Stock Backtest Verification Kit."This kit provides the following three types of materials:.</p>
+<p>Backtest Verification Checklist (30 items).</p>
+<p>Verification Results Recording Template (10 sections).</p>
+<p>In addition to downloading files in Excel, TXT, and Markdown formats all at once, it explains specific usage methods and verification examples using simulated accounting.This is a practical resource designed for those who want to clarify what to check, how to verify, and how to record results for their own investment analysis code.</p>
+<p>AI Stock Backtest Verification Kit (1,480 yen).</p>
+<p>https://note.com/ai_invest_tech/n/n741fb735053f.</p>
+<p>In a recent development, I will continue to share methods for designing, verifying, and improving AI-driven investment analysis systems. If you are interested in upcoming articles, please feel free to follow.</p>
+<p>Approaching investing in the AI era through technology.</p>
+<p>[1] CFA Institute, Backtesting &amp; Simulation: https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/backtesting-and-simulation.</p>
+<p>[2] Bailey et al., The Probability of Backtest Overfitting: https://scholarworks.wmich.edu/math_pubs/42/.</p>
+<p>[3] scikit-learn, TimeSeriesSplit: https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html.</p>
+<p>It has been revealed that *This is intended to provide information on investment analysis techniques and does not constitute a recommendation of specific financial products or investment strategies, nor does it guarantee future returns. The reference date for development status is December 2, 2026.</p>
+<p id="sec-end-6821">#AIInvesting #Backtesting  #Python #StockInvesting #GenerativeAI #SoloDevelopment.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="web3-for-those-in-their-70s-a-definitive-guide-to-protecting-your-4218.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">[Web3 for Those in Their 70s: A Definitive Guide to Protecting Your Assets] The Transfer Is Complete, but the Money Hasn&#x27;t Arrived? 3 Things to Check Before You Panic｜eteete</a></li><li><a href="latest-update-how-is-nextera-energys-stock-performance-compared-t-6913.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: How Is NextEra Energy’s Stock Performance Compared to Other Regulated Utilities Stocks</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b14a346e37848ee975390de581d21fe&amp;url=https%3a%2f%2fnote.com%2fai_invest_tech%2fn%2fnf4ba011af35c%3fhl%3den&amp;c=4038826386012936412&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="stock-market-today-dec-1-marvell-technology-surges-6-ahead-of-ear-6822.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #6822. Stock Market Today, Dec. 1: Marvell Technology Surges 6</a></div>
+        <div><a href="tech-report-how-will-the-stock-market-end-2026-analysts-weigh-in-6820.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #6820. Tech Report: How will the stock market end 2026? Analys &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="web3-for-those-in-their-70s-a-definitive-guide-to-protecting-your-4218.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4218. [Web3 for Those in Their 70s: A Definitive Guide to Protecting Your Assets] The Transfer Is Complete, but the Money Hasn't Arrived? 3 Things to Check Before You Panic｜eteete
+        </a>
+        
+        <a href="industry-news-nvidia-is-down-nearly-43-from-its-october-peak-yet--7323.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #7323. Industry News: Nvidia Is Down Nearly 43% From Its October Peak, Yet the IRS Still Calculates 2026 RMDs at $185.76 a Share. One In-Kind Move Saves Your Stock Before December 31
+        </a>
+        
+        <a href="tech-report-12-things-shoppers-should-know-before-buying-grocerie-7150.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #7150. Tech Report: 12 Things Shoppers Should Know Before Buying Groceries From Amazon
+        </a>
+        
+        <a href="stock-market-sell-off-1-unstoppable-sp-500-stock-down-60-to-buy-b-6930.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6930. Stock Market Sell-Off: 1 Unstoppable S&P 500 Stock Down 60% to Buy Before the End of 2026
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="tech-report-ai-analysis-casts-doubt-over-100m-lost-leonardo-portr-7550.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7550. Tech Report: AI analysis casts doubt over ‘£100m lost Leonardo portrait’</a></li><li style="margin-bottom:5px;"><a href="industry-news-meta-eyes-massive-google-tpu-capacity-through-crux--7549.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7549. Industry News: Meta Eyes Massive Google TPU Capacity Through Crux AI And Google Cloud: Report</a></li><li style="margin-bottom:5px;"><a href="if-you-invest-1000-in-meta-today-heres-what-it-could-be-worth-by--7548.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7548. If You Invest $1,000 in Meta Today, Here’s What It Could Be Worth by 2029</a></li><li style="margin-bottom:5px;"><a href="meta-continues-sextortion-crackdown-with-enhanced-detection-and-l-7547.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7547. Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration</a></li><li style="margin-bottom:5px;"><a href="breaking-metas-ai-shopping-ambitions-could-get-a-major-boost-from-7546.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7546. Breaking: Meta&#x27;s AI Shopping Ambitions Could Get a Major Boost From an Unlikely Partner</a></li><li style="margin-bottom:5px;"><a href="tech-report-meta-wants-to-take-on-iphones-using-apples-own-talent-7545.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7545. Tech Report: Meta Wants to Take On iPhones Using Apple’s Own Talent</a></li><li style="margin-bottom:5px;"><a href="meta-debuts-its-muse-charm-ai-device-in-limited-quantities-for-29-7544.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7544. Meta Debuts its Muse Charm AI Device in Limited Quantities for $299</a></li><li style="margin-bottom:5px;"><a href="meta-rethinks-2030-net-zero-goal-as-data-center-carbon-footprint--7543.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7543. Meta rethinks 2030 net-zero goal as data center carbon footprint climbs</a></li><li style="margin-bottom:5px;"><a href="complete-digital-detox-is-scientifically-doomed-to-fail-what-the--7542.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7542. &quot;Complete Digital Detox&quot; is scientifically doomed to fail. What the latest meta-analysis reveals about the true way to manage smartphones and focus</a></li><li style="margin-bottom:5px;"><a href="did-stretching-fail-to-reduce-sports-injuries-a-meta-analysis-of--7541.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7541. Did stretching fail to reduce sports injuries? A meta-analysis of 26,610 people demonstrates 0.963, while strength training shows 0.315</a></li><li style="margin-bottom:5px;"><a href="apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-foll-7540.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7540. Apple pulls 19 fake Meta Ads Manager apps from the App Store following security investigation</a></li><li style="margin-bottom:5px;"><a href="metas-muse-charm-ai-wearable-launches-for-299-can-it-succeed-wher-7539.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7539. Meta&#x27;s Muse Charm AI wearable launches for $299. Can it succeed where others failed?</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

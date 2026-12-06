@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why Bitcoin Can’t Be Killed by an RSA Break, and Where It Actually Is Exposed</title>
+    <meta name="description" content="Written by Krishi Chowdhary. We adhere to a strict editorial policy, ensuring that our content is crafted by an in-house team of experts in technology, har">
+    <meta name="keywords" content="bitcoin, killed, break, where, actually, exposed">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/why-bitcoin-cant-be-killed-by-an-rsa-break-and-where-it-actually--7291.html">
+    <meta property="og:title" content="Why Bitcoin Can’t Be Killed by an RSA Break, and Where It Actually Is Exposed">
+    <meta property="og:description" content="Written by Krishi Chowdhary. We adhere to a strict editorial policy, ensuring that our content is crafted by an in-house team of experts in technology, har">
+    <meta property="og:image" content="https://techreport.com/wp-content/uploads/2026/11/cirg-sha256-key-cover.jpg">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/why-bitcoin-cant-be-killed-by-an-rsa-break-and-where-it-actually--7291.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Why Bitcoin Can’t Be Killed by an RSA Break, and Where It Actually Is Exposed", "image": ["https://techreport.com/wp-content/uploads/2026/11/cirg-sha256-key-cover.jpg"], "datePublished": "2026-11-30T03:55:23+00:00", "dateModified": "2026-12-06T03:31:24.791127", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/why-bitcoin-cant-be-killed-by-an-rsa-break-and-where-it-actually--7291.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua5menit/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Why Bitcoin Can’t Be Killed by an RSA Break, and Where It Actually Is Exposed", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/why-bitcoin-cant-be-killed-by-an-rsa-break-and-where-it-actually--7291.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Why Bitcoin Can’t Be Killed by an RSA Break, and Where It Actually Is Exposed?", "acceptedAnswer": {"@type": "Answer", "text": "We adhere to a strict editorial policy, ensuring that our content is crafted by an in-house team of experts in technology, hardware, software, and more. With years of experience in tech news and product reviews, we focus on providing reliable insights, balanced reviews, and practical guidance from a"}}, {"@type": "Question", "name": "What are the key details about Why Bitcoin Can’t Be Killed by an RSA Break, and Where It Actually Is Exposed?", "acceptedAnswer": {"@type": "Answer", "text": "A week of rumors that AI labs cracked encryption has produced no broken Bitcoin: the network signs transactions with elliptic-curve signatures and hashes blocks with SHA-256, neither of which rests on the RSA math at the center of the panic."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-11-30T03:55:23+00:00">
+    <meta property="article:modified_time" content="2026-12-06T03:31:24.791127">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Why Bitcoin Can’t Be Killed by an RSA Break, and Where It Actually Is Exposed">
+    <meta name="twitter:description" content="Written by Krishi Chowdhary. We adhere to a strict editorial policy, ensuring that our content is crafted by an in-house team of experts in technology, har">
+    <meta name="twitter:image" content="https://techreport.com/wp-content/uploads/2026/11/cirg-sha256-key-cover.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Why Bitcoin Can’t Be Killed by an RSA Break, and Where It Actually Is Exposed</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 30 Nov 2026 &bull; ⏱️ 5 min read (1012 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Why Bitcoin Can’t Be Killed by an RSA Break, and Where It Actually Is Exposed%20https://railfansday.github.io/artikelsemua5menit/artikel/why-bitcoin-cant-be-killed-by-an-rsa-break-and-where-it-actually--7291.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Why Bitcoin Can’t Be Killed by an RSA Break, and Where It Actually Is Exposed&url=https://railfansday.github.io/artikelsemua5menit/artikel/why-bitcoin-cant-be-killed-by-an-rsa-break-and-where-it-actually--7291.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>We adhere to a strict editorial policy, ensuring that our content is crafted by an in-house team of experts in technology, hardware, software, and more.</li><li style='margin-bottom:6px;'>A week of rumors that AI labs cracked encryption has produced no broken Bitcoin: the network signs transactions with elliptic-curve signatures and hashes blocks with SHA-256, neither of which rests on the RSA math at the center of the panic.</li><li style='margin-bottom:6px;'>The speculation began with posts on X on November 15 and grew after November 24, when computer scientist Scott Aaronson wrote on his blog that a coming breakthrough in theoretical cryptanalysis would not endanger any presently deployed systems.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-7291"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-7291"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-7291"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Why Bitcoin Can’t Be Killed by an RSA Break, and Where It Actually Is Exposed" loading="lazy" src="https://techreport.com/wp-content/uploads/2026/11/cirg-sha256-key-cover.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-7291">Written by 
+        Krishi Chowdhary.</p>
+<p>We adhere to a strict editorial policy, ensuring that our content is crafted by an in-house team of experts in technology, hardware, software, and more. With years of experience in tech news and product reviews, we focus on providing reliable insights, balanced reviews, and practical guidance from actual people. Our goal is to help readers make informed decisions. Read more.</p>
+<p>A week of rumors that AI labs cracked encryption has produced no broken Bitcoin: the network signs transactions with elliptic-curve signatures and hashes blocks with SHA-256, neither of which rests on the RSA math at the center of the panic.</p>
+<p>The speculation began with posts on X on November 15 and grew after November 24, when computer scientist Scott Aaronson wrote on his blog that a coming breakthrough in theoretical cryptanalysis would not endanger any presently deployed systems. By November 28, Coinbase wrote in a blog post that no AI breakthrough poses an immediate and practical threat to modern cryptography, and that no one has publicly demonstrated a practical break of any major blockchain’s signature scheme.</p>
+<p>Sources indicate that the panic reached Bitcoin on November 29, when Elon Musk replied to an X post claiming a leading AI lab might have cracked 2,048-bit RSA that he had heard the claim from a few people, offering no evidence. The claim also misses how Bitcoin works.</p>
+<p>It has been revealed that the rumor wave did have one real consequence: on November 29, twenty-one cryptographers including Stanford’s Dan Boneh, Johns Hopkins’ Matthew Green and MIT’s Yael Tauman Kalai and Vinod Vaikuntanathan surfaced the Cryptography Incident Review Group (CIRG), a body meant to advise on how a genuine break would be disclosed and handled. Anthropic engineer Steve Weis shared the group’s site that morning, then clarified in a follow-up post, “To be clear, this is an independent review group for cryptography work, not an Anthropic group. My post should not be taken as any sort of announcement or intentional vague post.”.</p>
+<p>To be clear, this is an independent review group for cryptography work, not an Anthropic group. My post should not be taken as any sort of announcement or intentional vague post. I like the group’s goal and shared it. I should have added this context. https://t.co/FaC3gI8bSk.</p>
+<p id="sec-mid-7291">RSA, the scheme in the rumor, secures bank connections by making it hard to factor very large numbers. Bitcoin never uses it. Transactions are authorized with elliptic-curve signatures, ECDSA and, since the 2021 Taproot upgrade, Schnorr signatures, while mining leans on SHA-256 hashing. A factoring breakthrough, even a real one, attacks a different family of math.</p>
+<p>Adam Back, the Blockstream CEO who invented Hashcash, made the same point in a post on X, writing that “almost certainly P!=NP, but neither outcome is likely to impact SHA-256, nor Elliptic Curve.”  He noted elliptic-curve cryptography already has a ready replacement in Lamport signatures and that larger, newer hashes exist, saying the cryptography sky is not falling.</p>
+<p>almost certainly P!=NP, but neither outcome is likely to impact SHA-256, nor Elliptic Curve. and EC has a ready replacement Lamport-Signatures (aka SHRINCS in bitcoin context). and there are bigger, newer hashes. so give it up fellas. the cryptography sky is not falling!</p>
+<p>In a recent development, the real weak spot is not RSA but key visibility. Roughly a third of all Bitcoin, about 35.4% of supply per Glassnode data as of November 29, sits in addresses whose public keys have been revealed on-chain, typically coins that have been spent from once. A public key that has never been used hides behind its hash; a spent address highlights the key itself, which is the input a future attacker would need.</p>
+<p>The plausible attacker there is not an AI lab but a sufficiently powerful quantum computer running Shor’s algorithm to derive private keys from those revealed keys. Security researchers note such a machine does not exist today, and experts disagree on when one might. Even Back’s replacement argument fits this frame: a post-quantum signature scheme exists, and Bitcoin could adopt it, which is exactly the kind of contingency Vaikuntanathan had in mind when he urged preparing backups before the primary scheme fails.</p>
+<p>CIRG’s website still lists only a forthcoming statement with no details and names no compromised system. The group’s first public word on what, if anything, the labs have is still to come.</p>
+<p>It has been revealed that krishi is a seasoned tech journalist with over four years of experience writing about PC hardware, consumer technology, and artificial intelligence. Clarity and accessibility are at the core of Krishi’s writing style. He believes technology writing should empower readers—not confuse them—and he’s committed to ensuring his content is always easy to understand without sacrificing accuracy or depth. Over the years, Krishi has contributed to some of the most reputable names in the industry, including Techopedia, TechRadar, and Tom’s Guide. A man of many talents, Krishi has also proven his mettle as a crypto writer, tackling complex topics with both ease and zeal. His work spans various formats—from in-depth explainers and news coverage to feature pieces and buying guides. Behind the scenes, Krishi operates from a dual-monitor setup (including a 29-inch LG UltraWide) that’s always buzzing with news feeds, technical documentation, and research notes, as well as the occasional gaming sessions that keep him fresh. Krishi thrives on staying current, always ready to dive into the latest announcements, industry shifts, and their far-reaching impacts. When he's not deep into research on the latest PC hardware news, Krishi would love to chat with you about day trading and the financial markets—oh! And cricket, as well.</p>
+<p id="sec-end-7291">Industry observers note that the Tech Report editorial policy is centered on providing helpful, accurate content that offers real value to our readers. We only work with experienced writers who have specific knowledge in the topics they cover, including latest developments in technology, software, hardware, and more. Our editorial policy ensures that each topic is researched and curated by our in-house editors. We maintain rigorous journalistic standards, and every article is 100% written by real authors.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="what-would-a-quantum-computer-actually-need-to-do-to-break-bitcoi-3539.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">What Would a Quantum Computer Actually Need to Do to Break Bitcoin?</a></li><li><a href="as-bitcoin-price-falls-investors-can-get-a-tax-break-but-there-ar-3874.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">As bitcoin price falls, investors can get a tax break — but there are key things to know</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b14d70beae84cb09e2eccb4d42fd0fc&amp;url=https%3a%2f%2ftechreport.com%2fnews%2fsoftware%2fwhy-bitcoin-cant-be-killed-by-an-rsa-break-and-where-it-actually-is-exposed%2f&amp;c=12079862334300195790&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="breaking-ethereum-sets-glamsterdam-hoodi-activation-for-december--7292.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #7292. Breaking: Ethereum sets Glamsterdam Hoodi activation fo</a></div>
+        <div><a href="how-ai-reads-title-blocks-and-bills-of-materials-in-engineering-d-7290.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #7290. How AI Reads Title Blocks and Bills of Materials in Eng &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="what-would-a-quantum-computer-actually-need-to-do-to-break-bitcoi-3539.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3539. What Would a Quantum Computer Actually Need to Do to Break Bitcoin?
+        </a>
+        
+        <a href="strategy-had-a-negative-november-but-michael-saylors-holding-his--6858.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6858. Strategy Had a Negative November, but Michael Saylor’s Holding His Bitcoin: Where’s the Floor for MSTR Stock?
+        </a>
+        
+        <a href="will-bitcoin-actually-survive-this-crypto-crash-6647.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6647. Will Bitcoin ACTUALLY Survive This Crypto Crash?!
+        </a>
+        
+        <a href="tech-report-web3-for-seniors-in-their-70s-where-does-a-company-th-5539.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5539. Tech Report: [Web3 for Seniors in Their 70s] Where Does a Company That Keeps Buying Bitcoin Get Its Money? Understanding Funding Mechanisms from Strategy's 1,195 BTC Purchase
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="tech-report-ai-analysis-casts-doubt-over-100m-lost-leonardo-portr-7550.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7550. Tech Report: AI analysis casts doubt over ‘£100m lost Leonardo portrait’</a></li><li style="margin-bottom:5px;"><a href="industry-news-meta-eyes-massive-google-tpu-capacity-through-crux--7549.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7549. Industry News: Meta Eyes Massive Google TPU Capacity Through Crux AI And Google Cloud: Report</a></li><li style="margin-bottom:5px;"><a href="if-you-invest-1000-in-meta-today-heres-what-it-could-be-worth-by--7548.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7548. If You Invest $1,000 in Meta Today, Here’s What It Could Be Worth by 2029</a></li><li style="margin-bottom:5px;"><a href="meta-continues-sextortion-crackdown-with-enhanced-detection-and-l-7547.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7547. Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration</a></li><li style="margin-bottom:5px;"><a href="breaking-metas-ai-shopping-ambitions-could-get-a-major-boost-from-7546.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7546. Breaking: Meta&#x27;s AI Shopping Ambitions Could Get a Major Boost From an Unlikely Partner</a></li><li style="margin-bottom:5px;"><a href="tech-report-meta-wants-to-take-on-iphones-using-apples-own-talent-7545.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7545. Tech Report: Meta Wants to Take On iPhones Using Apple’s Own Talent</a></li><li style="margin-bottom:5px;"><a href="meta-debuts-its-muse-charm-ai-device-in-limited-quantities-for-29-7544.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7544. Meta Debuts its Muse Charm AI Device in Limited Quantities for $299</a></li><li style="margin-bottom:5px;"><a href="meta-rethinks-2030-net-zero-goal-as-data-center-carbon-footprint--7543.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7543. Meta rethinks 2030 net-zero goal as data center carbon footprint climbs</a></li><li style="margin-bottom:5px;"><a href="complete-digital-detox-is-scientifically-doomed-to-fail-what-the--7542.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7542. &quot;Complete Digital Detox&quot; is scientifically doomed to fail. What the latest meta-analysis reveals about the true way to manage smartphones and focus</a></li><li style="margin-bottom:5px;"><a href="did-stretching-fail-to-reduce-sports-injuries-a-meta-analysis-of--7541.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7541. Did stretching fail to reduce sports injuries? A meta-analysis of 26,610 people demonstrates 0.963, while strength training shows 0.315</a></li><li style="margin-bottom:5px;"><a href="apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-foll-7540.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7540. Apple pulls 19 fake Meta Ads Manager apps from the App Store following security investigation</a></li><li style="margin-bottom:5px;"><a href="metas-muse-charm-ai-wearable-launches-for-299-can-it-succeed-wher-7539.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7539. Meta&#x27;s Muse Charm AI wearable launches for $299. Can it succeed where others failed?</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
