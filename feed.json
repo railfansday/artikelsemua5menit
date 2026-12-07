@@ -5,333 +5,333 @@
   "feed_url": "https://railfansday.github.io/artikelsemua5menit/feed.json",
   "items": [
     {
-      "id": "8366",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/llms-are-engines-not-cars-how-a-mechanical-engineer-views-masteri-8366.html",
-      "title": "LLMs are engines, not cars: How a mechanical engineer views mastering AI",
-      "content_text": "Recently, when observing discussions about generative AI on social media and elsewhere, I sometimes come across the sentiment that “LLMs are not thinking; they are merely generating plausible-sounding text probabilistically.”. This is not incorrect as an explanation of the basic operating principle, and understanding that principle is extremely important. Just because it provides human-like responses does not mean it operates using the same mechanisms as a human. It is important to use it while ",
-      "image": "https://assets.st-note.com/production/uploads/images/344942622/rectangle_large_type_2_3e4e42490ecad31fe9231866f8419a5f.jpg?fit=bounds&quality=85&width=1280",
-      "date_published": "2026-12-05T03:02:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "8365",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-xpeng-ai-day-33-how-the-chinese-smart-vehicle-maker-i-8365.html",
-      "title": "Tech Report: XPENG AI Day (3/3) – how the Chinese smart vehicle maker is gearing up for AI-powered 2027",
-      "content_text": "While the world’s attention was focused on XPENG’s IRON robot at last week’s AI Day event in Guangzhou, diginomica was one of a small group of media invited to a week-long series of roundtables and demonstrations at XPENG’s campus in the city. The focus was on the other pillars of the smart electric vehicle organization’s business: its Level 2 NGP (Navigation Guided Pilot) driver-assisted vehicles – which it is on course to sell half a million of this year; its Level 4 robotaxis, which are being",
-      "image": "https://diginomica.com/sites/default/files/images/2026-12/IMG_4284.JPG",
-      "date_published": "2026-12-03T00:20:01-0800",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "8364",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/employee-interview-in-the-era-of-ai-written-code-how-will-the-wor-8364.html",
-      "title": "[Employee Interview] In the era of AI-written code, how will the work of automotive software engineers change? Two FPT Automotive experts discuss the current state of ...",
-      "content_text": "With generative AI spreading throughout the software development field, many engineers are likely harboring such questions. In a recent development, automotive development, in particular, possesses expertise cultivated through years of experience, such as C/C++, ECU, AUTOSAR, and CAN. On the other hand, due to the progress of SDV (Software Defined Vehicle) and connected cars, the importance of software in automobiles is increasing more and more. In FPT's automotive development as well, the devel",
-      "image": "https://assets.st-note.com/production/uploads/images/340976220/rectangle_large_type_2_583768217120e133fb47bf101e5d44e4.png?fit=bounds&quality=85&width=1280",
-      "date_published": "2026-12-03T00:23:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "8363",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-bmws-newly-introduced-ai-assistant-should-help-us-b-8363.html",
-      "title": "Industry News: BMW’s Newly introduced AI Assistant Should Help US Buyers Pick A Car By The End Of 2026",
-      "content_text": "Live in four European markets since the BMW i3 launch, the AI Assistant is also being prepared for MINI. According to recent reports, BMW’s new AI Assistant pulls functions from more than 40 existing company systems, and it should reach the United States by the end of 2026. Available around the clock on BMW’s website and in the My BMW App, it’s designed to help customers pick a car, configure it, and get answers about it in everyday language. Germany, France, Spain, and the Netherlands already h",
-      "image": "https://cdn.bmwblog.com/wp-content/uploads/2026/11/bmw-ai-assistant-00.jpg",
-      "date_published": "2026-11-30T16:19:03+00:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "8362",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/when-a-car-dealerships-ai-chatbot-makes-promises-the-seller-wont--8362.html",
-      "title": "When A Car Dealership’s AI Chatbot Makes Promises The Seller Won’t Keep",
-      "content_text": "According to recent reports, A car dealership’s AI chatbot can quote a price, a trade-in value or a monthly payment in seconds. The harder question is what happens when the dealership later refuses to honour it. According to recent reports, A shopper finds the right vehicle online, asks the chatbot for the final price and receives a reassuring answer. The trade-in estimate looks reasonable and the financing terms seem manageable. By the time the shopper reaches the showroom, the deal feels settl",
-      "image": "https://brandspurng.com/wp-content/uploads/2026/12/ai-chatbot-car-dealership-prices.webp",
-      "date_published": "2026-12-03T07:48:26+01:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "8361",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/breaking-car-insurance-moves-to-make-for-2027-8361.html",
-      "title": "Breaking: Car insurance moves to make for 2027",
-      "content_text": "Recent findings suggest that the price you paid for car insurance in 2026 doesn't have to dictate what you spend on your coverage in 2027. While drivers have had little control over many of the factors pushing up insurance premiums in recent years, which range from more expensive vehicle repairs to rising claims costs, they have considerably more control over the car insurance policies they purchase. And with insurers weighing risk factors differently, even drivers whose circumstances haven't ch",
-      "image": "https://s.yimg.com/lo/mysterio/api/9875dd9ad27ef7d94dcdb305403c76c6fad48cda49736413d46d25fdcdc6fcd6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcbs_news_897%2F1fbe865155bd20c5346603dba4e25a22.jpg",
-      "date_published": "2026-12-02T10:27:00",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "8360",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-what-drivers-want-ai-to-explain-before-they-buy-car-8360.html",
-      "title": "Industry News: What Drivers Want AI to Explain Before They Buy Car Insurance",
-      "content_text": "Sources indicate that how you shop for car insurance has changed drastically in the era of artificial intelligence. While digital platforms and mobile apps make it easy to get and compare quotes, customize your policy and purchase insurance from your laptop or phone within a few minutes, AI chatbots such as ChatGPT represent a upcoming frontier in buying car insurance online. Sources indicate that car insurance customers today expect more from insurance companies in terms of convenience and serv",
-      "image": "https://hermes.media.static.aol.com/media/2026/12/02/4878bc07-3d6a-3a90-94e3-2419b0241acd/446d035c-00a5-4222-910b-b63cd814f3a3.jpg",
-      "date_published": "2026-12-02T13:03:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "8359",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/mistral-ai-launches-crashtral-a-physics-ai-model-for-car-crash-si-8359.html",
-      "title": "Mistral AI launches Crashtral, a physics AI model for car crash simulation",
-      "content_text": "The French AI developer's first physics model aims to cut crash simulation times from hours or days down to seconds. Thu 3 Dec 2026 · 09:05 EST\n·\n                            2 min read. In                                 AI. Mistral AI has built a lot of things that talk. Its newest model breaks things instead, at least virtually. The French foundation model developer has released Crashtral, its first physics AI model. It is built to simulate vehicle crashes for the automotive industry, and it w",
-      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/03090549/library-mistral-ai-launches-crashtral-a-physics-ai-model-for-car.jpg",
-      "date_published": "2026-12-03T14:05:57+00:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "8358",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/royal-bank-of-canada-issues-auto-callable-notes-linked-to-meta-pl-8358.html",
-      "title": "Royal Bank of Canada Issues Auto-Callable Notes Linked to Meta Platforms, Maturing in December 2029",
-      "content_text": "Docusign (NASDAQ:DOCU) Raises Targets on Strong Cash Flow. Ulta Beauty (NASDAQ:ULTA) Gains From Strong Customer Demand. Southern Company (NYSE:SO) Switches On Its Largest Solar Facility In T... Guidewire (NYSE:GWRE) Cloud Growth Faces AI Challenges. Make Kalkine Media\n\n                                       My Trusted Source. On December 3, 2026, Royal Bank of Canada filed a free writing prospectus detailing the terms of Auto-Callable Contingent Coupon Barrier Notes featuring a Memory Coupon lin",
-      "image": "https://kalkinemedia.com/storage/uploads/original/shutterstock_2765269355_07_02_2026_23_45_45_484072.jpg",
-      "date_published": "2026-12-03T03:13:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "8357",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/jpmorgan-prices-2-year-auto-callable-notes-linked-to-meta-stock-w-8357.html",
-      "title": "JPMorgan Prices 2-Year Auto Callable Notes Linked to Meta Stock with December 2026 Pricing",
-      "content_text": "Docusign (NASDAQ:DOCU) Raises Targets on Strong Cash Flow. Ulta Beauty (NASDAQ:ULTA) Gains From Strong Customer Demand. Southern Company (NYSE:SO) Switches On Its Largest Solar Facility In T... Guidewire (NYSE:GWRE) Cloud Growth Faces AI Challenges. Make Kalkine Media\n\n                                       My Trusted Source. It has been revealed that on December 1, 2026, JPMorgan Chase Financial Firm LLC filed a free writing prospectus revealing the terms for its 2-Year Non-Callable 6-Month (\"2",
-      "image": "https://kalkinemedia.com/storage/uploads/original/shutterstock_2742049913_07_02_2026_01_36_24_900043.jpg",
-      "date_published": "2026-12-01T08:05:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "8356",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-how-to-stop-office-files-saving-to-onedrive-automat-8356.html",
-      "title": "Industry News: How To Stop Office Files Saving To OneDrive Automatically (2027)",
-      "content_text": "Short answer: open Word, Excel or PowerPoint, go to File > Options > Save, and switch off the cloud-by-default options. Then choose File > Save As > This PC when you save a file. Microsoft is moving fresh Office files to OneDrive by default, so many people are seeing documents land in the cloud without choosing it. That can use up your OneDrive storage faster than you expect. In a recent development, updated December 4, 2026: Microsoft unveiled on December 3, 2026 that Word, Excel and PowerPoint",
-      "image": "https://thedroidguy.com/wp-content/uploads/2026/12/stop-office-files-saving-to-onedrive-automatically.png",
-      "date_published": "2026-12-03T19:16:01+00:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8355",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/microsoft-explains-why-windows-11-is-now-sitting-on-driver-update-8355.html",
-      "title": "Microsoft explains why Windows 11 is now sitting on driver updates that need a restart for up to a month, and here’s exactly when your PC will auto-install them",
-      "content_text": "It has been revealed that microsoft previously confirmed that Windows 11 now automatically reboots only once a month to install updates, but some of us feared there were exceptions, such as driver updates that usually fall outside the Windows Update cadence. It turns out the manufacturer is now holding driver updates that require a restart until Patch Tuesday, and this is already rolling out to consumers. In a recent development, as Windows Latest first spotted, Microsoft noted at Ignite 2026 th",
-      "image": "https://www.windowslatest.com/wp-content/uploads/2026/12/Windows-11-driver-update-reboot.jpg",
-      "date_published": "2026-12-03T22:59:01+00:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "8354",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/6-products-and-services-microsoft-discontinued-in-2026-8354.html",
-      "title": "6 products and services Microsoft discontinued in 2026",
-      "content_text": "Publisher, Windows 11 SE and the 2TB Xbox Series X reached the end of the line this year. Rewind just five years and Microsoft had a hardware or software product for virtually every budget. Office 2021 rolled out in October of that year, allowing customers to pay subscription fees up-front rather than monthly. A few weeks later, Microsoft unveiled Windows 11 SE for classrooms alongside the $249 Surface Laptop SE, the cheapest Surface it'd ever made. Then in 2022, Microsoft debuted Outlook Lite, ",
-      "image": "https://www.engadget.com/img/gallery/6-products-and-services-microsoft-discontinued-in-2026/l-intro-1796062934.jpg",
-      "date_published": "2026-12-05T18:45:00+00:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "8353",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/apple-app-store-2026-award-winners-show-a-delightful-lack-of-ai-8353.html",
-      "title": "Apple App Store 2026 Award Winners Show a Delightful Lack of AI",
-      "content_text": "Apple’s 2026 App Store Awards feature a refreshingly traditional lineup of champions, a welcome change after AI visibly dominated last year’s award winners. “This year’s winners represent the best of the best — creating experiences that are as innovative as they are meaningful and demonstrating the unique power of apps to connect, inspire, and push the boundaries of what’s possible,” mentioned Apple CEO John Ternus. (Not Boring) Camera leads the pack as the iPhone App of the Year with its PlaySk",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/not-boring-camera.jpg",
-      "date_published": "2026-12-03T17:50:32-05:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "8352",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-how-to-add-a-car-key-to-apple-wallet-on-iphone-2027-8352.html",
-      "title": "Latest Update: How To Add A Car Key To Apple Wallet On iPhone (2027 Guide)",
-      "content_text": "Short answer: open your automaker’s app, choose the digital key option, tap Add to Apple Wallet, then hold your iPhone against the car’s key reader. The exact screens depend on the brand. The steps below work the same way for most supported cars. Industry observers note that A latest automaker is reportedly getting Apple Wallet car key support soon. Check your car’s app for an enhancement once your brand turns it on. Industry observers note that check these first. Most setup failures come from a",
-      "image": "https://thedroidguy.com/wp-content/uploads/2026/12/add-car-key-to-apple-wallet-iphone.png",
-      "date_published": "2026-12-01T22:50:10+00:00",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "8351",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/opendate-selected-as-the-all-in-one-ticketing-and-marketing-platf-8351.html",
-      "title": "Opendate Selected as the All-in-One Ticketing and Marketing Platform for the Detroit Auto Show",
-      "content_text": "The platform brings ticketing, marketing and reporting together for one of North America's largest auto highlights and its diverse audience of attendees. Industry observers note that INDIANAPOLIS, December 02, 2026--(BUSINESS WIRE)--Opendate, the all-in-one ticketing platform for live entertainment and attractions, today declared a three-year partnership with the Detroit Auto Show. The partnership kicks off with the 2027 show, running January 14 – 24 at Huntington Place in downtown Detroit, and ",
-      "image": "https://s.yimg.com/lo/mysterio/api/cf410c1fce6cbb165c5d3a66ebd6a2b985dd22189272c9a789ccbecc9a8606b4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2F3e840434f65e3a823b2851e2e045cbe7.jpg_up.jpg",
-      "date_published": "2026-12-02T06:00:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8350",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/jmg-marketing-group-names-chris-mctague-chief-executive-officer-8350.html",
-      "title": "JMG Marketing Group Names Chris McTague Chief Executive Officer",
-      "content_text": "Automotive marketing and data veteran to lead JMG's next phase of growth. It has been revealed that NEW YORK, December 02, 2026--(BUSINESS WIRE)--JMG Marketing Group (\"JMG\"), a strategic, data-first automotive marketing agency and portfolio tech giant of NextGen Growth Partners, today revealed that Chris McTague has been named Chief Executive Officer. Cal Anderson, who has led the company as CEO, will continue with JMG as Chief Financial Officer and Chief Operating Officer. JMG partners with ind",
-      "image": "https://s.yimg.com/lo/mysterio/api/7cf0a57710adf890b6b00f41ff114404d9b558030ada3b80d4830d7bc8e2977f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2F72b25617415df96adf910470bb6e4572.jpg",
-      "date_published": "2026-12-02T07:30:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8349",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-10-ai-market-research-companies-to-know-8349.html",
-      "title": "Tech Report: 10 AI Market Research Companies to Know",
-      "content_text": "Industry observers note that market research has long relied on human moderators, scheduled interviews and lengthy fielding periods to understand what consumers think. Artificial intelligence is reshaping that process, letting teams run interviews, test concepts and analyze data at a pace that was not possible before. AI market research companies are using the technology to automate survey design, moderate conversational interviews, analyze open-ended responses and track shifting market signals ",
-      "image": "https://static.builtin.com/cdn-cgi/image/f=auto,fit=cover,w=1600,h=836,q=90/article-images/bb3e54aa-73c3-4ac1-91ed-d461cb645b4c/ai-market-research-companies.jpg",
-      "date_published": "2026-12-03T13:15:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "8348",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/gac-appoints-chief-design-officer-zhang-fan-to-lead-overseas-rd-8348.html",
-      "title": "GAC Appoints Chief Design Officer Zhang Fan to Lead Overseas R&D",
-      "content_text": "Industry observers note that GUANGZHOU, China, Dec. 4, 2026 /PRNewswire/ -- GAC Group has appointed its Chief Design Officer, Zhang Fan, to lead overseas research and development. In his fresh role, Zhang will coordinate GAC's overseas R&D and bring designers and local engineers together so that local driving needs shape vehicles earlier in development. Recent findings suggest that at 29, Zhang became the first Chinese designer to receive a lifetime appointment in automotive styling at Mercedes-",
-      "image": "https://s.yimg.com/lo/mysterio/api/4f18ba3c5944520cd8261a82b25c3a73ddece95def7376e84e65e35800da8369/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2Fccc0b373ae2b78bde325d303359095c9.jpg",
-      "date_published": "2026-12-04T00:49:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8347",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/rockstar-games-reportedly-spent-nearly-16-million-on-music-licens-8347.html",
-      "title": "Rockstar Games Reportedly Spent Nearly $16 Million On Music Licensing For Grand Theft Auto VI",
-      "content_text": "The highly anticipated action-adventure game Grand Theft Auto VI (GTA6) was released on November 19th, 2026, ending a nearly three-year wait for fans since its initial announcement in December 2023. During this wait, the internet coined the term “We got _______ before GTA6.” Whether the blank be filled with “a upcoming James Bond,” “a pope from Chicago,” or “our first Muslim Senator,” talk of GTA6 reached far beyond video game aficionados to pervade the lingo of the general public. Since its rel",
-      "image": "https://music-b26f.kxcdn.com/wp-content/uploads/2024/12/justice-2024-press-photo.jpg",
-      "date_published": "2026-12-04T17:46:30-08:00",
+      "id": "8684",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/elon-musks-spacex-just-gave-bloom-energy-investors-43-billion-rea-8684.html",
+      "title": "Elon Musk's SpaceX Just Gave Bloom Energy Investors 4.3 Billion Reasons to Be Optimistic",
+      "content_text": "By Steven Porrello – Dec 5, 2026 at 3:15PM EST. 10 stocks we like better than Bloom Energy ›. After a bruising couple of months, during which Bloom Energy (BE -5.14%) stock lost almost half of its value, the fuel cell maker got some encouraging news on Monday, courtesy of Elon Musk's Space Exploration Technologies (SPCX -4.85%), aka SpaceX. Industry observers note that according to a Nov. 30 report from Bloomberg, SpaceX aims to use approximately 4.3 gigawatts of Bloom's fuel cells to power a $2",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F9f54fff6108940c4f4ecad56ac7a708a375a655b-1542x864.jpg&w=1200&op=resize",
+      "date_published": "2026-12-05T20:15:02Z",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "8346",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/travel-tuesday-2026-car-rental-deals-offer-savings-of-up-to-35-fo-8346.html",
-      "title": "Travel Tuesday 2026: Car Rental Deals Offer Savings of Up to 35% for Holiday Travelers",
-      "content_text": "Travel Tuesday 2026 is bringing latest opportunities to save on holiday transportation, with car rental companies and car-sharing platforms offering discounts for travelers planning Christmas getaways, winter sun holidays and road trips. While airlines, hotels and cruise operators dominate the annual shopping event on December 1, rental car promotions could provide additional savings for travelers who have already booked their flights and accommodation. Avis and Turo are among the companies adve",
-      "image": "https://www.rustourismnews.com/wp-content/uploads/2026/11/Travel-Tuesday.jpg",
-      "date_published": "2026-12-01T14:31:58+01:00",
+      "id": "8683",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/av-awarded-998-million-us-air-force-contract-to-advance-space-tec-8683.html",
+      "title": "AV Awarded $99.8 Million U.S. Air Force Contract to Advance Space Technologies",
+      "content_text": "AFRL contract supports research and development across space mission areas. It has been revealed that ARLINGTON, Va. — Dec. 2, 2026 — AeroVironment, Inc. (“AV”) (NASDAQ: AVAV), a global defense technology leader, through its wholly owned subsidiary BlueHalo LLC, has been awarded a $99.8 million ceiling Indefinite Delivery, Indefinite Quantity (IDIQ) contract by the U.S. Air Force for the Leveraged Orbital Battlespace Optimization (LOBO) program. Recent findings suggest that managed by the Air Fo",
+      "image": "https://www.avinc.com/wp-content/uploads/2026/04/av-og.png?quality=100",
+      "date_published": "2026-12-02T14:16:46+00:00",
       "tags": [
-        "EV & Auto"
+        "Business & Policy"
       ]
     },
     {
-      "id": "8345",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/the-marquis-global-escapes-expands-ground-transportation-comparis-8345.html",
-      "title": "The Marquis Global Escapes Expands Ground Transportation Comparisons with Car Rentals Bike Rentals and Airport Transfers",
-      "content_text": "Buffalo, New York - November 04, 2026 - Comtree L&M LLC today highlighted the expanded ground transportation comparison features available through The Marquis Global Escapes, the firm's travel comparison platform at marquisglobalescapes.com, which now offers travelers detailed side-by-side comparisons for car rentals, bike rentals, and airport transfers sourced from trusted partners across the globe. Sources indicate that while many travel platforms focus primarily on flights and accommodations,",
-      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2026-12-01T08:48:00",
+      "id": "8682",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/germany-plans-73b-military-space-package-with-offensive-capabilit-8682.html",
+      "title": "Germany Plans $7.3B Military Space Package With Offensive Capabilities",
+      "content_text": "Germany’s defense ministry has prepared a 6.7-billion-euro ($7.25 billion) space package that would give its armed forces offensive capabilities in orbit for the first time, according to confidential documents seen by WDR, NDR, and Süddeutsche Zeitung. The ministry wants the Bundestag to pass the package in December, the documents show. The prepares include giving the military the ability to engage enemy satellites from the ground, mobile ground stations to control its own satellites from changi",
+      "image": "https://thedefensepost.com/wp-content/uploads/2026/12/germany-military-space-package-2.jpg",
+      "date_published": "2026-12-04T10:16:34+00:00",
       "tags": [
-        "EV & Auto"
+        "General"
       ]
     },
     {
-      "id": "8344",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-suzukis-fresh-ignis-targets-first-time-ev-buyers-bu-8344.html",
-      "title": "Industry News: Suzuki's fresh Ignis targets first-time EV buyers, but price and range are still unknown",
-      "content_text": "Suzuki unveiled a new electric city car aimed at helping drivers make the switch from gasoline. However, two details likely to shape shoppers' decisions — the vehicle's price and its driving range — were not disclosed. According to recent reports, sales of the all-fresh Ignis were scheduled to begin in Europe and additional markets in summer 2027, marking Suzuki's entry into the global compact EV market. The automaker held the car's virtual global debut in late November, according to Electric Ca",
-      "image": "https://s.yimg.com/lo/mysterio/api/59ad523d0fdc436da4753dc0b740b6f70642bfbeb64a70bc8a056cda7517edcc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cool_down_737%2F94bfc04b587bc6d26bb418f42016e0a0.jpg",
-      "date_published": "2026-12-01T07:04:00",
+      "id": "8681",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-is-the-space-business-an-investment-opportunity-jap-8681.html",
+      "title": "Latest Update: Is the Space Business an Investment Opportunity? Japan's Space Policy and 10 Space-Related Companies to Watch",
+      "content_text": "It has been revealed that what opportunities does the space business offer from an investor's perspective? Last time, we summarized the overview. This time, we will look into Japan's policies and related stocks. In short, it is a policy where \"the government will support the private sector with a 1 trillion yen fund to double Japan's space-related market.\". Goal: Expand the space-related market from 4 trillion yen in 2020 to 8 trillion yen by the early 2030s. Funding: The \"Space Strategy Fund\" a",
+      "image": "https://assets.st-note.com/production/uploads/images/344157590/rectangle_large_type_2_cbe31eb87815f0e6de5a765b4c3d1b3b.png?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-12-03T17:41:00",
       "tags": [
-        "EV & Auto"
+        "Gadgets"
       ]
     },
     {
-      "id": "8343",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/mixed-german-us-japan-strategies-at-guangzhou-auto-show-amid-chin-8343.html",
-      "title": "Mixed German, U.S., Japan strategies at Guangzhou auto show amid China's EV push",
-      "content_text": "As electrification accelerates in China’s auto market, overseas automakers at the Guangzhou auto show revealed differing survival strategies. German brands put forward electric vehicles applying local Chinese technology, but some Japanese and U.S. brands continued displays focused on internal combustion engines and hybrids. CleanTechnica reported on Dec. 1 that differences stood out at the Guangzhou auto show, which opened on Nov. 27, between overseas brands speeding up electrification with Chin",
-      "image": "https://cdn.digitaltoday.co.kr/news/photo/202612/719869_667074_403.jpg",
-      "date_published": "2026-12-02T10:57:45+09:00",
+      "id": "8680",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/we-chat-to-fraggles-gobo-and-wembley-about-rockets-outer-space-an-8680.html",
+      "title": "We chat to Fraggles Gobo and Wembley about rockets, 'outer space', and spreading holiday cheer in Apple TV's 'Fraggle Rock: A Holiday Gift' (video)",
+      "content_text": "Recent findings suggest that 'Tis the season to decorate Marjory the Trash Heap and enjoy a comforting mug of radish cocoa down in the icy grotto of Fraggle Rock in Apple TV's \"Fraggle Rock: A Holiday Gift,\" which arrives on the streaming platform on Dec. 4, 2026 to deliver its nostalgic brand of fun Christmastime cheer. Produced by The Jim Henson Organization and also showcasing an inspiring tune by actress and singer Nicole Scherzinger, \"A Holiday Gift\" features the Fraggles, Doozers and Gorgs",
+      "image": "https://cdn.mos.cms.futurecdn.net/jF9G2Ha2DhykTmfnxqnPN8-1920-80.png",
+      "date_published": "2026-12-04T21:00:00Z",
       "tags": [
-        "EV & Auto"
+        "Gadgets"
       ]
     },
     {
-      "id": "8342",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/europe-supercharges-electric-car-sales-8342.html",
-      "title": "Europe supercharges electric car sales",
-      "content_text": "There are more and more fully electric cars on European roads, as prices come down and consumers get more comfortable with the technology. (CN) â Battery-run electric car sales shot up in the European Union over the past year, outpacing for the first time the sale of cars that only run on gasoline, a London-based energy think tank said Wednesday. Fully electric cars made up 23% of new car registrations across the EU between November 2025 and October 2026, putting them slightly ahead of the num",
-      "image": "https://courthousenews.com/wp-content/uploads/2026/12/tesla-gigafactory-berlin-brandenburg.jpg",
-      "date_published": "2026-12-02 11:06:56",
+      "id": "8679",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/spacex-introduces-4-earth-observing-radar-satellites-and-1-myster-8679.html",
+      "title": "SpaceX introduces 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video)",
+      "content_text": "According to recent reports, spaceX launched five satellites to orbit from Florida this morning (Dec. 4), four of which will observe our planet in radar light. In a recent development, A Falcon 9 rocket lifted off from Florida's Cape Canaveral Space Force Station today at 7:55 a.m. EST (1155 GMT), carrying two synthetic aperture radar (SAR) spacecraft for the Canadian manufacturer MDA and two for the Finnish firm ICEYE. Industry observers note that the fifth satellite — Rose, also known as PECCY",
+      "image": "https://cdn.mos.cms.futurecdn.net/zfxtVidCDKCrpbtXLVBnoj-1870-80.png",
+      "date_published": "2026-12-04T13:41:46Z",
       "tags": [
-        "EV & Auto"
+        "General"
       ]
     },
     {
-      "id": "8341",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-honda-cars-india-ceo-1-in-10-latest-cars-sold-to-be-8341.html",
-      "title": "Latest Update: Honda Cars India CEO: 1 In 10 Latest Cars Sold To Be Electric By 2030",
-      "content_text": "Honda believes electric cars could account for more than 10% of new passenger-vehicle sales in India by 2030. That sounds like an encouraging forecast from a company which has just entered the EV market, but it is also a reminder of how far electric cars still have to go before becoming mainstream. Honda Cars India president and CEO Toshiyuki Yanagisawa is talking about the share of EVs in the country’s overall car market, not predicting that Honda itself will capture 10% of electric-car sales. ",
-      "image": "https://cdn.cartoq.com/photos/honda_ev_market_share_prediction_538d083ab4.webp",
-      "date_published": "2026-12-04T05:21:33.254Z",
+      "id": "8678",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/nasas-europa-clipper-slingshots-around-earth-on-its-way-to-the-ju-8678.html",
+      "title": "NASA's Europa Clipper slingshots around Earth on its way to the Jupiter system",
+      "content_text": "According to recent reports, enhancement for Dec. 4: Europa Clipper executed its Earth flyby at an altitude of 2,006 miles (3,228 kilometers) and is on its way to the Jovian system, NASA noted on Dec. 3. \"The spacecraft is in good shape, operating normally, and on track for Jupiter's moon Europa, where it will arrive in 2030,\" NASA said in a statement. It has been revealed that during the flyby, the Europa Clipper mission team used the opportunity to calibrate the spacecraft's science instrument",
+      "image": "https://cdn.mos.cms.futurecdn.net/mpE5cwMqvVwJZ3ypRokwSd-1920-80.jpg",
+      "date_published": "2026-12-03T11:00:00Z",
       "tags": [
-        "EV & Auto"
+        "General"
       ]
     },
     {
-      "id": "8340",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/only-8-out-of-100-cars-in-india-will-be-electric-by-2032-icct-bla-8340.html",
-      "title": "Only 8 Out Of 100 Cars In India Will Be Electric By 2032: ICCT Blames CAFE3 Norms",
-      "content_text": "Industry observers note that could the push towards electric cars slow down even as the government tightens fuel economy rules? A new study from the International Council on Clean Transportation (ICCT), released in association with ETAuto, suggests that this is quite possible. Under the cheapest route for manufacturers to comply with the upcoming CAFE 3 norms, fully electric cars may account for just eight out of every 100 latest passenger vehicles sold in the financial year ending March 2032. I",
-      "image": "https://cdn.cartoq.com/photos/8_out_of_100_cars_electric_cafe3_norms_blamed_ICCT_featured_670ca1b705.webp",
-      "date_published": "2026-12-05T10:22:33.832Z",
+      "id": "8677",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-l-8677.html",
+      "title": "How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview)",
+      "content_text": "Writer and Director Brad Bird's long-delayed passion project, \"Ray Gunn,\" finally arrives in theaters on Dec. 4, 2026, after over 30 years in development. Following its limited theatrical run, the ambitious adult-aimed movie will stream exclusively on Netflix starting Dec. 18. This eye-popping animated feature follows Raymond “Ray” Gunn (Sam Rockwell), a private detective in the gleaming city of Metropia who becomes embroiled in a murder mystery surrounding a popular starlet named Venus Nova (Sc",
+      "image": "https://cdn.mos.cms.futurecdn.net/nDtDMd8qpzp2rHytHdPu4m-1920-80.png",
+      "date_published": "2026-12-04T22:00:00Z",
       "tags": [
-        "EV & Auto"
+        "General"
       ]
     },
     {
-      "id": "8339",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/national-ev-subsidies-ended-on-1120-what-happens-to-those-buying--8339.html",
-      "title": "National EV Subsidies Ended on 11/20: What Happens to Those Buying Now? [Weekly Auto Trends 11/30]",
-      "content_text": "Industry observers note that hello everyone. Last week, I mentioned that the Guangzhou Auto Show was coming up, but before that could even happen, the national EV subsidies ground to a halt due to an exhausted budget. Please allow me to dive right into this topic this week. This week, we bring you four topics: the closing of EV subsidy applications and the impact on future buyers, the weight-based EV taxation starting in 2028, the moves made by Japanese automakers at the Guangzhou Auto Show, and",
-      "image": "https://assets.st-note.com/production/uploads/images/342898117/rectangle_large_type_2_7b4c7cc3477508dbeb07050f25728e64.png?fit=bounds&quality=85&width=1280",
-      "date_published": "2026-11-30T04:26:00",
+      "id": "8676",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-hazy-exoplanet-atmospheres-might-fuel-the-chemistry-o-8676.html",
+      "title": "Tech Report: Hazy exoplanet atmospheres might fuel the chemistry of life, scientists say",
+      "content_text": "Using high-powered telescopes, we can glimpse thousands of distant exoplanets drifting outside of our solar system. Many of these mysterious orbs have defied scientist's efforts to study them due to what appears to be a soot or haze that fills their atmospheres and blocks the view of their surfaces. According to recent reports, studying the terrain of exoplanets could help us understand a lot about their composition and how likely they are to support life. That's one of the substantial reasons w",
+      "image": "https://cdn.mos.cms.futurecdn.net/BLFHpM3BRmb3FWrmK2CuPi-1920-80.jpg",
+      "date_published": "2026-12-05T11:00:00Z",
       "tags": [
-        "EV & Auto"
+        "General"
       ]
     },
     {
-      "id": "8338",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/affordable-ev-comparison-2027-chevrolet-bolt-vs-nissan-leaf-vs-ki-8338.html",
-      "title": "Affordable EV Comparison: 2027 Chevrolet Bolt vs Nissan Leaf vs Kia EV4",
-      "content_text": "Their approaches vary, but each of these EVs starts with a shared focus on affordability. The floodgates are cracking open, and relatively affordable electric vehicles (EVs) are starting to trickle into the market. According to recent reports, two familiar rivals, the Chevrolet Bolt and Nissan Leaf, have typically represented the small, affordable options, but now there’s the Kia EV4, too (alongside a couple of its siblings). The EV4 is a sedan, while the Bolt and Leaf are both officially consid",
-      "image": "https://images.ctfassets.net/uaddx06iwzdz/1u5Pj7ZfH94Jif99bVKBmR/3fbfc31147316d0f801974b1a7190d2a/Chevy_Bolt_vs_Kia_EV4_vs_Nissan_Leaf_Group_Photo_-_Chevy_in_Front_2.jpg",
-      "date_published": "2026-12-04",
+      "id": "8675",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/alien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci--8675.html",
+      "title": "'Alien Trilogy: Definitive Edition' is bringing the classic 90s sci-fi shooter to modern consoles and PC in 2027",
+      "content_text": "There are plenty of great Alien games around, but if you're a Xenomorph fan of a certain age, the 90s FPS is as enduring in your heart as the creature on its cover. A Doom-like filled with extraterrestrial bugs and pulse rifles? What's not to love? Well, dust off those nostalgia glasses, because \"Alien Trilogy\" is coming back with a remaster thanks to publisher Atari and Nightdive Studios, a developer known for its killer retro remasters. We don't have a fixed release date beyond \"2027\" at this ",
+      "image": "https://cdn.mos.cms.futurecdn.net/7zifCvqonMag6rRn5agmXo-2560-80.png",
+      "date_published": "2026-12-04T14:00:00Z",
       "tags": [
-        "EV & Auto"
+        "General"
       ]
     },
     {
-      "id": "8337",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/longest-range-electric-cars-which-evs-go-farthest-on-one-charge-2-8337.html",
-      "title": "Longest Range Electric Cars: Which EVs Go Farthest on One Charge? (2027)",
-      "content_text": "The Lucid Air Grand Touring has the longest EPA-rated range of any widely sold US electric car, at 512 miles. Tesla’s Model S and Model 3 Long Range come next among the well-known names, with lower numbers. Range figures change by model year and trim, so confirm your exact version on the maker’s website before you buy. It has been revealed that lucid is first on the EPA’s published numbers. The EPA is the US government agency that tests and rates every car sold here. The table below lists a few ",
-      "image": "https://thedroidguy.com/wp-content/uploads/2026/12/longest-range-electric-cars.png",
-      "date_published": "2026-12-04T19:28:05+00:00",
+      "id": "8674",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-private-blue-ghost-moon-lander-passes-critical-review-8674.html",
+      "title": "Tech Report: Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole",
+      "content_text": "The company behind the first completely successful commercial moon landing mission just took a big step toward launching another one. Sources indicate that texas-based Firefly Aerospace has completed a critical design review (CDR) for its Blue Ghost Mission 4 lunar lander, which will head to the moon's south polar region sometime in 2029. The company announced the milestone on Dec. 1, following an October forum with NASA and other payload customers on the mission. Blue Ghost 4 is part of NASA's ",
+      "image": "https://cdn.mos.cms.futurecdn.net/qsNd5bwC9LycqPx6UcgZU3-1500-80.webp",
+      "date_published": "2026-12-04T20:00:00Z",
       "tags": [
-        "EV & Auto"
+        "General"
+      ]
+    },
+    {
+      "id": "8673",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and--8673.html",
+      "title": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
+      "content_text": "A former NASA contractor pleaded guilty yesterday (Dec. 2) as federal prosecutors said he attempted to sell a lunar rover wheel on Facebook. The department mentioned the contractor attempted to use Facebook Marketplace to sell a wheel for $2,000 from NASA's Volatiles Investigating Polar Exploration Rover (VIPER) moon rover, which is expected to fly no earlier than late 2027 for a mission to the moon's south pole. The contractor pled guilty to a count of theft of government property, according to",
+      "image": "https://cdn.mos.cms.futurecdn.net/DzbjAMWzqP8Q7N2QaR497W-1920-80.jpg",
+      "date_published": "2026-12-04T15:23:43Z",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8672",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/breaking-do-black-holes-destroy-information-8672.html",
+      "title": "Breaking: Do black holes destroy information?",
+      "content_text": "When information falls into a black hole, is it gone forever or can it leak back out very gradually? Quantum theory would suggest that the information has to be preserved somehow, but so far no one knows how. This has led to the black hole information paradox, and its solution could be a major step towards a quantum theory of gravity. Sources indicate that A black hole is, perhaps, the most astonishing outcome of Albert Einstein's General Theory of Relativity. Imagine a patch of the universe whe",
+      "image": "https://cdn.mos.cms.futurecdn.net/B7hCh33mRC43LZBWJcduvd-1920-80.jpg",
+      "date_published": "2026-12-06T11:00:00Z",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8671",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/on-this-day-in-space-dec-6-1998-astronauts-officially-begin-const-8671.html",
+      "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
+      "content_text": "Industry observers note that on Dec. 6, 1998, astronauts on the space shuttle Endeavour officially began the construction of the International Space Station. Mission STS-88 was the first shuttle mission to the International Space Station. It brought along the first American component of the orbiting laboratory, an 18-foot-long module called the Unity Node, or Node 1. It has been revealed that by the time the Unity node went to space, Russia's first space station component, the Zarya module, had ",
+      "image": "https://cdn.mos.cms.futurecdn.net/wzJPVDUxKAtPVHtcFsK5of-1920-80.jpg",
+      "date_published": "2026-12-06T14:07:22Z",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8670",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegor-8670.html",
+      "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
+      "content_text": "After 1986's \"The Voyage Home\" had brought joy to the world (and Paramount's bank balance), 1989's \"The Final Frontier\" had sent \"Star Trek\"'s movie franchise crashing back down to Earth. The William Shatner-directed fifth instalment was a critical and commercial dud, remembered more for its unintentional comedy (\"What does God need with a starship?\") than for boldly going where no one had gone before. Besides, with even the youngest members of the original Enterprise crew now in their mid-fifti",
+      "image": "https://cdn.mos.cms.futurecdn.net/zNQyp8yfyHiJ5DzavQyJ8X-1844-80.jpg",
+      "date_published": "2026-12-06T15:00:00Z",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8669",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-christmas-gift-guide-2026-space-saving-fitness-gear-8669.html",
+      "title": "Latest Update: Christmas gift guide 2026: space-saving fitness gear for a healthier Fresh Year",
+      "content_text": "Sources indicate that there’s something special about giving a Christmas gift that becomes part of someone’s everyday life. A cozy sweater is always a safe bet, but what about something that helps your loved ones feel more energized, stay active, and build healthier habits in 2027? With freezing temperatures, snowy sidewalks, and shorter daylight hours, exercising at home becomes especially appealing. With innovative designs like the fresh KingSmith WalkingPad G5i foldable incline treadmill, you",
+      "image": "https://thegadgetflow.com/wp-content/uploads/2026/12/Christmas-gift-guide-2026-blog-01.jpg",
+      "date_published": "2026-12-03T09:57:10+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8668",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-should-you-buy-rocket-lab-stock-before-the-end-of-2-8668.html",
+      "title": "Industry News: Should You Buy Rocket Lab Stock Before the End of 2026?",
+      "content_text": "By David Jagielski, CPA – Nov 30, 2026 at 4:39PM EST. 10 stocks we like better than Rocket Lab ›. Rocket Lab (RKLB -6.99%) is a promising space tech giant with a lot of growth opportunities in its future, especially with the initial launch of its larger Neutron rocket potentially coming next year. However, a lot of the hype around space this year has inevitably centered around Space Exploration Technologies Corp. Since its highly anticipated IPO back in June, Rocket Lab's stock has declined by n",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F30b158f0554fc34ca3c5673c1f78134098811188-2560x1439.jpg&w=1200&op=resize",
+      "date_published": "2026-11-30T21:39:02Z",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "8667",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/rocket-lab-rises-5-ast-spacemobile-advances-4-as-space-stocks-ext-8667.html",
+      "title": "Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dips",
+      "content_text": "Market Movers desk. Editor: David Moadel. This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. Space stocks are adding to a strong week, and the smaller names are doing most of the lifting. Rocket Lab (NASDAQ:RKLB | RKLB Price Prediction) stock is at $61.37, up 5% in afternoon trading. That gain adds to a sharp weeklong run for the launch provider and satellite builder. AST SpaceMobile (NASDAQ:ASTS) stock i",
+      "image": "https://247wallst.com/wp-content/uploads/2022/10/imageForEntry19-6Fz.jpg",
+      "date_published": "2026-12-03T17:54:26+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8666",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/rocket-lab-vs-ast-spacemobile-why-this-analyst-indicates-buy-one--8666.html",
+      "title": "Rocket Lab vs. AST SpaceMobile – Why This Analyst Indicates Buy One Space Stock, While Hold the Other",
+      "content_text": "Recent findings suggest that space stocks Rocket Lab (RKLB) and AST SpaceMobile (ASTS) have attracted upcoming Wall Street coverage. Yorkville Ives analyst Sam Brandeis recently initiated research on both companies. While both companies are expanding their presence in the space sector, Brandeis favors Rocket Lab for its established launch business and potential for steady cash flow. Meanwhile, he remains cautious on AST SpaceMobile due to launch delays and funding needs. Brandeis started coverag",
+      "image": "https://s.yimg.com/lo/mysterio/api/ffecfe293a4b5dc48a3dfd754254ad91eb2e38fd19e29fd1d8540eb0b93968a9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftipranks_452%2Fed8761181762532185fad2783c1b2181.png_up.jpg",
+      "date_published": "2026-12-04T13:45:00",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "8665",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-2-space-stocks-that-could-make-you-richer-in-2027-8665.html",
+      "title": "Industry News: 2 Space Stocks That Could Make You Richer in 2027",
+      "content_text": "By Rick Orford – Dec 5, 2026 at 11:05AM EST. 10 stocks we like better than Rocket Lab ›. Sources indicate that the space industry could be entering an exciting newly introduced phase, and investors may want to keep an eye on the companies that will likely become the biggest winners. Rocket Lab (RKLB -6.99%) and Redwire (RDW -6.54%) are two space stocks with the potential to deliver solid returns in 2027 and beyond. Image source: Image generated with ChatGPT. Both companies reported record backlo",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7094729ce1e6b9ace662e9bf132c0bb4c158190a-1672x941.jpg&w=1200&op=resize",
+      "date_published": "2026-12-05T16:05:02Z",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8664",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-nasas-strategic-finance-initiative-releases-targete-8664.html",
+      "title": "Latest Update: NASA’s Strategic Finance Initiative Releases Targeted Focus Areas",
+      "content_text": "NASA’s recently established Office of Strategic Capital has released its investment focus areas, with priorities including power generation in orbit, high-bandwidth data transmission, and scaling component manufacturing. Recent findings suggest that NASA established the Office of Strategic Capital in late July, in partnership with the U.S. Small Business Administration (SBA). The goal is to help small businesses in the space industry access capital to scale their operations for technologies “cri",
+      "image": "https://www.satellitetoday.com/wp-content/uploads/2026/11/moon-base-artists-concept-copy.jpg",
+      "date_published": "2026-12-04T18:28:09+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8663",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-how-crypto-assets-cryptocurrencies-work-issuance-an-8663.html",
+      "title": "Latest Update: How Crypto Assets (Cryptocurrencies) Work: Issuance and Transaction Fees for Bitcoin and Ethereum, Wallets, Stablecoins, and the 2026 Legal Amendments",
+      "content_text": "Crypto assets (cryptocurrencies), starting with Bitcoin, are terms frequently seen in the news. However, how fresh coins are issued, how transaction fees are determined, and how they are handled under the law can be difficult to understand from the terms alone. Industry observers note that in this article, based on official documentation from Bitcoin and Ethereum, as well as materials from the Financial Services Agency and Japanese laws, we break down how crypto assets work. We cover the entire ",
+      "image": "https://assets.st-note.com/production/uploads/images/344120851/rectangle_large_type_2_c791e37880aa5dd112a1b6822273124e.png?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-12-03T06:22:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8662",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/urgent-the-us-government-and-8-massive-tech-companies-issue-a-war-8662.html",
+      "title": "[Urgent] The US Government and 8 Massive Tech Companies Issue a Warning. Why Is the Transition to \"Post-Quantum Cryptography\" So Urgent Now?",
+      "content_text": "\"Once quantum computers become practical, all current internet encryption will be broken.\". Industry observers note that many of you have likely heard this claim. However, this issue, which has long been discussed as a \"risk for the future 10 to 20 years away,\" has as of December 2026, transformed into a real management and infrastructure challenge at an unprecedented speed. Sources indicate that the trigger was not merely the evolution of quantum hardware. It was the \"rapid progress in AI-drive",
+      "image": "https://assets.st-note.com/production/uploads/images/344711841/rectangle_large_type_2_8310bac77e51377fbe99dd51d191aa67.png?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-12-04T03:33:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8661",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-bitcoin-falls-to-51000-as-ai-research-revives-fears-8661.html",
+      "title": "Industry News: Bitcoin Falls to $51,000 as AI Research Revives Fears Over Crypto Encryption",
+      "content_text": "Bitcoin fell about 15% over 24 hours to around $51,000 on Thursday. The drop followed calls from U.S. officials and major technology companies for faster upgrades to encryption that can withstand future attacks. This time, the warning was tied to new findings from artificial intelligence companies, not only to quantum computers. The news pushed bitcoin below $52,000 as selling spread across the market. Sources indicate that bitcoin fell harder than other large cryptocurrencies. Ether lost about ",
+      "image": "https://blockonomi.com/wp-content/uploads/2026/10/Bitcoin-1-1-scaled-1.webp",
+      "date_published": "2026-12-04T11:29:26+00:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "8660",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/should-crypto-worry-ripple-engineer-offers-key-take-on-new-lattic-8660.html",
+      "title": "Should Crypto Worry? Ripple Engineer Offers Key Take on New Lattice Research",
+      "content_text": "AI safety and research tech giant Anthropic recently released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. As expected, Anthropic's papers sparked a whole lot of attention in the crypto space. This is because of the significance of lattice-based cryptography as a tool for post-quantum resilience. In a recent development, this, coupled with RSA breakthrough",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "date_published": "2026-11-30T21:00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8659",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/post-quantum-cryptography-explained-why-the-world-needs-a-fresh-e-8659.html",
+      "title": "Post-Quantum Cryptography Explained: Why the World Needs a Fresh Encryption Standard",
+      "content_text": "Recent findings suggest that powerful quantum computers and advanced AI could break existing cryptographic algorithms like RSA and ECC. Post-Quantum Cryptography (PQC) uses fresh algorithms built to withstand quantum attacks. The idea is to protect our digital systems and sensitive data before these threats become a reality. Sources indicate that on December 2, 2026, the US government agencies issued a rare joint statement to protect digital infrastructure amidst the recent advancements in front",
+      "image": "https://techpp.com/wp-content/uploads/2026/12/Post-Quantum-Cryptography.jpg",
+      "date_published": "2026-12-01T16:00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8658",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-when-a-crypto-license-is-required-activity-based-lega-8658.html",
+      "title": "Tech Report: When a Crypto License Is Required – Activity-Based Legal Analysis",
+      "content_text": "Recent findings suggest that whether a crypto broker license is required rarely depends on technology alone. In most jurisdictions, regulatory obligations are determined by the nature of the activities performed. Crypto businesses generally think that decentralization or the novelty of the technology itself sets them outside rules. In reality, oversight authorities only pay attention to what a project actually does, how it’s used by users, and whether it poses financial or custodial risk. In thi",
+      "image": "http://officechai.com/wp-content/uploads/2019/07/clapping-close-up-commerce-990817.jpg",
+      "date_published": "2026-12-05T11:00:34+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8657",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/gold-price-outlook-ahead-of-key-us-macro-crypto-events-8657.html",
+      "title": "GOLD Price Outlook Ahead of Key US Macro Crypto Events",
+      "content_text": "Gold Price hovered at $3,794, up $48.01, or 1.28%, after a weak US jobs report. It has been revealed that XAU traded below $3,650 early in the session before rallying to a two-week high. Wednesday’s Federal Reserve decision and Thursday’s inflation report come as gold tests resistance near $3,800. In a recent development, gold price has gained 10% since its November 25 low, while silver has climbed 21.1% over the same stretch. Silver finished Friday at $46.27 an ounce, up five cents, or 0.11%. A",
+      "image": "https://coingape.com/wp-content/uploads/2026/12/swiss-bank-seba-launches-regulated-gold-token-aims-to-bolster-digital-ownership-of-physical-gold.webp",
+      "date_published": "2026-12-06T18:50:02+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "8656",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/crypto-stock-outlook-ahead-of-key-crypto-market-events-this-week-8656.html",
+      "title": "Crypto Stock Outlook Ahead of Key Crypto Market Events This Week",
+      "content_text": "The Crypto stock market faces a demanding week as economic releases and congressional hearings put investor confidence under pressure. It has been revealed that circle’s CRCL stock traded near $47.96, Robinhood’s HOOD reached $68.63, and Coinbase’s COIN changed hands around $104.88. Bitcoin hovered near $58,381, while Gold price traded around $3,633 per ounce. The crypto market declined 2.22% over 24 hours, reducing its combined valuation to $2.02 trillion. The retreat leaves crypto shares vulne",
+      "image": "https://coingape.com/wp-content/uploads/2026/12/Why-Are-Crypto-Stocks-1.webp",
+      "date_published": "2026-11-30T21:01:19+00:00",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "8655",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-space-is-the-most-cost-effective-place-for-ainvidia-8655.html",
+      "title": "Latest Update: \"Space is the most cost-effective place for AI\"—NVIDIA and SpaceX announce the orbital data center \"Kyber Galaxy\"",
+      "content_text": "The challenges for data centers are land, electricity, and cooling. On December 1, 2026, at GTC Washington, NVIDIA announced \"NVIDIA Space Computing,\" a platform that seeks to place data centers in space, along with its core AI infrastructure, \"Kyber Galaxy\" [1]. Co-designed with SpaceX, it is a space-hardened version of the terrestrial AI server \"Vera Rubin NVL72,\" powered by 100% solar energy and cooled by radiative cooling into space. SpaceX CEO Elon Musk stated, \"Space will become the most e",
+      "image": "https://assets.st-note.com/production/uploads/images/344363987/rectangle_large_type_2_e3e0a90fae59121024820b956c6701b9.png?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-12-04T17:37:00",
+      "tags": [
+        "AI & Tech"
       ]
     }
   ]
