@@ -4,101 +4,103 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemua5menit/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 19:48:56 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:42:47 -0000</lastBuildDate>
     
             <item>
-                <title>OpenAI’s GPT-6 and GPT-6.2 Astra models crack AISI’s hardest cyber range, Zero Energy</title>
-                <link>https://railfansday.github.io/artikelsemua5menit/artikel/openais-gpt-6-and-gpt-62-astra-models-crack-aisis-hardest-cyber-r-8089.html</link>
-                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/openais-gpt-6-and-gpt-62-astra-models-crack-aisis-hardest-cyber-r-8089.html</guid>
-                <description>The UK AI Security Institute notes GPT-6.2 Astra breached its fortified test network in all 12 runs, while GPT-5.6 failed every attempt. Tue 1 Dec 2026 · 12:36 EST
+                <title>LLMs are engines, not cars: How a mechanical engineer views mastering AI</title>
+                <link>https://railfansday.github.io/artikelsemua5menit/artikel/llms-are-engines-not-cars-how-a-mechanical-engineer-views-masteri-8366.html</link>
+                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/llms-are-engines-not-cars-how-a-mechanical-engineer-views-masteri-8366.html</guid>
+                <description>Recently, when observing discussions about generative AI on social media and elsewhere, I sometimes come across the sentiment that “LLMs are not thinking; they are merely generating plausible-sounding text probabilistically.”. This is not incorrect as an explanation of the basic ...</description>
+            </item>
+            <item>
+                <title>Tech Report: XPENG AI Day (3/3) – how the Chinese smart vehicle maker is gearing up for AI-powered 2027</title>
+                <link>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-xpeng-ai-day-33-how-the-chinese-smart-vehicle-maker-i-8365.html</link>
+                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-xpeng-ai-day-33-how-the-chinese-smart-vehicle-maker-i-8365.html</guid>
+                <description>While the world’s attention was focused on XPENG’s IRON robot at last week’s AI Day event in Guangzhou, diginomica was one of a small group of media invited to a week-long series of roundtables and demonstrations at XPENG’s campus in the city. The focus was on the other pillars o...</description>
+            </item>
+            <item>
+                <title>[Employee Interview] In the era of AI-written code, how will the work of automotive software engineers change? Two FPT Automotive experts discuss the current state of ...</title>
+                <link>https://railfansday.github.io/artikelsemua5menit/artikel/employee-interview-in-the-era-of-ai-written-code-how-will-the-wor-8364.html</link>
+                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/employee-interview-in-the-era-of-ai-written-code-how-will-the-wor-8364.html</guid>
+                <description>With generative AI spreading throughout the software development field, many engineers are likely harboring such questions. In a recent development, automotive development, in particular, possesses expertise cultivated through years of experience, such as C/C++, ECU, AUTOSAR, and...</description>
+            </item>
+            <item>
+                <title>Industry News: BMW’s Newly introduced AI Assistant Should Help US Buyers Pick A Car By The End Of 2026</title>
+                <link>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-bmws-newly-introduced-ai-assistant-should-help-us-b-8363.html</link>
+                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-bmws-newly-introduced-ai-assistant-should-help-us-b-8363.html</guid>
+                <description>Live in four European markets since the BMW i3 launch, the AI Assistant is also being prepared for MINI. According to recent reports, BMW’s new AI Assistant pulls functions from more than 40 existing company systems, and it should reach the United States by the end of 2026. Avail...</description>
+            </item>
+            <item>
+                <title>When A Car Dealership’s AI Chatbot Makes Promises The Seller Won’t Keep</title>
+                <link>https://railfansday.github.io/artikelsemua5menit/artikel/when-a-car-dealerships-ai-chatbot-makes-promises-the-seller-wont--8362.html</link>
+                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/when-a-car-dealerships-ai-chatbot-makes-promises-the-seller-wont--8362.html</guid>
+                <description>According to recent reports, A car dealership’s AI chatbot can quote a price, a trade-in value or a monthly payment in seconds. The harder question is what happens when the dealership later refuses to honour it. According to recent reports, A shopper finds the right vehicle onlin...</description>
+            </item>
+            <item>
+                <title>Industry News: What Drivers Want AI to Explain Before They Buy Car Insurance</title>
+                <link>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-what-drivers-want-ai-to-explain-before-they-buy-car-8360.html</link>
+                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-what-drivers-want-ai-to-explain-before-they-buy-car-8360.html</guid>
+                <description>Sources indicate that how you shop for car insurance has changed drastically in the era of artificial intelligence. While digital platforms and mobile apps make it easy to get and compare quotes, customize your policy and purchase insurance from your laptop or phone within a few ...</description>
+            </item>
+            <item>
+                <title>Mistral AI launches Crashtral, a physics AI model for car crash simulation</title>
+                <link>https://railfansday.github.io/artikelsemua5menit/artikel/mistral-ai-launches-crashtral-a-physics-ai-model-for-car-crash-si-8359.html</link>
+                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/mistral-ai-launches-crashtral-a-physics-ai-model-for-car-crash-si-8359.html</guid>
+                <description>The French AI developer's first physics model aims to cut crash simulation times from hours or days down to seconds. Thu 3 Dec 2026 · 09:05 EST
 ·
-                            3 min read. In                                 AI. Sources indicate that the UK AI Sec...</description>
+                            2 min read. In                                 AI. Mistral AI has built a lot of things that talk. Its new...</description>
             </item>
             <item>
-                <title>Industry News: This Artificial Intelligence (AI) Stock Has Defied the Sell-Off and Doubled in 2026. Here’s Why It Can Soar Higher in 2027</title>
-                <link>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-this-artificial-intelligence-ai-stock-has-defied-th-8076.html</link>
-                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-this-artificial-intelligence-ai-stock-has-defied-th-8076.html</guid>
-                <description>By Harsh Chauhan – Dec 2, 2026 at 2:30PM EST. 10 stocks we like better than Palo Alto Networks ›. While the broader technology sector has been under pressure this year, Palo Alto Networks (PANW +1.02%) has defied the trend and delivered impressive gains to investors in 2026. Sour...</description>
+                <title>Royal Bank of Canada Issues Auto-Callable Notes Linked to Meta Platforms, Maturing in December 2029</title>
+                <link>https://railfansday.github.io/artikelsemua5menit/artikel/royal-bank-of-canada-issues-auto-callable-notes-linked-to-meta-pl-8358.html</link>
+                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/royal-bank-of-canada-issues-auto-callable-notes-linked-to-meta-pl-8358.html</guid>
+                <description>Docusign (NASDAQ:DOCU) Raises Targets on Strong Cash Flow. Ulta Beauty (NASDAQ:ULTA) Gains From Strong Customer Demand. Southern Company (NYSE:SO) Switches On Its Largest Solar Facility In T... Guidewire (NYSE:GWRE) Cloud Growth Faces AI Challenges. Make Kalkine Media
+
+          ...</description>
             </item>
             <item>
-                <title>Latest Update: UBS Sees Opportunities In Cybersecurity, AI Companies, But States Valuations Warrant Selectivity</title>
-                <link>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-ubs-sees-opportunities-in-cybersecurity-ai-companie-8075.html</link>
-                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-ubs-sees-opportunities-in-cybersecurity-ai-companie-8075.html</guid>
-                <description>UBS forecasts global cybersecurity spending will rise from $240 billion in 2026 to $323 billion by 2029. The immediate threat from quantum computing remains overstated, UBS mentioned, citing major technological hurdles. The firm continues to favor gold as a diversifier, citing it...</description>
+                <title>JPMorgan Prices 2-Year Auto Callable Notes Linked to Meta Stock with December 2026 Pricing</title>
+                <link>https://railfansday.github.io/artikelsemua5menit/artikel/jpmorgan-prices-2-year-auto-callable-notes-linked-to-meta-stock-w-8357.html</link>
+                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/jpmorgan-prices-2-year-auto-callable-notes-linked-to-meta-stock-w-8357.html</guid>
+                <description>Docusign (NASDAQ:DOCU) Raises Targets on Strong Cash Flow. Ulta Beauty (NASDAQ:ULTA) Gains From Strong Customer Demand. Southern Company (NYSE:SO) Switches On Its Largest Solar Facility In T... Guidewire (NYSE:GWRE) Cloud Growth Faces AI Challenges. Make Kalkine Media
+
+          ...</description>
             </item>
             <item>
-                <title>Industry News: Anthropic paper leaves RSA encryption intact as global cybersecurity panic intensifies — November 30 study addresses theoretical attacks on post-quantum algorithms</title>
-                <link>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-anthropic-paper-leaves-rsa-encryption-intact-as-glo-8073.html</link>
-                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-anthropic-paper-leaves-rsa-encryption-intact-as-glo-8073.html</guid>
-                <description>Earlier this week, parts of the internet and the cybersecurity quarter in particular have been all abuzz about Anthropic's latest mathematical research paper. Some believed it contained information that would break conventional RSA cryptography—the most widely used standard—and t...</description>
+                <title>Microsoft explains why Windows 11 is now sitting on driver updates that need a restart for up to a month, and here’s exactly when your PC will auto-install them</title>
+                <link>https://railfansday.github.io/artikelsemua5menit/artikel/microsoft-explains-why-windows-11-is-now-sitting-on-driver-update-8355.html</link>
+                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/microsoft-explains-why-windows-11-is-now-sitting-on-driver-update-8355.html</guid>
+                <description>It has been revealed that microsoft previously confirmed that Windows 11 now automatically reboots only once a month to install updates, but some of us feared there were exceptions, such as driver updates that usually fall outside the Windows Update cadence. It turns out the manu...</description>
             </item>
             <item>
-                <title>[AWS re:Invent 2026] OpenAI and AWS Expand Partnership: Cybersecurity-Specific Model "GPT-6 Cyber" Available on Amazon Bedrock, Along with Up to $25 Million in AWS Credits</title>
-                <link>https://railfansday.github.io/artikelsemua5menit/artikel/aws-reinvent-2026-openai-and-aws-expand-partnership-cybersecurity-8069.html</link>
-                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/aws-reinvent-2026-openai-and-aws-expand-partnership-cybersecurity-8069.html</guid>
-                <description>At AWS's largest annual event, "AWS re:Invent 2026," an expanded partnership between OpenAI and AWS was announced. Cybersecurity-specific models "GPT-6 Cyber" (Daybreak Red), along with "GPT-6 Sol" and "GPT-6 Luna" (Daybreak Blue), are now available to eligible customers on Amazo...</description>
+                <title>6 products and services Microsoft discontinued in 2026</title>
+                <link>https://railfansday.github.io/artikelsemua5menit/artikel/6-products-and-services-microsoft-discontinued-in-2026-8354.html</link>
+                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/6-products-and-services-microsoft-discontinued-in-2026-8354.html</guid>
+                <description>Publisher, Windows 11 SE and the 2TB Xbox Series X reached the end of the line this year. Rewind just five years and Microsoft had a hardware or software product for virtually every budget. Office 2021 rolled out in October of that year, allowing customers to pay subscription fee...</description>
             </item>
             <item>
-                <title>Tech Report: I/ITSEC NEWS: Air Force Pushing Simulator Architecture as AI Accelerates Cyber Risk</title>
-                <link>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-iitsec-news-air-force-pushing-simulator-architecture--8062.html</link>
-                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-iitsec-news-air-force-pushing-simulator-architecture--8062.html</guid>
-                <description>ORLANDO, Florida — The Air Force is continuing its pursuit of a common open-architecture framework across its flight simulators, and the need for this infrastructure is becoming more apparent as agentic artificial intelligence tools escalate the risk of cyber attacks, service off...</description>
+                <title>Apple App Store 2026 Award Winners Show a Delightful Lack of AI</title>
+                <link>https://railfansday.github.io/artikelsemua5menit/artikel/apple-app-store-2026-award-winners-show-a-delightful-lack-of-ai-8353.html</link>
+                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/apple-app-store-2026-award-winners-show-a-delightful-lack-of-ai-8353.html</guid>
+                <description>Apple’s 2026 App Store Awards feature a refreshingly traditional lineup of champions, a welcome change after AI visibly dominated last year’s award winners. “This year’s winners represent the best of the best — creating experiences that are as innovative as they are meaningful an...</description>
             </item>
             <item>
-                <title>Cyber Monday Pricing Extended: AI Stock Ratings and 150+ Finance Lessons for $54.97, Yours for Life</title>
-                <link>https://railfansday.github.io/artikelsemua5menit/artikel/cyber-monday-pricing-extended-ai-stock-ratings-and-150-finance-le-8050.html</link>
-                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/cyber-monday-pricing-extended-ai-stock-ratings-and-150-finance-le-8050.html</guid>
-                <description>Disclosure: Our goal is to feature products and services that we think you'll find interesting and useful. If you purchase them, Entrepreneur may get a small share of the revenue from the sale from our commerce partners. TL;DR: Cyber Monday 2.0 is the last stretch of holiday pric...</description>
+                <title>Tech Report: 10 AI Market Research Companies to Know</title>
+                <link>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-10-ai-market-research-companies-to-know-8349.html</link>
+                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-10-ai-market-research-companies-to-know-8349.html</guid>
+                <description>Industry observers note that market research has long relied on human moderators, scheduled interviews and lengthy fielding periods to understand what consumers think. Artificial intelligence is reshaping that process, letting teams run interviews, test concepts and analyze data ...</description>
             </item>
             <item>
-                <title>Microsoft AI CEO Mustafa Suleyman warns AI tilts the cyber fight toward attackers</title>
-                <link>https://railfansday.github.io/artikelsemua5menit/artikel/microsoft-ai-ceo-mustafa-suleyman-warns-ai-tilts-the-cyber-fight--8048.html</link>
-                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/microsoft-ai-ceo-mustafa-suleyman-warns-ai-tilts-the-cyber-fight--8048.html</guid>
-                <description>Suleyman says advanced AI hands hackers an edge over defenders, while Microsoft pitches a security model of its own as part of the answer. Thu 3 Dec 2026 · 07:03 EST
-·
-                            3 min read. In                                 AI. In a recent development, mustafa ...</description>
+                <title>Cloud Architecture Reviews Guide for High-Growth Digital Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua5menit/artikel/cloud-architecture-reviews-guide-for-high-growth-digital-platform-8329.html</link>
+                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/cloud-architecture-reviews-guide-for-high-growth-digital-platform-8329.html</guid>
+                <description>In a recent development, disclaimer: We may earn a commission if you make any purchase by clicking our links. Please see our detailed guide here. Cloud architecture reviews identify scalability, security, reliability, performance, and cost risks before they cause production failu...</description>
             </item>
             <item>
-                <title>Industry News: [The encryption has not been broken] Cyber stocks soar and Bitcoin nears $50,000 on AI warning! Physical layer and Japanese stocks to win with the 2027 mandate</title>
-                <link>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-the-encryption-has-not-been-broken-cyber-stocks-soa-8047.html</link>
-                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-the-encryption-has-not-been-broken-cyber-stocks-soa-8047.html</guid>
-                <description>Recent findings suggest that [First month free campaign now underway]Read all articles for 980 yen per month! → ✨ Membership registration ✨. Sources indicate that on December 2, 2026, three U.S. agencies responsible for cyber defense—the Office of the National Cyber Director (ONC...</description>
-            </item>
-            <item>
-                <title>NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries</title>
-                <link>https://railfansday.github.io/artikelsemua5menit/artikel/nsa-urges-immediate-switch-to-post-quantum-cryptography-after-ai--8045.html</link>
-                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/nsa-urges-immediate-switch-to-post-quantum-cryptography-after-ai--8045.html</guid>
-                <description>Sources indicate that the U.S. National Security Agency on Wednesday called for an immediate acceleration of the country's transition to quantum-resistant cryptography after leading artificial intelligence companies privately disclosed discoveries affecting the security of some c...</description>
-            </item>
-            <item>
-                <title>3 Cybersecurity Stocks Gaining Attention After The AI Encryption Scare</title>
-                <link>https://railfansday.github.io/artikelsemua5menit/artikel/3-cybersecurity-stocks-gaining-attention-after-the-ai-encryption--8043.html</link>
-                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/3-cybersecurity-stocks-gaining-attention-after-the-ai-encryption--8043.html</guid>
-                <description>In a recent development, panic around AI cracked encryption just erased about $200b from crypto and sent bitcoin down over 40% since 4 September. Yet the same shock is shining a harsh light on quieter players that build risk and compliance technology. Market fear has punished and...</description>
-            </item>
-            <item>
-                <title>Tech Report: Cathie Wood Backs Bitcoin Against AI Hackers as Bank of England Plans Cyber Drill</title>
-                <link>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-cathie-wood-backs-bitcoin-against-ai-hackers-as-bank--8041.html</link>
-                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-cathie-wood-backs-bitcoin-against-ai-hackers-as-bank--8041.html</guid>
-                <description>Cathie Wood says Bitcoin's open-source ecosystem could give crypto an edge over banks against AI-assisted attacks. UK financial authorities plan a December exercise to test their response to simultaneous AI-enabled cyber incidents. Wood's earlier $1.25 million bull case would put...</description>
-            </item>
-            <item>
-                <title>AI security is India’s biggest cyber preparedness gap, finds PwC survey</title>
-                <link>https://railfansday.github.io/artikelsemua5menit/artikel/ai-security-is-indias-biggest-cyber-preparedness-gap-finds-pwc-su-8032.html</link>
-                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/ai-security-is-indias-biggest-cyber-preparedness-gap-finds-pwc-su-8032.html</guid>
-                <description>More than half of Indian business and technology leaders identify AI-related cyberattacks as the threat they are least prepared to address, according to a PwC survey, even as 96 per cent expect cyber budgets to increase in 2027. AI-related cyberattacks are the threat Indian busin...</description>
-            </item>
-            <item>
-                <title>Quantum Cyber Rolls out Development of Quantum Control OS, Autonomous Pilot Software Designed to Coordinate Drone Swarms in Contested, GPS-Denied Environments</title>
-                <link>https://railfansday.github.io/artikelsemua5menit/artikel/quantum-cyber-rolls-out-development-of-quantum-control-os-autonom-8027.html</link>
-                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/quantum-cyber-rolls-out-development-of-quantum-control-os-autonom-8027.html</guid>
-                <description>Industry observers note that built on MAHCA, Project LightShift’s Multi-Agent Control Architecture With Roots in DARPA- and U.S. Army-Supported Research. Engineered to Be Trained With the Same Flight Manuals and Rules Used to Train Human Pilots, Across Drone Types and Manufacture...</description>
-            </item>
-            <item>
-                <title>Breaking: AI cyberattacks are getting more capable, warns UK security institute</title>
-                <link>https://railfansday.github.io/artikelsemua5menit/artikel/breaking-ai-cyberattacks-are-getting-more-capable-warns-uk-securi-8025.html</link>
-                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/breaking-ai-cyberattacks-are-getting-more-capable-warns-uk-securi-8025.html</guid>
-                <description>Two new OpenAI models were able to compromise a simulated and hardened corporate network during the latest cybersecurity tests of the technology run by Britain’s AI Security Institute. In a blog published Tuesday, AISI described the simulated network, called Zero Energy — and bui...</description>
+                <title>SEALSQ Finds No Practical Impact on Its Products from Anthropic’s Post-Quantum Cryptography Research</title>
+                <link>https://railfansday.github.io/artikelsemua5menit/artikel/sealsq-finds-no-practical-impact-on-its-products-from-anthropics--8315.html</link>
+                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/sealsq-finds-no-practical-impact-on-its-products-from-anthropics--8315.html</guid>
+                <description>In a recent development, geneva, Switzerland, Dec. 01, 2026 (GLOBE NEWSWIRE) --. SEALSQ Corp (NASDAQ: LAES) ("SEALSQ" or "Organization"), a company that focuses on developing and selling Semiconductors, PKI, and Post-Quantum technology hardware and software products, today issued...</description>
             </item>
 </channel>
 </rss>
