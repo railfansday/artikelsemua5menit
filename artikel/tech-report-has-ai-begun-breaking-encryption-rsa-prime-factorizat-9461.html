@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: Has AI Begun Breaking Encryption? RSA Prime Factorization, Fresh Lattice Cryptography Research, and the NSA's Push for PQC Migration</title>
+    <meta name="description" content="On December 5, 2026, Anthropic and OpenAI issued a joint statement. Researchers from both companies reported that, during the process of verifying AI model">
+    <meta name="keywords" content="tech, begun, encryption, prime, factorization, fresh">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-has-ai-begun-breaking-encryption-rsa-prime-factorizat-9461.html">
+    <meta property="og:title" content="Tech Report: Has AI Begun Breaking Encryption? RSA Prime Factorization, Fresh Lattice Cryptography Research, and the NSA's Push for PQC Migration">
+    <meta property="og:description" content="On December 5, 2026, Anthropic and OpenAI issued a joint statement. Researchers from both companies reported that, during the process of verifying AI model">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/346018280/rectangle_large_type_2_289366182a2656cf7c47956a9cc76977.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-has-ai-begun-breaking-encryption-rsa-prime-factorizat-9461.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: Has AI Begun Breaking Encryption? RSA Prime Factorization, Fresh Lattice Cryptography Research, a", "image": ["https://assets.st-note.com/production/uploads/images/346018280/rectangle_large_type_2_289366182a2656cf7c47956a9cc76977.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-06T20:41:00", "dateModified": "2026-12-08T20:29:55.884172", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-has-ai-begun-breaking-encryption-rsa-prime-factorizat-9461.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua5menit/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: Has AI Begun Breaking Encryption? RSA Prime Factorization, Fresh Lattice Cryptography Research, a", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-has-ai-begun-breaking-encryption-rsa-prime-factorizat-9461.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: Has AI Begun Breaking Encryption? RSA Prime Factorization, Fresh La?", "acceptedAnswer": {"@type": "Answer", "text": "On December 5, 2026, Anthropic and OpenAI issued a joint statement."}}, {"@type": "Question", "name": "What are the key details about Tech Report: Has AI Begun Breaking Encryption? RSA Prime Factorization, Fresh La?", "acceptedAnswer": {"@type": "Answer", "text": "Researchers from both companies reported that, during the process of verifying AI models prior to public release, they discovered mathematical weaknesses in some of the cryptographic technologies that protect the internet and reported them to the U.S. government."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-06T20:41:00">
+    <meta property="article:modified_time" content="2026-12-08T20:29:55.884172">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: Has AI Begun Breaking Encryption? RSA Prime Factorization, Fresh Lattice Cryptography Research, and the NSA's Push for PQC Migration">
+    <meta name="twitter:description" content="On December 5, 2026, Anthropic and OpenAI issued a joint statement. Researchers from both companies reported that, during the process of verifying AI model">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/346018280/rectangle_large_type_2_289366182a2656cf7c47956a9cc76977.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: Has AI Begun Breaking Encryption? RSA Prime Factorization, Fresh Lattice Cryptography Research, and the NSA's Push for PQC Migration</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 06 Dec 2026 &bull; ⏱️ 11 min read (2185 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: Has AI Begun Breaking Encryption? RSA Prime Factorization, Fresh Lattice Cryptography Research, and the NSA's Push for PQC Migration%20https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-has-ai-begun-breaking-encryption-rsa-prime-factorizat-9461.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: Has AI Begun Breaking Encryption? RSA Prime Factorization, Fresh Lattice Cryptography Research, and the NSA's Push for PQC Migration&url=https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-has-ai-begun-breaking-encryption-rsa-prime-factorizat-9461.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>On December 5, 2026, Anthropic and OpenAI issued a joint statement.</li><li style='margin-bottom:6px;'>Researchers from both companies reported that, during the process of verifying AI models prior to public release, they discovered mathematical weaknesses in some of the cryptographic technologies that protect the internet and reported them to the U.S.</li><li style='margin-bottom:6px;'>Industry observers note that two days prior, the U.S.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-9461"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-9461"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-9461"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: Has AI Begun Breaking Encryption? RSA Prime Factorization, Fresh Lattice Cryptography Research, and the NSA's Push for PQC Migration" loading="lazy" src="https://assets.st-note.com/production/uploads/images/346018280/rectangle_large_type_2_289366182a2656cf7c47956a9cc76977.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-9461">On December 5, 2026, Anthropic and OpenAI issued a joint statement.</p>
+<p>Researchers from both companies reported that, during the process of verifying AI models prior to public release, they discovered mathematical weaknesses in some of the cryptographic technologies that protect the internet and reported them to the U.S. government.</p>
+<p>Industry observers note that two days prior, the U.S. National Security Agency (NSA) had urged operators and vendors of systems involved in national security to immediately accelerate their transition to post-quantum cryptography (PQC).</p>
+<p>Both companies have also revealed looks to move up the PQC migration of their own systems to the first half of 2027.</p>
+<p>This series of developments indicates that the environment surrounding cryptographic technology has begun to change.</p>
+<p>However, it is not accurate to interpret this announcement as "AI has cracked RSA encryption.".</p>
+<p>Research into prime factorization, theoretical attacks on lattice-based cryptography, and cryptanalysis using non-public models—these are related topics, but they are each distinct areas of research.</p>
+<p>What is known, and what is still unknown? We summarize the points that corporate security personnel need to understand.</p>
+<p>On December 5, Anthropic and OpenAI announced that their respective researchers had discovered weaknesses in some existing cryptographic technologies during the process of verifying unreleased models.</p>
+<p>According to the companies' explanations, the discovered weaknesses exist in the mathematical problems that underpin the cryptographic methods, and are not newly created flaws.</p>
+<p>The companies reported their findings to the U.S. government and have been coordinating the scope and timing of the disclosure while consulting with the government.</p>
+<p>There are four points to keep in mind here.</p>
+<p>What was discovered is a mathematical weakness that serves as the foundation of cryptographic technology.</p>
+<p>The discovery was made using AI models that are not available to the general public.</p>
+<p>It is explained that this does not affect the post-quantum cryptography standardized by NIST.</p>
+<p>It is considered that there is no imminent threat to general consumers at this time.</p>
+<p>Meanwhile, both companies have not disclosed the targeted cryptographic methods, the specific mathematical problems, the attack methods, or the details leading up to the discovery.</p>
+<p>For this reason, it is impossible to determine from the publicly available information whether these results relate to RSA prime factorization, the discrete logarithm problem in elliptic curve cryptography, or some other cryptographic technology.</p>
+<p>Do not fill this in with speculation.</p>
+<p>Furthermore, both companies state that they are restricting access to their findings, strengthening security for their most high-performance models, and enhancing safety measures to ensure the models are not used for the purpose of developing new attacks against widely used encryption.</p>
+<p>The ability of AI to assist in cryptographic research is now a subject of verification before model release.</p>
+<p>To understand this announcement, I would like to draw attention to another study.</p>
+<p>In September 2026, Anthropic engineer Stephen Weis reported that he had performed prime factorization of RSA-896 using Claude.</p>
+<p>RSA bases its security on the property that it is difficult to factorize large composite numbers into their prime factors.</p>
+<p>RSA-896 is an RSA challenge targeting an 896-bit integer.</p>
+<p>In this effort, Claude was used to port existing prime factorization software to GPUs and execute the computational processing.</p>
+<p>According to the report, up to 2,048 GPUs were used, and the calculations were carried out over approximately 10 days.</p>
+<p>The algorithm used was an existing prime factorization algorithm called the General Number Field Sieve (GNFS).</p>
+<p>In other words, this is not a story about Claude inventing a new mathematical algorithm for prime factorization.</p>
+<p>It is a case where AI assisted in the implementation of an existing algorithm, its porting to GPUs, and the management of computational processing.</p>
+<p>The reporter explains that this achievement does not threaten the security of RSA-2048.</p>
+<p>However, the fact that large-scale GPU computational resources can be deployed for the factorization of RSA-896 cannot be ignored when considering cryptographic strength.</p>
+<p>By having AI assist in the work required for cryptanalysis, there is a possibility that some research that previously required high-level expertise and development man-hours could be made more efficient.</p>
+<p>What is crucial is not just that AI can solve mathematical problems.</p>
+<p>It means that the ability to create programs to actually run existing mathematical methods, build computational environments, and manage large-scale processing also impacts cryptanalysis.</p>
+<p>Another thing I would like to highlight is the group of research papers generated by Google Research's Cogentic.</p>
+<p>A paper on integer factorization was posted to the Google Research repository on November 25, 2026.</p>
+<p>The title of the paper is as follows.</p>
+<p>"Unconditional Integer Factorization in Time L_N[1/3, O(1)]".</p>
+<p>This research claims to have constructed an algorithm with a new computational complexity evaluation for the integer factorization problem.</p>
+<p>The paper addresses probabilistic and deterministic algorithms, among others, and tackles mathematical challenges related to traditional integer factorization research.</p>
+<p>It is key to note here that the publication of a paper and the independent verification of its mathematical results are two different things.</p>
+<p>Furthermore, while the Google Research repository notes that the paper was generated by Cogentic, it is not appropriate to conclude that this is a formal product announcement from Google or a result achieved by Gemini.</p>
+<p>If this research is confirmed to be mathematically sound, it could represent a significant achievement for the theory of integer factorization.</p>
+<p>However, there is no basis at this stage to believe that RSA-2048 has become decryptable.</p>
+<p>Theoretical computational complexity, feasibility of implementation, actual computational resources, and the size of the target integers must all be evaluated separately.</p>
+<p>In the recent series of reports, four papers on lattice cryptography published by Anthropic on November 30 have also garnered attention.</p>
+<p>Among them is research dealing with a new quantum algorithm for lattice problems.</p>
+<p>This is a separate matter from RSA integer factorization.</p>
+<p>The security of RSA relies on the difficulty of factoring large integers.</p>
+<p>On the other hand, lattice cryptography bases its security on mathematical problems related to lattices.</p>
+<p>The post-quantum cryptography standards established by NIST also include schemes that utilize lattice problems.</p>
+<p>The representative ones are the following two:.</p>
+<p>ML-KEM (FIPS 203): Used for key encapsulation.</p>
+<p>ML-DSA (FIPS 204): Used for digital signatures.</p>
+<p>These are cryptographic schemes standardized with the goal of being able to withstand attacks by future quantum computers.</p>
+<p>Anthropic's research is significant in that it demonstrates a more efficient quantum algorithm for a subset of lattice problems than previously known.</p>
+<p>However, the existence of a theoretical algorithm is not the same as being able to actually decrypt encryption.</p>
+<p>Regarding this research, the UK's National Cyber Security Centre (NCSC) has explained that it does not pose a practical threat to the standardized and implemented ML-KEM and ML-DSA.</p>
+<p>The assessment is that the required computational resources are enormous and are not at a stage where they can be executed on realistic computers.</p>
+<p>Therefore, there is no need to think that the NIST PQC standards have been immediately broken because of this research.</p>
+<p id="sec-mid-9461">On the other hand, the possibility that new solutions may be found for the mathematical problems that underpin the security of cryptographic schemes affects long-term security assessments.</p>
+<p>The idea that once a PQC scheme is standardized, it is safe forever is not appropriate.</p>
+<p>Summarizing the research so far, the impact on cryptographic technology differs in each case.</p>
+<p>Research/Announcement Main Target What is known at this time Claude's RSA-896 Integer factorization AI supports existing GNFS implementation/calculation Cogentic's research Integer factorization Claims a fresh mathematical algorithm. Independent verification required Anthropic's lattice cryptography research Lattice problems Presents a theoretical quantum algorithm Anthropic/OpenAI joint statement Some existing cryptography Discovered mathematical weaknesses. Target and method are undisclosed.</p>
+<p>Summarizing these as "AI has broken encryption" would convey the technical meaning incorrectly.</p>
+<p>In particular, RSA integer factorization, the discrete logarithm problem in elliptic curve cryptography, and lattice-based cryptography problems are different.</p>
+<p>When evaluating the security of cryptographic technology, it is necessary to confirm which mathematical problem is being targeted.</p>
+<p>On December 2, the NSA requested that owners, operators, and vendors of National Security Systems immediately accelerate their migration to PQC.</p>
+<p>The reason cited by the NSA is not just future quantum computers.</p>
+<p>The discoveries in cryptographic technology reported by AI companies this time are also in the background.</p>
+<p>The NSA explains that the threat to cryptographic technology that protects sensitive information is increasing.</p>
+<p>Particularly key is the following point.</p>
+<p>There is already concern regarding an attack known as "Harvest Now, Decrypt Later," where encrypted communications are collected now to be decrypted with future technology.</p>
+<p>Even if current encryption cannot be broken immediately, if information that needs to be kept secret for a long time is collected, it may be possible to decrypt it through future technological advancements.</p>
+<p>For example, the following types of information are targets:.</p>
+<p>Government and corporate confidential information.</p>
+<p>Medical and health-related information.</p>
+<p>Personal information that needs to be protected over a long period.</p>
+<p>Corporate intellectual property.</p>
+<p>Communication information for critical infrastructure.</p>
+<p>Migrating cryptographic systems requires a great deal of work, including system audits, product updates, certificate and key management, and equipment replacement.</p>
+<p>Therefore, it will be too late to start responding only after quantum computers become practical.</p>
+<p>The NSA is calling for an inventory of cryptographic dependencies, risk assessments, and the development of migration plans.</p>
+<p>Furthermore, they are drawing attention to firmware signing and hardware Roots of Trust.</p>
+<p>In some cases, these cannot have their cryptographic algorithms changed after deployment.</p>
+<p>For products used over long periods, such as network equipment, IoT devices, and industrial control systems, it is necessary to verify PQC compatibility from the purchasing stage.</p>
+<p>Following this announcement, companies do not need to immediately replace all their cryptographic methods.</p>
+<p>However, it is also not appropriate to put off PQC migration as a future task.</p>
+<p>The first thing to address is an inventory of cryptographic assets.</p>
+<p>For example, check the following areas:.</p>
+<p>Check the public key cryptography, key exchange, and digital certificates used in TLS, VPN, SSH, etc.</p>
+<p>Check methods such as digital signatures, code signing, certificate authentication, and device authentication.</p>
+<p>Check areas where changing cryptographic methods is difficult, such as HSMs, TPMs, secure boot, and firmware signing.</p>
+<p>Check the vendor's roadmap to see what policies cloud services and external services have regarding PQC support.</p>
+<p>Check whether cryptographic algorithms can be changed, whether certificates and keys can be updated, and whether firmware updates can handle the changes.</p>
+<p>What becomes important here is Cryptographic Agility.</p>
+<p>Cryptographic agility refers to the design and operational capability to change cryptographic algorithms, key lengths, protocols, etc., as needed.</p>
+<p>In systems that depend on a specific cryptographic method, if a problem is found with that method, the entire system must be overhauled.</p>
+<p>On the other hand, if the design allows for swapping cryptographic methods, it may be possible to migrate while limiting the scope of impact.</p>
+<p>Migration to PQC is not simply a task of introducing new cryptographic algorithms.</p>
+<p>It is also an effort to understand the entire system that uses cryptography and to create a structure that can respond to future changes.</p>
+<p>What we should consider from this series of announcements is not just the simple question of whether AI can break encryption.</p>
+<p>Cryptographic technology relies on the premise that mathematical problems are difficult to solve.</p>
+<p>The possibility that this premise could collapse has existed for a long time.</p>
+<p>Quantum computers are a prime example of this.</p>
+<p>What is newly noteworthy this time is that AI is beginning to possess the ability to support mathematical research itself.</p>
+<p>Streamlining the implementation of existing algorithms. Managing massive calculations. Exploring upcoming solutions to mathematical problems. The combination of these capabilities could change how cryptographic research is conducted.</p>
+<p>Recent findings suggest that of course, the mere fact that an AI has generated a research paper does not guarantee its mathematical correctness. Feasibility, computational complexity, and verification by experts are also necessary.</p>
+<p>Furthermore, regarding the discoveries made by the private models in this instance, the specific targets and attack methods have not been disclosed.</p>
+<p>At this point, there is no basis to believe that RSA-2048 or the NIST PQC standards have been broken.</p>
+<p>Even so, estimating the security of cryptographic technologies over the span of decades may become more difficult than ever before.</p>
+<p>What is required of companies is not to predict future cryptanalysis.</p>
+<p>It is to understand which systems rely on which encryption and to create a state where migration can be performed when necessary.</p>
+<p>In an era where AI accelerates cryptographic research, it is necessary to shift from an operational model where a cryptographic method is chosen once and left alone, to one where security is continuously evaluated and updated.</p>
+<p>Anthropic / OpenAI, "Joint statement on recent advances in cryptography," December 5, 2026https://www.anthropic.com/news/joint-statement-cryptography.</p>
+<p>NSA, "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems," December 2, 2026https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/.</p>
+<p>Stephen Weis, "RSA-896," September 2026https://saweis.net/posts/rsa-896.</p>
+<p>Google Research, "Cogentic Research Papers"https://github.com/google-research/google-research/tree/master/cogentic_research_papers.</p>
+<p>NCSC, "Statement on recent post-quantum cryptography research," December 2026https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research.pdf.</p>
+<p>NIST, "Post-Quantum Cryptography"https://www.nist.gov/pqc.</p>
+<p id="sec-end-9461">According to recent reports, *This article is based on information available as of December 7, 2026. The specific targets and methods of the discoveries made by private models have not been made public. A distinction is made between claims in theoretical research and the realization of practical cryptanalysis.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="has-ai-begun-breaking-encryption-rsa-prime-factorization-latest-l-9178.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Has AI Begun Breaking Encryption? RSA Prime Factorization, Latest Lattice Cryptography Research, and the NSA&#x27;s Push for PQC Migration</a></li><li><a href="tech-giants-ai-labs-back-push-to-accelerate-post-quantum-cryptogr-6331.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech giants, AI labs back push to accelerate post-quantum cryptography adoption</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b1868c08e934edba475327265f35b13&amp;url=https%3a%2f%2fnote.com%2fzsecurity%2fn%2fnc75bf35ff853%3fhl%3den&amp;c=1910944965692857191&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="industry-news-cryptos-ai-security-threat-could-hit-prices-before--9462.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #9462. Industry News: Crypto’s AI Security Threat Could Hit Pr</a></div>
+        <div><a href="breaking-morning-minute-the-nsa-wants-clearances-for-ai-cryptogra-9460.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #9460. Breaking: Morning Minute: The NSA Wants Clearances for  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="has-ai-begun-breaking-encryption-rsa-prime-factorization-latest-l-9178.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #9178. Has AI Begun Breaking Encryption? RSA Prime Factorization, Latest Lattice Cryptography Research, and the NSA's Push for PQC Migration
+        </a>
+        
+        <a href="latest-update-google-openai-and-anthropic-freeze-ai-encryption-re-9475.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #9475. Latest Update: Google, OpenAI and Anthropic Freeze AI Encryption Research as NSA Considers Tougher Security Restrictions
+        </a>
+        
+        <a href="breaking-morning-minute-the-nsa-wants-clearances-for-ai-cryptogra-9460.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #9460. Breaking: Morning Minute: The NSA Wants Clearances for AI Cryptography Research
+        </a>
+        
+        <a href="nsa-weighs-security-clearances-for-ai-cryptography-research-repor-9455.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #9455. NSA Weighs Security Clearances for AI Cryptography Research: Report
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="ai-voice-interaction-service-market-forecast-to-grow-from-977-bil-9613.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9613. AI Voice Interaction Service Market Forecast to Grow from $9.77 Billion (2026) to $13.47 Billion by 2030, Profiling Amazon, Apple, Google, Microsoft &amp; 19 Other Key Players</a></li><li style="margin-bottom:5px;"><a href="why-anthropics-ipo-hasnt-lifted-amazon-stock-9612.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9612. Why Anthropic&#x27;s IPO Hasn&#x27;t Lifted Amazon Stock</a></li><li style="margin-bottom:5px;"><a href="jeff-bezos-gave-away-629-million-in-amazon-stock-in-2026-but-most-9611.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9611. Jeff Bezos Gave Away $629 Million in Amazon Stock in 2026, but Most Recipients Remain a Mystery in SEC Filings</a></li><li style="margin-bottom:5px;"><a href="amazon-amzn-stock-price-prediction-td-cowen-lifts-target-to-360-a-9610.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9610. Amazon (AMZN) Stock Price Prediction: TD Cowen lifts target to $360 as AWS momentum meets a neutral tape</a></li><li style="margin-bottom:5px;"><a href="amazon-amzn-stock-rises-as-aws-brings-openai-models-into-customer-9609.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9609. Amazon (AMZN) Stock Rises as AWS Brings OpenAI Models Into Customer Data Centers</a></li><li style="margin-bottom:5px;"><a href="jeff-bezos-sold-amazon-stock-on-the-day-of-its-2026-high-his-stak-9608.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9608. Jeff Bezos Sold Amazon Stock on the Day of Its 2026 High. His Stake Has Lost $26 Billion Since</a></li><li style="margin-bottom:5px;"><a href="amazon-revives-bold-financing-strategy-not-used-since-2000-9607.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9607. Amazon Revives Bold Financing Strategy Not Used Since 2000</a></li><li style="margin-bottom:5px;"><a href="cryptos-ai-security-threat-could-hit-prices-before-it-hits-wallet-9606.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9606. Crypto’s AI Security Threat Could Hit Prices Before It Hits Wallets</a></li><li style="margin-bottom:5px;"><a href="will-bitcoin-fall-below-50000-in-2026-theres-an-80-chance-it-will-9605.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9605. Will Bitcoin fall below $50,000 in 2026? There’s an 80% chance it will, traders bet</a></li><li style="margin-bottom:5px;"><a href="breaking-ubs-projects-amazons-trainium-chip-sales-could-hit-272-b-9604.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9604. Breaking: UBS projects Amazon’s Trainium chip sales could hit $27.2 billion by 2030</a></li><li style="margin-bottom:5px;"><a href="breaking-what-is-post-quantum-cryptography-an-overview-based-on-t-9603.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9603. Breaking: What is Post-Quantum Cryptography? An Overview Based on the 8-Company Joint Statement and Anthropic&#x27;s Research</a></li><li style="margin-bottom:5px;"><a href="amazon-releases-chronos-3-a-15b-time-series-model-steered-by-text-9602.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9602. Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
