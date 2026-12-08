@@ -4,8 +4,14 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua5menit/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 22:45:14 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:51:59 -0000</lastBuildDate>
     
+            <item>
+                <title>NVIDIA's Fine-Tuned Nemotron Models Enhance Legal Research Retrieval</title>
+                <link>https://railfansday.github.io/artikelsemua5menit/artikel/nvidias-fine-tuned-nemotron-models-enhance-legal-research-retriev-9155.html</link>
+                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/nvidias-fine-tuned-nemotron-models-enhance-legal-research-retriev-9155.html</guid>
+                <description>Recent findings suggest that NVIDIA, in collaboration with Trajectory, has fine-tuned its Nemotron 3.5 Embed 8B and Nemotron 3.5 Rerank 8B models to improve retrieval performance for legal research tasks. The models were trained on synthetic research questions using NVIDIA's open...</description>
+            </item>
             <item>
                 <title>Breaking: NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research</title>
                 <link>https://railfansday.github.io/artikelsemua5menit/artikel/breaking-nvidia-accelerates-us-leadership-with-infrastructure-acr-8471.html</link>
@@ -89,12 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemua5menit/artikel/free-release-december-2026-gaming-stocks-earnings-calendar-and-pr-8183.html</link>
                 <guid>https://railfansday.github.io/artikelsemua5menit/artikel/free-release-december-2026-gaming-stocks-earnings-calendar-and-pr-8183.html</guid>
                 <description>Gaming stocks make big moves around earnings announcements.However, looking up which company reports when every single time is surprisingly tedious. In this article, I have compiled a comprehensive list of scheduled earnings dates for gaming-related stocks in December 2026.Along ...</description>
-            </item>
-            <item>
-                <title>Global Direct Carrier Billing Market Forecast Report - 2026 Edition | Transaction Value to Reach US$80.9B by 2030 as Gaming, OTT, and Emerging Markets Drive 11% CAGR</title>
-                <link>https://railfansday.github.io/artikelsemua5menit/artikel/global-direct-carrier-billing-market-forecast-report-2026-edition-8182.html</link>
-                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/global-direct-carrier-billing-market-forecast-report-2026-edition-8182.html</guid>
-                <description>Includes Strategic Analysis of Boku, Bango, Digital Virgo, DIMOCO, Coda Payments, tpay, SLA Digital, Telecoming. Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- "Global Direct Carrier Billing Market - 2026 Edition" has been added to ResearchAndMarkets.com's offering. It has been reveal...</description>
             </item>
 </channel>
 </rss>
