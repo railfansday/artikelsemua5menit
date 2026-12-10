@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenAI Ruby SDK reaches 1.0: What needs to be fixed during migration?</title>
+    <meta name="description" content="Recent findings suggest that in the November 21, 2026 entry of its API changelog, OpenAI announced the release of the OpenAI Ruby SDK 1.0. This is the Ruby">
+    <meta name="keywords" content="openai, ruby, reaches, needs, fixed, during">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/openai-ruby-sdk-reaches-10-what-needs-to-be-fixed-during-migratio-10337.html">
+    <meta property="og:title" content="OpenAI Ruby SDK reaches 1.0: What needs to be fixed during migration?">
+    <meta property="og:description" content="Recent findings suggest that in the November 21, 2026 entry of its API changelog, OpenAI announced the release of the OpenAI Ruby SDK 1.0. This is the Ruby">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/346363922/rectangle_large_type_2_d0dd66ebb21e00e1ce6feb3d1f6ed37e.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/openai-ruby-sdk-reaches-10-what-needs-to-be-fixed-during-migratio-10337.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "OpenAI Ruby SDK reaches 1.0: What needs to be fixed during migration?", "image": ["https://assets.st-note.com/production/uploads/images/346363922/rectangle_large_type_2_d0dd66ebb21e00e1ce6feb3d1f6ed37e.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-07T14:41:00", "dateModified": "2026-12-09T20:42:38.193301", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/openai-ruby-sdk-reaches-10-what-needs-to-be-fixed-during-migratio-10337.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua5menit/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "OpenAI Ruby SDK reaches 1.0: What needs to be fixed during migration?", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/openai-ruby-sdk-reaches-10-what-needs-to-be-fixed-during-migratio-10337.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding OpenAI Ruby SDK reaches 1.0: What needs to be fixed during migration??", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that in the November 21, 2026 entry of its API changelog, OpenAI announced the release of the OpenAI Ruby SDK 1.0. This is the Ruby (a programming language often used in web systems) version of the SDK (Software Development Kit, a collection of components for calling APIs fro"}}, {"@type": "Question", "name": "What are the key details about OpenAI Ruby SDK reaches 1.0: What needs to be fixed during migration??", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, to give the answer first, the main things to fix during migration are moving code that uses Assistants and Threads to Responses and Conversations, replacing discontinued model names, and changing the names of several types. Version 1.0 requires Ruby 3.3.0 or higher, but "}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-07T14:41:00">
+    <meta property="article:modified_time" content="2026-12-09T20:42:38.193301">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OpenAI Ruby SDK reaches 1.0: What needs to be fixed during migration?">
+    <meta name="twitter:description" content="Recent findings suggest that in the November 21, 2026 entry of its API changelog, OpenAI announced the release of the OpenAI Ruby SDK 1.0. This is the Ruby">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/346363922/rectangle_large_type_2_d0dd66ebb21e00e1ce6feb3d1f6ed37e.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>OpenAI Ruby SDK reaches 1.0: What needs to be fixed during migration?</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 07 Dec 2026 &bull; ⏱️ 7 min read (1420 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=OpenAI Ruby SDK reaches 1.0: What needs to be fixed during migration?%20https://railfansday.github.io/artikelsemua5menit/artikel/openai-ruby-sdk-reaches-10-what-needs-to-be-fixed-during-migratio-10337.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=OpenAI Ruby SDK reaches 1.0: What needs to be fixed during migration?&url=https://railfansday.github.io/artikelsemua5menit/artikel/openai-ruby-sdk-reaches-10-what-needs-to-be-fixed-during-migratio-10337.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Recent findings suggest that in the November 21, 2026 entry of its API changelog, OpenAI announced the release of the OpenAI Ruby SDK 1.0.</li><li style='margin-bottom:6px;'>According to recent reports, to give the answer first, the main things to fix during migration are moving code that uses Assistants and Threads to Responses and Conversations, replacing discontinued model names, and changing the names of several types.</li><li style='margin-bottom:6px;'>Reason: Developers who use the OpenAI API with Ruby can try it by upgrading the gem (a distribution unit for Ruby components) to 1.0 in an environment with Ruby 3.3.0 or higher.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-10337"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-10337"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-10337"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="OpenAI Ruby SDK reaches 1.0: What needs to be fixed during migration?" loading="lazy" src="https://assets.st-note.com/production/uploads/images/346363922/rectangle_large_type_2_d0dd66ebb21e00e1ce6feb3d1f6ed37e.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-10337">Recent findings suggest that in the November 21, 2026 entry of its API changelog, OpenAI announced the release of the OpenAI Ruby SDK 1.0. This is the Ruby (a programming language often used in web systems) version of the SDK (Software Development Kit, a collection of components for calling APIs from programs). This information is for developers who have internal tools or services that call the OpenAI API using Ruby, and for those responsible for their maintenance.</p>
+<p>According to recent reports, to give the answer first, the main things to fix during migration are moving code that uses Assistants and Threads to Responses and Conversations, replacing discontinued model names, and changing the names of several types. Version 1.0 requires Ruby 3.3.0 or higher, but since this is the same requirement as v0.76.0, this is only a task for those using older versions on Ruby 3.2 or lower. If you are only using the ChatGPT app, this information does not apply to you.</p>
+<p>Reason: Developers who use the OpenAI API with Ruby can try it by upgrading the gem (a distribution unit for Ruby components) to 1.0 in an environment with Ruby 3.3.0 or higher. API usage incurs usage-based fees.</p>
+<p>(Key: ◎: Anyone can try it today / ○: Can be tried with conditions / △: Still for a limited number of people).</p>
+<p>Source: https://developers.openai.com/api/docs/changelog#2026-11-21 / https://github.com/openai/openai-ruby/releases/tag/v1.0.0.</p>
+<p>In its changelog, OpenAI summarizes the contents of 1.0 into the following four points.</p>
+<p>Strengthened compatibility guarantees.</p>
+<p>Improved types for the Responses API (the gateway for calling OpenAI models).</p>
+<p>Added support for named graders.</p>
+<p>According to GitHub's public records, the release date was November 21, 2026 (Japan Standard Time), and the previous version was v0.130.0.</p>
+<p>Source: https://developers.openai.com/api/docs/changelog#2026-11-21 / https://github.com/openai/openai-ruby/releases/tag/v1.0.0.</p>
+<p>In its versioning policy (VERSIONING.md), OpenAI states that it follows Semantic Versioning (a rule for indicating the magnitude of changes by how version numbers are incremented). This policy had the same table in v0.130.0 before 1.0, and with the upgrade to 1.0, the "1.0 and later" column of the table now applies. There are three numbers: leading, middle, and trailing. From 1.0.0, 1.0.1 is a patch, 1.1.0 is a minor version, and 2.0.0 is a major version.</p>
+<p>Bug and security fixes (compatible): Increment the trailing number (patch) both during 0.x and after 1.0.</p>
+<p>Additions of gateways, arguments, and types: Increment the middle number (minor) in both cases.</p>
+<p>Raising the required Ruby version: Increment the middle number during 0.x, and in principle, increment the leading number (major) after 1.0.</p>
+<p>Other breaking changes: Increment the middle number with migration guidance during 0.x, and increment the major number after 1.0.</p>
+<p>In other words, from 1.0 onwards, breaking changes will be limited to versions that increment the leading number. OpenAI states that it will not release breaking changes in regular patches. It also notes that there may be cases where they are released early for security reasons.</p>
+<p>The supported Ruby versions are 3.3, 3.4, and 4.0, targeting versions that are within the Ruby core maintenance period. Consumers of Ruby 3.2 can continue to use the last series that supports it, v0.75.x. Since the required Ruby version was raised to 3.3.0 or higher in v0.76.0, v0.75.x is the final series. OpenAI states that while it will keep older versions available when the required Ruby version is raised, it does not promise fixes or backports.</p>
+<p>Source: https://github.com/openai/openai-ruby/blob/v1.0.0/VERSIONING.md / https://github.com/openai/openai-ruby/blob/v0.130.0/VERSIONING.md / https://github.com/openai/openai-ruby/blob/v1.0.0/README.md / https://github.com/openai/openai-ruby/releases/tag/v0.76.0.</p>
+<p>Sources indicate that openAI has listed breaking changes in public records and released a Ruby SDK 1.0 migration guide. The public record lists "Ruby 3.3.0 or higher required" at the top, but as noted in the section above, this has been a requirement since v0.76.0. I have listed the other items in order of their impact on business systems.</p>
+<p id="sec-mid-10337">According to recent reports, removal of Assistants and Threads: `client.beta.assistants` and `client.beta.threads` have been removed. OpenAI advises moving to Responses and Conversations (a mechanism for maintaining conversation state). The guide outlines a flow where a newly introduced Conversation is created for each thread being migrated, instructions and tools previously set on the assistant are moved to the prompt or each request, and messages and tool execution results to be retained are copied to the new conversation.</p>
+<p>Removal of deprecated model names: The constants (names assigned to fixed values in code) for `GPT_4_VISION_PREVIEW`, `GPT_3_5_TURBO_0613`, and `GPT_3_5_TURBO_16K_0613` in Chat Completions have been removed. Replace them with supported model IDs. The guide provides an example of reading the model name from an environment variable (`OPENAI_MODEL`) instead of hardcoding it.</p>
+<p>Output type for Responses compaction (conversation compression): The stable version is now `ResponseItem`, and the beta is `BetaResponseItem`. Compressed history may include not only assistant output but also retained user, system, and developer messages. Function calls within the compressed data become `ResponseFunctionToolCallItem` (or `BetaResponseFunctionToolCallItem` for beta). OpenAI advises passing the entire history, including the compaction record, when continuing a conversation. The format for communicating with the server remains the same as in the previous version.</p>
+<p>Configuration for delegation to Live Responses: This applies to those using the `OpenAI::Live` configuration in the SDK. The names of the classes (types of code components) used to specify how to select tools have changed to `ToolChoice::Function` and `ToolChoice::Mcp`. When specifying MCP (a common standard for connecting AI to external tools), `server_label` is now mandatory, and `name` can be omitted or set to `nil`.</p>
+<p>Recent findings suggest that named graders: Pass `graders:` with the grader name as the key to `MultiGrader` (a mechanism for combining multiple graders), and use that name in `calculate_output` (the formula for determining the score). The type name has changed from `MultiGrader::Graders` to `MultiGrader::Grader`. Requests that were already being sent with names will not have the shape of the JSON being sent changed. The guide's example reveals validating combined graders in the fine-tuning (additional model training using organization data) API.</p>
+<p>Other changes include reading image response sizes (`size`) as strings and the removal of the deprecated video API (`client.videos`).</p>
+<p>If you are already using v0.76.0 or later and are not using Assistants, compaction, Live, or graders, the main tasks are replacing the deprecated model names and verifying the changes mentioned in the paragraphs above.</p>
+<p>As a bug fix, assistant messages retrieved via `responses.input_items.list` are now read as `ResponseOutputMessage`.</p>
+<p>Source: https://github.com/openai/openai-ruby/releases/tag/v1.0.0 / https://github.com/openai/openai-ruby/blob/v1.0.0/docs/MIGRATION_1.0.0.md.</p>
+<p>It has been revealed that if an internal inquiry bot built with Ruby on Rails or similar is using Assistants, you will likely need to migrate to Responses and Conversations when upgrading to 1.0. The flow in the guide (creating a Conversation for each thread and moving instructions and tools to the request side) could be used as a draft for your migration task list.</p>
+<p>Since breaking changes will be limited to major versions from 1.0 onwards, it will be easier to manage SDK updates in internal systems by separating them into "regularly incorporate up to minor versions, and plan for major versions." If one of the reasons AI features don't take root in the field is the "anxiety that it will break with every update," this policy could serve as the basis for a maintenance plan.</p>
+<p>It seems possible to write code in Ruby that is easier to read for mechanisms that inspect the quality of responses to inquiries or document summaries by naming and combining multiple graders (e.g., whether specific words are included, how close it is to a model answer, etc.).</p>
+<p>Whether they will continue to release fixes for the 0.x series from v0.76.0 to v0.130.0 (it is stated that v0.75.x does not promise fixes or backports).</p>
+<p>Is there a deadline for upgrading from 0.x to 1.0?</p>
+<p>Estimated workload for migration.</p>
+<p>A list of which types in the Responses API have changed and how due to the type improvements in 1.0 (the public record only lists breaking changes).</p>
+<p>Sources indicate that the "how to use this for work" section is based on predictions from the features. I plan to publish a know-how article (paid) at a later date detailing the actual results and procedures from testing it in a work environment.</p>
+<p>Production Ready AI delivers "How can I use this AI for work?" every day. Follow to receive the latest articles.</p>
+<p>On X / Threads, I post daily brief thoughts (commentary and questions from a field perspective) that don't make it into articles. @yn_nishidaX: https://x.com/yn_nishida / Threads: https://www.threads.com/@yn_nishida.</p>
+<p>Paid know-how (980 yen each)・[Claude Code] How to improve AI output quality using 7 AI persona evaluations: https://note.com/prodready_ai/n/n6c9e9bf544dd・[Claude Code] How to reduce daily token consumption by distributing tasks to sub-agents: https://note.com/prodready_ai/n/n40e784698290.</p>
+<p id="sec-end-10337">※This article was produced using AI.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="openais-pachocki-tells-mit-technology-review-ai-needs-a-stopping--10338.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">OpenAI’s Pachocki tells MIT Technology Review AI needs a ‘stopping point’</a></li><li><a href="breaking-anthropic-openai-google-microsoft-apple-amazon-cloudflar-9492.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Breaking: Anthropic, OpenAI, Google, Microsoft, Apple, Amazon, Cloudflare And Oracle Back US Government Call To Accelerate Post-Quantum Cryptography Migration</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b19bd3c0c0540a599f9517bccd052ed&amp;url=https%3a%2f%2fnote.com%2fprodready_ai%2fn%2fnf48fb06cf28b%3fhl%3den&amp;c=17529800006856543305&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="openais-pachocki-tells-mit-technology-review-ai-needs-a-stopping--10338.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #10338. OpenAI’s Pachocki tells MIT Technology Review AI needs </a></div>
+        <div><a href="openai-begins-rolling-out-violence-risk-interventions-in-chatgpt-10336.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #10336. OpenAI Begins Rolling Out Violence-Risk Interventions i &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="openais-pachocki-tells-mit-technology-review-ai-needs-a-stopping--10338.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #10338. OpenAI’s Pachocki tells MIT Technology Review AI needs a ‘stopping point’
+        </a>
+        
+        <a href="breaking-anthropic-openai-google-microsoft-apple-amazon-cloudflar-9492.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #9492. Breaking: Anthropic, OpenAI, Google, Microsoft, Apple, Amazon, Cloudflare And Oracle Back US Government Call To Accelerate Post-Quantum Cryptography Migration
+        </a>
+        
+        <a href="breaking-fresh-midi-health-research-shows-higher-breast-cancer-sc-11383.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11383. Breaking: Fresh Midi Health Research Shows Higher Breast Cancer Screening Rates and Reveals Unmet Menopausal Needs of Breast Cancer Survivors
+        </a>
+        
+        <a href="has-shiba-inu-ever-outperformed-dogecoin-during-a-crypto-bull-mar-11356.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11356. Has Shiba Inu Ever Outperformed Dogecoin During a Crypto Bull Market?
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="netflix-co-ceo-sees-2027-as-important-year-for-movie-strategy-11411.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11411. Netflix co-CEO sees 2027 as ‘important year’ for movie strategy</a></li><li style="margin-bottom:5px;"><a href="releasing-december-4th-a-last-minute-deep-dive-into-the-highlight-11410.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11410. Releasing December 4th! A Last-Minute Deep Dive into the Highlights of the Movie &quot;VIVANT&quot; (No Spoilers)</a></li><li style="margin-bottom:5px;"><a href="why-the-forecast-matters-when-youre-landing-on-mars-11409.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11409. Why the forecast matters when you’re landing on Mars</a></li><li style="margin-bottom:5px;"><a href="latest-update-nsf-ranks-ucf-no-1-for-nasa-funding-in-florida-lead-11408.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11408. Latest Update: NSF Ranks UCF No. 1 for NASA Funding in Florida, Leader in Research Nationally</a></li><li style="margin-bottom:5px;"><a href="steelcase-earns-prestigious-a-list-recognition-for-cdp-climate-ch-11407.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11407. Steelcase Earns Prestigious &quot;A List&quot; Recognition for CDP Climate Change Disclosure</a></li><li style="margin-bottom:5px;"><a href="climate-change-likely-made-heavy-precipitation-events-more-intens-11406.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11406. Climate change likely made heavy precipitation events more intense and likely worldwide, fresh climate attribution study finds.</a></li><li style="margin-bottom:5px;"><a href="what-keeps-climate-smart-farming-from-catching-on-11405.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11405. What keeps climate-smart farming from catching on?</a></li><li style="margin-bottom:5px;"><a href="industry-news-deep-dive-into-training-and-nutrition-atsutre-11404.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11404. Industry News: Deep Dive into Training and Nutrition! #AtsuTre</a></li><li style="margin-bottom:5px;"><a href="a-deep-dive-into-carbohydrates-atsutre-11403.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11403. A Deep Dive into Carbohydrates! #AtsuTre</a></li><li style="margin-bottom:5px;"><a href="eu-launches-fusion-energy-strategy-11402.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11402. EU launches fusion energy strategy</a></li><li style="margin-bottom:5px;"><a href="switzerland-used-car-market-forecast-to-grow-from-2574-billion-20-11401.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11401. Switzerland Used Car Market Forecast to Grow from $25.74 Billion (2025) to $35.51 Billion by 2034, Profiling Emil Frey, AMAG, Mobility Cooperative &amp; 6 Other Key Players</a></li><li style="margin-bottom:5px;"><a href="tech-report-how-to-boost-gaming-performance-on-a-low-end-pc-witho-11400.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11400. Tech Report: How to Boost Gaming Performance on a Low-End PC Without Upgrades</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

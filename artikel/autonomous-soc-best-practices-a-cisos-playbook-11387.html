@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autonomous SOC best practices: A CISO’s playbook</title>
+    <meta name="description" content="Learn how to scale SOC autonomy with AI agents, governance, measurable outcomes and clear human accountability. In a recent development, SOCs have traditio">
+    <meta name="keywords" content="autonomous, best, practices, ciso, playbook">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/autonomous-soc-best-practices-a-cisos-playbook-11387.html">
+    <meta property="og:title" content="Autonomous SOC best practices: A CISO’s playbook">
+    <meta property="og:description" content="Learn how to scale SOC autonomy with AI agents, governance, measurable outcomes and clear human accountability. In a recent development, SOCs have traditio">
+    <meta property="og:image" content="https://imgproxy.divecdn.com/7qVrYjOhqHJHeXIOu0YxY3RtGJ2rnbbo7LpH91J9HUg/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjk5MTY3NTMzLmpwZw==.webp">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/autonomous-soc-best-practices-a-cisos-playbook-11387.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Autonomous SOC best practices: A CISO’s playbook", "image": ["https://imgproxy.divecdn.com/7qVrYjOhqHJHeXIOu0YxY3RtGJ2rnbbo7LpH91J9HUg/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjk5MTY3NTMzLmpwZw==.webp"], "datePublished": "2026-12-09", "dateModified": "2026-12-10T00:14:59.987201", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/autonomous-soc-best-practices-a-cisos-playbook-11387.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "EV & Auto", "item": "https://railfansday.github.io/artikelsemua5menit/category-ev-auto.html"}, {"@type": "ListItem", "position": 3, "name": "Autonomous SOC best practices: A CISO’s playbook", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/autonomous-soc-best-practices-a-cisos-playbook-11387.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Autonomous SOC best practices: A CISO’s playbook?", "acceptedAnswer": {"@type": "Answer", "text": "Learn how to scale SOC autonomy with AI agents, governance, measurable outcomes and clear human accountability."}}, {"@type": "Question", "name": "What are the key details about Autonomous SOC best practices: A CISO’s playbook?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, SOCs have traditionally used human-driven operating models in which analysts decide which alerts to investigate, what analysis to perform and how to rate an incident's severity and root cause. Technologies such as SIEM, EDR, SOAR, threat intelligence platforms and even AI ha"}}]}</script>
+    <meta property="article:section" content="EV &amp; Auto">
+    <meta property="article:published_time" content="2026-12-09">
+    <meta property="article:modified_time" content="2026-12-10T00:14:59.987201">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Autonomous SOC best practices: A CISO’s playbook">
+    <meta name="twitter:description" content="Learn how to scale SOC autonomy with AI agents, governance, measurable outcomes and clear human accountability. In a recent development, SOCs have traditio">
+    <meta name="twitter:image" content="https://imgproxy.divecdn.com/7qVrYjOhqHJHeXIOu0YxY3RtGJ2rnbbo7LpH91J9HUg/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjk5MTY3NTMzLmpwZw==.webp">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ev-auto.html" class="cat-badge">EV & Auto</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Autonomous SOC best practices: A CISO’s playbook</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 09 Dec 2026 &bull; ⏱️ 3 min read (544 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Autonomous SOC best practices: A CISO’s playbook%20https://railfansday.github.io/artikelsemua5menit/artikel/autonomous-soc-best-practices-a-cisos-playbook-11387.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Autonomous SOC best practices: A CISO’s playbook&url=https://railfansday.github.io/artikelsemua5menit/artikel/autonomous-soc-best-practices-a-cisos-playbook-11387.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Learn how to scale SOC autonomy with AI agents, governance, measurable outcomes and clear human accountability.</li><li style='margin-bottom:6px;'>In a recent development, SOCs have traditionally used human-driven operating models in which analysts decide which alerts to investigate, what analysis to perform and how to rate an incident's severity and root cause.</li><li style='margin-bottom:6px;'>It has been revealed that the problem is that the manual processes in this traditional model can't keep up with the volume of alerts, the speed of attacks and the scarcity of security talent as organizations scale.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-11387"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-11387"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-11387"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Autonomous SOC best practices: A CISO’s playbook" loading="lazy" src="https://imgproxy.divecdn.com/7qVrYjOhqHJHeXIOu0YxY3RtGJ2rnbbo7LpH91J9HUg/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjk5MTY3NTMzLmpwZw==.webp" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-11387">Learn how to scale SOC autonomy with AI agents, governance, measurable outcomes and clear human accountability.</p>
+<p>In a recent development, SOCs have traditionally used human-driven operating models in which analysts decide which alerts to investigate, what analysis to perform and how to rate an incident's severity and root cause. Technologies such as SIEM, EDR, SOAR, threat intelligence platforms and even AI have supported analysts at each step. But the SOC team was the glue holding everything together.</p>
+<p>It has been revealed that the problem is that the manual processes in this traditional model can't keep up with the volume of alerts, the speed of attacks and the scarcity of security talent as organizations scale. Although AI assistance in the SOC helps, automating parts of each task within the overall model doesn't remove humans from the loop.</p>
+<p>The solution is an autonomous SOC. Using this vastly different model, AI agents take ownership of detection, triage, investigation and response within defined boundaries. The security analyst's role then shifts from human-in-the-loop to human-on-the-loop.</p>
+<p>Let's look at practical approaches to adopting an autonomous SOC, what metrics to monitor and common pitfalls CISOs must avoid.</p>
+<p>According to recent reports, moving from a human-driven model to one in which AI agents handle most of the detection-to-response lifecycle requires far more than simply implementing fresh technologies and tools. Extensive changes in how the SOC is governed, measured and operated must be determined and turned into guardrails that the AI and autonomous functions abide by.</p>
+<p id="sec-mid-11387">The following best practices will help guide that evolution while preserving human oversight and accountability and aligning with the organization's risk tolerance.</p>
+<p>Industry observers note that the payoff for an autonomous SOC is when efficiency gains don't come at the cost of quality decision-making. To ensure this doesn't happen, it's key to track the following metrics that derive from several of the autonomous SOC best practice suggestions above:.</p>
+<p>Ongoing review of these metrics gives CISOs the evidence and confidence needed to determine when to expand autonomy across the SOC.</p>
+<p>Recent findings suggest that inadequate governance lets autonomous SOCs expand without clear policies or guardrails. This gives agents far more authority than the organization can afford to risk, especially when high-impact actions are granted before the agent is fully proven.</p>
+<p>Additionally, unclear human accountability makes it difficult to determine who is responsible for autonomous decisions and actions. When autonomous activities scale before they are proven and problems occur, costs rise because analysts must spend time manually identifying and correcting errors with limited insight. This is why it's so key to control the expansion of autonomy with checkpoints and human accountability.</p>
+<p>CISOs who own the autonomous SOC migration process gain a SOC that scales and protects digital assets faster, without a proportional increase in staff head count. By expanding in measured, incremental stages, organizations free skilled analysts to focus on higher-value work and improve response and resolution times. This is a practical way to demonstrate ROI and build the case for expanding autonomy as results become evident.</p>
+<p id="sec-end-11387">Sources indicate that andrew Froehlich is founder of InfraMomentum, an enterprise IT research and analyst firm, and president of West Gate Networks, an IT consulting organization. He has been involved in enterprise IT for more than 20 years.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="how-to-follow-ai-security-best-practices-at-work-7914.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">How to follow AI security best practices at work</a></li><li><a href="cloud-data-security-best-practices-for-protecting-business-data-i-7831.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Cloud Data Security: Best Practices for Protecting Business Data in the Cloud</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b19ef037e4446e2a9d0f80bd4a0e3fc&amp;url=https%3a%2f%2fwww.techtarget.com%2fnews%2fautonomous-soc-best-practices-a-cisos-playbook%2f876792%2f&amp;c=6758712346720630364&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="oneplan-webinar-to-examine-how-business-leaders-can-turn-strategi-11388.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #11388. OnePlan Webinar to Examine How Business Leaders Can Tur</a></div>
+        <div><a href="young-adults-and-sexual-health-the-lessons-many-never-got-in-scho-11386.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #11386. Young adults and sexual health: The lessons many never  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="how-to-follow-ai-security-best-practices-at-work-7914.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #7914. How to follow AI security best practices at work
+        </a>
+        
+        <a href="cloud-data-security-best-practices-for-protecting-business-data-i-7831.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #7831. Cloud Data Security: Best Practices for Protecting Business Data in the Cloud
+        </a>
+        
+        <a href="azbil-earns-four-frost-sullivan-2026-best-practices-recognitions--7823.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #7823. Azbil Earns Four Frost & Sullivan 2026 Best Practices Recognitions for Leadership in Smart Building Technologies and Sustainable Infrastructure
+        </a>
+        
+        <a href="ai-log-analysis-use-cases-and-best-practices-in-it-ops-7276.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #7276. AI log analysis: Use cases and best practices in IT ops
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="netflix-co-ceo-sees-2027-as-important-year-for-movie-strategy-11411.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11411. Netflix co-CEO sees 2027 as ‘important year’ for movie strategy</a></li><li style="margin-bottom:5px;"><a href="releasing-december-4th-a-last-minute-deep-dive-into-the-highlight-11410.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11410. Releasing December 4th! A Last-Minute Deep Dive into the Highlights of the Movie &quot;VIVANT&quot; (No Spoilers)</a></li><li style="margin-bottom:5px;"><a href="why-the-forecast-matters-when-youre-landing-on-mars-11409.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11409. Why the forecast matters when you’re landing on Mars</a></li><li style="margin-bottom:5px;"><a href="latest-update-nsf-ranks-ucf-no-1-for-nasa-funding-in-florida-lead-11408.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11408. Latest Update: NSF Ranks UCF No. 1 for NASA Funding in Florida, Leader in Research Nationally</a></li><li style="margin-bottom:5px;"><a href="steelcase-earns-prestigious-a-list-recognition-for-cdp-climate-ch-11407.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11407. Steelcase Earns Prestigious &quot;A List&quot; Recognition for CDP Climate Change Disclosure</a></li><li style="margin-bottom:5px;"><a href="climate-change-likely-made-heavy-precipitation-events-more-intens-11406.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11406. Climate change likely made heavy precipitation events more intense and likely worldwide, fresh climate attribution study finds.</a></li><li style="margin-bottom:5px;"><a href="what-keeps-climate-smart-farming-from-catching-on-11405.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11405. What keeps climate-smart farming from catching on?</a></li><li style="margin-bottom:5px;"><a href="industry-news-deep-dive-into-training-and-nutrition-atsutre-11404.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11404. Industry News: Deep Dive into Training and Nutrition! #AtsuTre</a></li><li style="margin-bottom:5px;"><a href="a-deep-dive-into-carbohydrates-atsutre-11403.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11403. A Deep Dive into Carbohydrates! #AtsuTre</a></li><li style="margin-bottom:5px;"><a href="eu-launches-fusion-energy-strategy-11402.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11402. EU launches fusion energy strategy</a></li><li style="margin-bottom:5px;"><a href="switzerland-used-car-market-forecast-to-grow-from-2574-billion-20-11401.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11401. Switzerland Used Car Market Forecast to Grow from $25.74 Billion (2025) to $35.51 Billion by 2034, Profiling Emil Frey, AMAG, Mobility Cooperative &amp; 6 Other Key Players</a></li><li style="margin-bottom:5px;"><a href="tech-report-how-to-boost-gaming-performance-on-a-low-end-pc-witho-11400.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11400. Tech Report: How to Boost Gaming Performance on a Low-End PC Without Upgrades</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
