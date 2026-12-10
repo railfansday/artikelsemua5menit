@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: I ditched Google Maps Timeline for a self-hosted app; the trade-offs surprised me</title>
+    <meta name="description" content="As a travel enthusiast, Google Maps Timeline was one of my favorite features for years. I would open it on a stress-free Friday evening or on weekends and ">
+    <meta name="keywords" content="tech, ditched, google, maps, timeline, self">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-i-ditched-google-maps-timeline-for-a-self-hosted-app--12316.html">
+    <meta property="og:title" content="Tech Report: I ditched Google Maps Timeline for a self-hosted app; the trade-offs surprised me">
+    <meta property="og:description" content="As a travel enthusiast, Google Maps Timeline was one of my favorite features for years. I would open it on a stress-free Friday evening or on weekends and ">
+    <meta property="og:image" content="https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/dawarich_app_map_cropped.jpeg?w=1600&h=900&fit=crop">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-i-ditched-google-maps-timeline-for-a-self-hosted-app--12316.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: I ditched Google Maps Timeline for a self-hosted app; the trade-offs surprised me", "image": ["https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/dawarich_app_map_cropped.jpeg?w=1600&h=900&fit=crop"], "datePublished": "2026-12-08T00:00:10Z", "dateModified": "2026-12-10T15:16:31.249468", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-i-ditched-google-maps-timeline-for-a-self-hosted-app--12316.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua5menit/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: I ditched Google Maps Timeline for a self-hosted app; the trade-offs surprised me", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-i-ditched-google-maps-timeline-for-a-self-hosted-app--12316.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: I ditched Google Maps Timeline for a self-hosted app; the trade-off?", "acceptedAnswer": {"@type": "Answer", "text": "As a travel enthusiast,     Google Maps Timeline was one of my favorite features for years. I would open it on a stress-free Friday evening or on weekends and explore my travel log over the past week."}}, {"@type": "Question", "name": "What are the key details about Tech Report: I ditched Google Maps Timeline for a self-hosted app; the trade-off?", "acceptedAnswer": {"@type": "Answer", "text": "It highlighted the gas stations I stopped at to fuel up, side streets I had forgotten, and spontaneous, last-minute cocktail catch-ups that never made it into my Google Photos app."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-08T00:00:10Z">
+    <meta property="article:modified_time" content="2026-12-10T15:16:31.249468">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: I ditched Google Maps Timeline for a self-hosted app; the trade-offs surprised me">
+    <meta name="twitter:description" content="As a travel enthusiast, Google Maps Timeline was one of my favorite features for years. I would open it on a stress-free Friday evening or on weekends and ">
+    <meta name="twitter:image" content="https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/dawarich_app_map_cropped.jpeg?w=1600&h=900&fit=crop">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">📈 Bullish</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: I ditched Google Maps Timeline for a self-hosted app; the trade-offs surprised me</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 08 Dec 2026 &bull; ⏱️ 6 min read (1111 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: I ditched Google Maps Timeline for a self-hosted app; the trade-offs surprised me%20https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-i-ditched-google-maps-timeline-for-a-self-hosted-app--12316.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: I ditched Google Maps Timeline for a self-hosted app; the trade-offs surprised me&url=https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-i-ditched-google-maps-timeline-for-a-self-hosted-app--12316.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>As a travel enthusiast,     Google Maps Timeline was one of my favorite features for years.</li><li style='margin-bottom:6px;'>It highlighted the gas stations I stopped at to fuel up, side streets I had forgotten, and spontaneous, last-minute cocktail catch-ups that never made it into my Google Photos app.</li><li style='margin-bottom:6px;'>However, that changed when Google discontinued Timeline view on the web.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-12316"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-12316"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-12316"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: I ditched Google Maps Timeline for a self-hosted app; the trade-offs surprised me" loading="lazy" src="https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/dawarich_app_map_cropped.jpeg?w=1600&amp;h=900&amp;fit=crop" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-12316">As a travel enthusiast,     Google Maps Timeline was one of my favorite features for years. I would open it on a stress-free Friday evening or on weekends and explore my travel log over the past week.</p>
+<p>It highlighted the gas stations I stopped at to fuel up, side streets I had forgotten, and spontaneous, last-minute cocktail catch-ups that never made it into my Google Photos app.</p>
+<p>However, that changed when Google discontinued Timeline view on the web. You can no longer view your travel history via Timeline on its servers. The only copy is on your phone.</p>
+<p>Then came a technical issue in early 2025 that caused some customers to lose all their location history. Another example of why trusting Google with my personal data, including daily routines, workplace, and home, is not a good idea.</p>
+<p>For nearly a decade, wherever I went, Google Maps saved my location and route data and used it to record my trips. That's why I sometimes found Google pulling relevant product and service recommendations based on my past visits.</p>
+<p>Recent findings suggest that for a moment, I enjoyed these features for the love of looking back at my interesting moments, like strolling along the Széchenyi Chain Bridge in Budapest at 3 am. I could sit back and browse my hotspots or the places I frequent, along with the time I spent there, from the comfort of my couch or desk.</p>
+<p>While seeing my data on a map was a good thing, over time I became uncomfortable with how much data the app collected about my personal life.</p>
+<p>Imagine an app that logs, stores, and analyzes the places you visit to learn more about your routines and patterns. That's too much information about me. Yes, I want the thrill of seeing my trip summaries, but without giving an app unlimited access to my movements.</p>
+<p>According to recent reports, also, Google now stores my location history on my phone, not on the web, so what happens if I lose my phone, switch to another phone, or factory reset it? That means all my location history will be gone.</p>
+<p>Although you can enable backup, I don't like taking chances, so I looked for an alternative, which led me to Dawarich.</p>
+<p>According to recent reports, dawarich is an open source app with most of the features I loved in Google Timeline plus more. You decide where your data sits; there's no hidden data collection or ads — just my location history under my control.</p>
+<p>You can run it in a private cloud environment, on a home server, or on your own computer. Your device feeds it location data streamed from apps like OwnTracks, Overland, and GPS logger, and it indicates it to you on an intuitive map.</p>
+<p>Sources indicate that I love how it shows travel history as heatmaps, lines, or points. I can also sort my travel history by date, see specific areas I have visited, and zoom into individual trips.</p>
+<p>According to recent reports, it also features a statistics page that shows travel history by month, year, total distance covered, cities visited, countries visited, and time spent. I created a trip for my 2025 road trips to the Yorkshire Dales National Park, in Northern England.</p>
+<p>It has been revealed that another favorite is its handy Trips feature. I can blueprint an excursion between two dates, and the tool demonstrates the route, distance, and time spent. It also lets me add comments about what I did during the trip, making it ideal for storing those nostalgic memories.</p>
+<p>The kicker? Google Maps Timeline customers can also export their data to Dawarich via Google Takeout. You can also import data from GPX files and Owntracks. This happens on your terms, locally on your phone, without anyone keeping tabs.</p>
+<p id="sec-mid-12316">Setting up Dawarich on a PC requires some time and effort. Create a folder on the C drive and name it "Dawarich." Then download the Docker Compose file and save it inside the Dawarich folder. Next, download and open Docker Desktop. Launch the terminal at the bottom.</p>
+<p>Next, head to C:/Dawarich and type this command:.</p>
+<p>docker-compose -f docker/docker-compose.yml up.</p>
+<p>Dawarich should be up and running within a few seconds.</p>
+<p>Recent findings suggest that to access the full web interface, open any browser on your PC and go to http://localhost:300. That's it to set up Dawarich on your PC. The default login username is demo@dawarich.app, while the password is password. You can change this later for enhanced security.</p>
+<p>To set it up on an iPhone, go to the App Store and download the Dawarich app for IOS. Next, scan the code inside settings, and you are good to go. The app will handle the rest.</p>
+<p>On Android, go to the Google Play Store and download Dawarich and OwnTracks. Then install them. Open Preferences and adjust the connection to HTTP.</p>
+<p>Next, in OwnTracks, set the URL to:.</p>
+<p>http://(your-server ip):3000/api/v1/owntracks/points?api_key=(your-api-key).</p>
+<p>Grant the permissions, and you are done.</p>
+<p>Because Google Timeline stores data on your device, you can export it to Dawarich     via Google Takeout and use it. Dawarich has a feature that lets you import Timeline data and use it to create your location history map.</p>
+<p>Industry observers note that on your iPhone, enable Timeline and use the export data option in the app. To do the same on an Android device, navigate to Settings &gt; Location &gt; Timeline, and then select Export Timeline Data. Then, on Dawarich, create a fresh import under the import tab. Do not forget to choose Google Phone Takeout as the import route.</p>
+<p>Dawarich is a great tool. I love the privacy and how it syncs with other apps to import data. However, I often run into problems when visualizing and importing data. Sometimes I spend hours troubleshooting issues.</p>
+<p>Sources indicate that for instance, last week I tried importing a 20MB file into the app without success. It is only through the app's GitHub Issue board that I realized you cannot import anything larger than 5MB from its Google Takeout feature.</p>
+<p>Recent findings suggest that also, as you can see from the above steps, getting the app up and running is not a walk in the park. As a self-hosting app, I am responsible for everything, including the infrastructure, server maintenance, and backup management.</p>
+<p>If anything goes wrong or it doesn't work, I have to fix it. Google, on the other hand, handles all of that in the background.</p>
+<p id="sec-end-12316">Similarly, if the server crashes, my location data goes down with it. So, I need to know how to use it safely online without jeopardizing security. I use     a VPN to access the server outside my Wi-Fi.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-i-built-a-google-maps-review-checker-that-filters-out-12013.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: I built a Google Maps review checker that filters out the fake reviews for me</a></li><li><a href="tech-report-apple-glasses-2027-rumors-siri-app-control-privacy-sa-9365.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Apple Glasses 2027 Rumors: Siri App Control, Privacy Safeguards, and WWDC Timeline</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b1ac24e82e7445eb26a41c5e4a29b76&amp;url=https%3a%2f%2fwww.androidpolice.com%2fi-switched-from-google-maps-timeline-to-this-self-hosted-app-trade-offs-surprised-me%2f&amp;c=14675800352631940023&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="android-operation-ai-self-evolution-microsofts-mit-licensed-open--12317.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #12317. Android Operation AI Self-Evolution: Microsoft&#x27;s MIT-Li</a></div>
+        <div><a href="tech-report-google-search-services-history-settings-to-opt-out-of-12315.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #12315. Tech Report: Google Search Services History: Settings t &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-i-built-a-google-maps-review-checker-that-filters-out-12013.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #12013. Tech Report: I built a Google Maps review checker that filters out the fake reviews for me
+        </a>
+        
+        <a href="tech-report-apple-glasses-2027-rumors-siri-app-control-privacy-sa-9365.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #9365. Tech Report: Apple Glasses 2027 Rumors: Siri App Control, Privacy Safeguards, and WWDC Timeline
+        </a>
+        
+        <a href="google-just-changed-how-android-18-will-be-released-and-heres-the-12475.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #12475. Google just changed how Android 18 will be released, and here's the full timeline
+        </a>
+        
+        <a href="tech-report-google-search-services-history-settings-to-opt-out-of-12315.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #12315. Tech Report: Google Search Services History: Settings to Opt Out of AI Training Only
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="gold-price-today-wednesday-december-9-2026-gold-prices-open-lower-12741.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12741. Gold price today, Wednesday, December 9, 2026: Gold prices open lower ahead of widely expected Fed decision</a></li><li style="margin-bottom:5px;"><a href="gold-hits-three-week-high-as-fed-chairman-warshs-remarks-weigh-on-12740.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12740. Gold hits three-week high as Fed Chairman Warsh&#x27;s remarks weigh on yields</a></li><li style="margin-bottom:5px;"><a href="gold-silver-prices-in-focus-as-fed-unveils-policy-today-two-possi-12739.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12739. Gold, silver prices in focus as Fed unveils policy today; two possible outcomes and their impact decoded</a></li><li style="margin-bottom:5px;"><a href="gold-prices-today-thursday-december-10-2026-gold-prices-open-at-h-12738.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12738. Gold prices today, Thursday, December 10, 2026: Gold prices open at highest point since Nov. 17 following Fed rate hike</a></li><li style="margin-bottom:5px;"><a href="industry-news-gold-price-today-tuesday-december-8-2026-gold-price-12737.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12737. Industry News: Gold price today, Tuesday, December 8, 2026: Gold prices open lower ahead of Fed meeting later today</a></li><li style="margin-bottom:5px;"><a href="the-central-banks-buying-and-selling-the-most-gold-in-october-202-12736.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12736. The Central Banks Buying and Selling the Most Gold in October 2026</a></li><li style="margin-bottom:5px;"><a href="industry-news-the-price-of-gold-today-dec-10-2026-and-the-best-pl-12735.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12735. Industry News: The price of gold today, Dec. 10, 2026 — and the best places to buy</a></li><li style="margin-bottom:5px;"><a href="artemis-gold-drills-142-metres-of-066-gt-gold-in-deep-drilling-12734.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12734. Artemis Gold Drills 142 Metres of 0.66 g/t Gold In Deep Drilling</a></li><li style="margin-bottom:5px;"><a href="gold-todays-forecast-128-tue-yesterdays-dip-buy-at-hit-its-take-p-12733.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12733. [GOLD Today&#x27;s Forecast] 12/8 (Tue) Yesterday&#x27;s dip buy at ① hit its take-profit. Where to pick it up after the pullback from the latest high? The main target is $3,730–$3,740</a></li><li style="margin-bottom:5px;"><a href="gold-price-forecast-2026-27-bullion-under-pressure-as-us-producti-12732.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12732. Gold Price Forecast 2026-27: Bullion under Pressure as US Productivity surges 4.9pc</a></li><li style="margin-bottom:5px;"><a href="new-common-sense-in-the-4200-era-decoding-structural-changes-in-t-12731.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12731. [New Common Sense in the $4,200 Era] Decoding Structural Changes in the Gold Market from the World Gold Council (WGC) &quot;Gold Demand Trends: Q3 2026&quot;</a></li><li style="margin-bottom:5px;"><a href="gold-rebounds-as-weak-jobs-report-complicates-fed-outlook-12730.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12730. Gold Rebounds as Weak Jobs Report Complicates Fed Outlook</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

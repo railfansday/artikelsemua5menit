@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: OpenAI Admin API allows changing 3 organization settings: latest API key creation can be disabled separately for two types, while existing keys remain unaffected</title>
+    <meta name="description" content="Original article: Changelog | OpenAI API Author: OpenAI | Published: December 4, 2026 (date of the changelog entry) | Source: OpenAI Developers. In the API">
+    <meta name="keywords" content="tech, openai, admin, allows, changing, organization">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-openai-admin-api-allows-changing-3-organization-setti-11493.html">
+    <meta property="og:title" content="Tech Report: OpenAI Admin API allows changing 3 organization settings: latest API key creation can be disabled separately for two types, while existing keys remain unaffected">
+    <meta property="og:description" content="Original article: Changelog | OpenAI API Author: OpenAI | Published: December 4, 2026 (date of the changelog entry) | Source: OpenAI Developers. In the API">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/346144784/rectangle_large_type_2_21cc2efdb34ad9370462bdc56f7eb8bf.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-openai-admin-api-allows-changing-3-organization-setti-11493.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: OpenAI Admin API allows changing 3 organization settings: latest API key creation can be disabled", "image": ["https://assets.st-note.com/production/uploads/images/346144784/rectangle_large_type_2_21cc2efdb34ad9370462bdc56f7eb8bf.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-07T02:00:00", "dateModified": "2026-12-10T12:00:53.744693", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-openai-admin-api-allows-changing-3-organization-setti-11493.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua5menit/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: OpenAI Admin API allows changing 3 organization settings: latest API key creation can be disabled", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-openai-admin-api-allows-changing-3-organization-setti-11493.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: OpenAI Admin API allows changing 3 organization settings: latest AP?", "acceptedAnswer": {"@type": "Answer", "text": "Original article: Changelog | OpenAI API Author: OpenAI | Published: December 4, 2026 (date of the changelog entry) | Source: OpenAI Developers."}}, {"@type": "Question", "name": "What are the key details about Tech Report: OpenAI Admin API allows changing 3 organization settings: latest AP?", "acceptedAnswer": {"@type": "Answer", "text": "In the API changelog on December 4, OpenAI announced that Admin API keys can now be used to read and update organization profiles and settings. The three items that can be changed are the display name and description, the optional service tiers available to projects, and whether API keys can be crea"}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-07T02:00:00">
+    <meta property="article:modified_time" content="2026-12-10T12:00:53.744693">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: OpenAI Admin API allows changing 3 organization settings: latest API key creation can be disabled separately for two types, while existing keys remain unaffected">
+    <meta name="twitter:description" content="Original article: Changelog | OpenAI API Author: OpenAI | Published: December 4, 2026 (date of the changelog entry) | Source: OpenAI Developers. In the API">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/346144784/rectangle_large_type_2_21cc2efdb34ad9370462bdc56f7eb8bf.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: OpenAI Admin API allows changing 3 organization settings: latest API key creation can be disabled separately for two types, while existing keys remain unaffected</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 07 Dec 2026 &bull; ⏱️ 6 min read (1276 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: OpenAI Admin API allows changing 3 organization settings: latest API key creation can be disabled separately for two types, while existing keys remain unaffected%20https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-openai-admin-api-allows-changing-3-organization-setti-11493.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: OpenAI Admin API allows changing 3 organization settings: latest API key creation can be disabled separately for two types, while existing keys remain unaffected&url=https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-openai-admin-api-allows-changing-3-organization-setti-11493.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Original article: Changelog | OpenAI API Author: OpenAI | Published: December 4, 2026 (date of the changelog entry) | Source: OpenAI Developers.</li><li style='margin-bottom:6px;'>In the API changelog on December 4, OpenAI announced that Admin API keys can now be used to read and update organization profiles and settings.</li><li style='margin-bottom:6px;'>OpenAI states that the creation of latest API keys can be enabled or disabled separately for "user-owned project keys" and "service account keys"[2].</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-11493"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-11493"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-11493"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: OpenAI Admin API allows changing 3 organization settings: latest API key creation can be disabled separately for two types, while existing keys remain unaffected" loading="lazy" src="https://assets.st-note.com/production/uploads/images/346144784/rectangle_large_type_2_21cc2efdb34ad9370462bdc56f7eb8bf.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-11493">Original article: Changelog | OpenAI API Author: OpenAI | Published: December 4, 2026 (date of the changelog entry) | Source: OpenAI Developers.</p>
+<p>In the API changelog on December 4, OpenAI announced that Admin API keys can now be used to read and update organization profiles and settings. The three items that can be changed are the display name and description, the optional service tiers available to projects, and whether API keys can be created. These operations can be performed using the Admin API, OpenAI CLI, SDK, or the Terraform provider (a tool for managing settings via files)[1].</p>
+<p>OpenAI states that the creation of latest API keys can be enabled or disabled separately for "user-owned project keys" and "service account keys"[2]. Related Platform documentation notes that existing keys are not affected and that organization-level restrictions take precedence over project-level settings[3].</p>
+<p>According to recent reports, the documentation states that destroying the three Terraform resources only removes them from Terraform's management records (state)[4][5][6]. To revert organization settings, you should patch the values and apply them.</p>
+<p>The content is based on the official page as of December 7, 2026. This summary is intended for administrators using the OpenAI API at the organizational level and those responsible for establishing internal usage policies.</p>
+<p>The December 4 changelog states that Admin API keys can now be used to read and patch organization profiles and settings. The three configurable items are the organization profile (display name and description), the optional service tiers available to projects, and the creation of user-owned project API keys and service account API keys. Management can be performed via the Admin API, OpenAI CLI (a command-line tool), supported SDKs (components integrated into programs), or the OpenAI Terraform provider[1].</p>
+<p>Admin API keys can only be used for the organization management endpoint. They cannot be used for the standard endpoint that calls models[7]. Updating API key settings and service tier settings requires organization read and write permissions (organization.read and organization.write)[2][8].</p>
+<p>Figure 1 indicates the three items and the scope covered by API key restrictions.</p>
+<p>In a recent development, keys are divided into two types. User-owned project keys are keys used for personal development that operate under the owner's permissions. Service account keys are keys for non-human entities used by applications and automated processes[9].</p>
+<p>According to recent reports, current settings can be retrieved via the API. The response's creation field contains the allowed status (whether newly introduced keys can be created) for each of the two types. If the administrative control feature (API Key Governance) is unavailable, the creation field will be null. When updating, you only need to send the types you wish to change; types not sent will retain their current settings[2]. Therefore, if you send a request with only user-owned keys set to false, the service account key settings will remain unchanged.</p>
+<p>The documentation for "API Key Governance" in the OpenAI Platform (API management screen) explains that you can apply restrictions such as allowing only service account keys, allowing only user-owned project keys, or disabling all newly introduced key creation. The documentation states that these restrictions only apply to new creations and that existing keys are not affected. Organization-level restrictions always take precedence; while project settings can add restrictions, they cannot loosen organization-level restrictions[3]. Service accounts are also subject to these restrictions. Organization and project key policies apply to the creation of service account keys as well[9].</p>
+<p>Service tiers are processing categories selected via the request's service_tier parameter. The optional categories handled in organization settings are flex, fast, and ultrafast[8]. fast is a category that claims up to 2.5x speed, while ultrafast is the fastest category, intended for use when the speed justifies the cost[10][11]. flex is a cheaper category that is slower. It is a beta feature currently being phased out; it cannot be used with GPT-6.2 Astra or Sol, and it will not be added to future models[12].</p>
+<p>According to recent reports, the organization's enabled_tiers can be set in three ways. "all" allows all current and future optional categories. [] allows only Standard (normal processing without additional categories). Listing flex, fast, and ultrafast allows those specific categories in addition to Standard. Even if allowed at the organization level, project settings and usage conditions for each category still apply[8]. If you do not want to automatically allow categories added in the future, you should list the specific categories.</p>
+<p>Sources indicate that categories disabled by the organization cannot be enabled at the project level. If you specify a category not allowed at the project level, the API will return a 400 error (request rejected; Invalid service_tier argument). If service_tier is omitted or set to auto (where OpenAI determines the category), the same 400 error may occur if the determined category is not allowed[13].</p>
+<p>According to recent reports, terraform has resources corresponding to these three items. The display name and description are openai_organization_profile, API key creation is openai_organization_api_key_settings, and the service tier is openai_organization_service_tier_settings. The Admin API key is passed via provider settings or the OPENAI_ADMIN_KEY environment variable[4][5][6].</p>
+<p>The resource for API key creation requires two values indicating the permissions for each of the two types. Unlike the update API, you cannot send just one; you must write both[5]. For the service tier resource, write "all" or a list of categories in enabled_tiers, or use [] to set it to Standard only[6].</p>
+<p>The documentation states that for all three resources, destroying them only removes them from Terraform's management records (state). It explicitly states that the profile resource does not change the organization[4][5][6]. The API key creation resource assumes that API Key Governance is available[5].</p>
+<p id="sec-mid-11493">Before stopping the creation of user-owned keys, it is a good idea to audit your company for any apps or validations that use personal keys. Since existing keys will continue to work even after you stop creation, you should handle the revocation of unnecessary keys as a separate task. For keys nearing expiration, it is best to create replacements before stopping creation.</p>
+<p>It is best to stop user-owned keys after you have aligned production apps to use service account keys.</p>
+<p>Before setting the service tier to Standard only, it is a good idea to audit the service_tier values sent by your apps, including cases where they are omitted or set to auto.</p>
+<p>When managing with Terraform, it is a good idea to write in your operational procedures that settings will not revert even if the resources are deleted.</p>
+<p>It has been revealed that openAI Developers "Changelog" (API. Item for December 4, 2026. Confirmed December 7, 2026) https://developers.openai.com/api/docs/changelog.</p>
+<p>OpenAI Developers "API Key Settings" (Admin API reference. No date listed. Confirmed December 7, 2026) https://developers.openai.com/api/reference/resources/admin/subresources/organization/subresources/api_key_settings.</p>
+<p>Industry observers note that openAI Developers "Production best practices" (No date listed. Confirmed December 7, 2026) https://developers.openai.com/api/docs/guides/production-best-practices.</p>
+<p>GitHub "openai/terraform-provider-openai" docs/resources/organization_profile.md (OpenAI Terraform provider documentation. No date listed. Confirmed December 7, 2026) https://github.com/openai/terraform-provider-openai/blob/main/docs/resources/organization_profile.md.</p>
+<p>Sources indicate that gitHub "openai/terraform-provider-openai" docs/resources/organization_api_key_settings.md (OpenAI Terraform provider documentation. No date listed. Confirmed December 7, 2026) https://github.com/openai/terraform-provider-openai/blob/main/docs/resources/organization_api_key_settings.md.</p>
+<p>GitHub "openai/terraform-provider-openai" docs/resources/organization_service_tier_settings.md (OpenAI Terraform provider documentation. No date listed. Confirmed December 7, 2026) https://github.com/openai/terraform-provider-openai/blob/main/docs/resources/organization_service_tier_settings.md.</p>
+<p>OpenAI Developers "Admin APIs" (No date listed. Confirmed December 7, 2026) https://developers.openai.com/api/docs/guides/admin-apis.</p>
+<p>Sources indicate that openAI Developers "Service Tier Settings" (Admin API reference. No date listed. Confirmed December 7, 2026) https://developers.openai.com/api/reference/resources/admin/subresources/organization/subresources/service_tier_settings.</p>
+<p>Recent findings suggest that openAI Developers "API keys and service accounts" (No date provided. Confirmed December 7, 2026) https://developers.openai.com/api/docs/guides/api-keys.</p>
+<p>Recent findings suggest that openAI Developers "Fast mode" (No date provided. Confirmed December 7, 2026) https://developers.openai.com/api/docs/guides/fast-mode.</p>
+<p>OpenAI Developers "Ultrafast mode" (No date provided. Confirmed December 7, 2026) https://developers.openai.com/api/docs/guides/ultrafast-mode.</p>
+<p>OpenAI Developers "Flex processing" (No date provided. Confirmed December 7, 2026) https://developers.openai.com/api/docs/guides/flex-processing.</p>
+<p id="sec-end-11493">Sources indicate that openAI Developers "Error codes" (No date provided. Confirmed December 7, 2026) https://developers.openai.com/api/docs/guides/error-codes.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="openai-admin-api-allows-changing-3-organization-settings-new-api--10371.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">OpenAI Admin API allows changing 3 organization settings: new API key creation can be disabled separately for two types, while existing keys remain unaffected</a></li><li><a href="ai-in-media-entertainment-global-market-report-2026-2034-solution-10433.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">AI in Media &amp; Entertainment Global Market Report 2026-2034: Solutions, Applications, Country Forecasts, Tech giant Analysis | Copyright, Privacy and Infrastructure Remain Key ...</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b1a947479ad4358adcbe167f1fca120&amp;url=https%3a%2f%2fnote.com%2ftechno_news%2fn%2fn6778270d9b63%3fhl%3den&amp;c=3323095045079301630&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="openai-anthropic-accelerate-post-quantum-shift-to-h1-2027-after-c-11494.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #11494. OpenAI, Anthropic accelerate post-quantum shift to H1 2</a></div>
+        <div><a href="breaking-trying-out-official-usage-reading-how-google-and-openai--11492.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #11492. Breaking: Trying Out Official Usage | Reading How Googl &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="openai-admin-api-allows-changing-3-organization-settings-new-api--10371.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #10371. OpenAI Admin API allows changing 3 organization settings: new API key creation can be disabled separately for two types, while existing keys remain unaffected
+        </a>
+        
+        <a href="ai-in-media-entertainment-global-market-report-2026-2034-solution-10433.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #10433. AI in Media & Entertainment Global Market Report 2026-2034: Solutions, Applications, Country Forecasts, Tech giant Analysis | Copyright, Privacy and Infrastructure Remain Key ...
+        </a>
+        
+        <a href="tech-report-warning-against-over-reliance-on-ai-a-multichannel-ap-12530.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #12530. Tech Report: Warning against over-reliance on AI: A multichannel approach and end-to-end smartphone experiences are key to future CX strategies
+        </a>
+        
+        <a href="tech-report-i-disabled-windows-11s-memory-integrity-to-boost-fps--12498.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #12498. Tech Report: I disabled Windows 11's Memory Integrity to boost FPS, but I barely noticed a difference
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="gold-price-today-wednesday-december-9-2026-gold-prices-open-lower-12741.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12741. Gold price today, Wednesday, December 9, 2026: Gold prices open lower ahead of widely expected Fed decision</a></li><li style="margin-bottom:5px;"><a href="gold-hits-three-week-high-as-fed-chairman-warshs-remarks-weigh-on-12740.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12740. Gold hits three-week high as Fed Chairman Warsh&#x27;s remarks weigh on yields</a></li><li style="margin-bottom:5px;"><a href="gold-silver-prices-in-focus-as-fed-unveils-policy-today-two-possi-12739.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12739. Gold, silver prices in focus as Fed unveils policy today; two possible outcomes and their impact decoded</a></li><li style="margin-bottom:5px;"><a href="gold-prices-today-thursday-december-10-2026-gold-prices-open-at-h-12738.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12738. Gold prices today, Thursday, December 10, 2026: Gold prices open at highest point since Nov. 17 following Fed rate hike</a></li><li style="margin-bottom:5px;"><a href="industry-news-gold-price-today-tuesday-december-8-2026-gold-price-12737.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12737. Industry News: Gold price today, Tuesday, December 8, 2026: Gold prices open lower ahead of Fed meeting later today</a></li><li style="margin-bottom:5px;"><a href="the-central-banks-buying-and-selling-the-most-gold-in-october-202-12736.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12736. The Central Banks Buying and Selling the Most Gold in October 2026</a></li><li style="margin-bottom:5px;"><a href="industry-news-the-price-of-gold-today-dec-10-2026-and-the-best-pl-12735.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12735. Industry News: The price of gold today, Dec. 10, 2026 — and the best places to buy</a></li><li style="margin-bottom:5px;"><a href="artemis-gold-drills-142-metres-of-066-gt-gold-in-deep-drilling-12734.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12734. Artemis Gold Drills 142 Metres of 0.66 g/t Gold In Deep Drilling</a></li><li style="margin-bottom:5px;"><a href="gold-todays-forecast-128-tue-yesterdays-dip-buy-at-hit-its-take-p-12733.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12733. [GOLD Today&#x27;s Forecast] 12/8 (Tue) Yesterday&#x27;s dip buy at ① hit its take-profit. Where to pick it up after the pullback from the latest high? The main target is $3,730–$3,740</a></li><li style="margin-bottom:5px;"><a href="gold-price-forecast-2026-27-bullion-under-pressure-as-us-producti-12732.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12732. Gold Price Forecast 2026-27: Bullion under Pressure as US Productivity surges 4.9pc</a></li><li style="margin-bottom:5px;"><a href="new-common-sense-in-the-4200-era-decoding-structural-changes-in-t-12731.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12731. [New Common Sense in the $4,200 Era] Decoding Structural Changes in the Gold Market from the World Gold Council (WGC) &quot;Gold Demand Trends: Q3 2026&quot;</a></li><li style="margin-bottom:5px;"><a href="gold-rebounds-as-weak-jobs-report-complicates-fed-outlook-12730.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12730. Gold Rebounds as Weak Jobs Report Complicates Fed Outlook</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

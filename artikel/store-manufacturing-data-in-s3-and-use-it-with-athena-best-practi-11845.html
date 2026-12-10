@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store Manufacturing Data in S3 and Use It with Athena: Best Practices for the AI Era Seen at AWS re:Invent 2026</title>
+    <meta name="description" content="Among the announcements at AWS re:Invent 2026, one that engineers involved in manufacturing data utilization should pay attention to is the DuckDB support ">
+    <meta name="keywords" content="store, manufacturing, data, athena, best, practices">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/store-manufacturing-data-in-s3-and-use-it-with-athena-best-practi-11845.html">
+    <meta property="og:title" content="Store Manufacturing Data in S3 and Use It with Athena: Best Practices for the AI Era Seen at AWS re:Invent 2026">
+    <meta property="og:description" content="Among the announcements at AWS re:Invent 2026, one that engineers involved in manufacturing data utilization should pay attention to is the DuckDB support ">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/345347071/rectangle_large_type_2_efcb4dd1cb29bd06bbbf62c7031dd249.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/store-manufacturing-data-in-s3-and-use-it-with-athena-best-practi-11845.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Store Manufacturing Data in S3 and Use It with Athena: Best Practices for the AI Era Seen at AWS re:Invent 202", "image": ["https://assets.st-note.com/production/uploads/images/345347071/rectangle_large_type_2_efcb4dd1cb29bd06bbbf62c7031dd249.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-05T13:30:00", "dateModified": "2026-12-10T13:02:13.487717", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/store-manufacturing-data-in-s3-and-use-it-with-athena-best-practi-11845.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua5menit/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "Store Manufacturing Data in S3 and Use It with Athena: Best Practices for the AI Era Seen at AWS re:Invent 202", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/store-manufacturing-data-in-s3-and-use-it-with-athena-best-practi-11845.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Store Manufacturing Data in S3 and Use It with Athena: Best Practices for the AI?", "acceptedAnswer": {"@type": "Answer", "text": "Among the announcements at AWS re:Invent 2026, one that engineers involved in manufacturing data utilization should pay attention to is the DuckDB support for Amazon Athena. As generative AI lowers the barrier to creating analytical code and applications, the value of data unique to a manufacturer i"}}, {"@type": "Question", "name": "What are the key details about Store Manufacturing Data in S3 and Use It with Athena: Best Practices for the AI?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that on December 1, 2026, AWS revealed a preview of Athena powered by the open-source analysis engine DuckDB. This also applies to the Tokyo region. According to AWS, compared to the Athena engine v3, it is expected to be up to 2 times faster and reduce costs by up to 50% for qu"}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-05T13:30:00">
+    <meta property="article:modified_time" content="2026-12-10T13:02:13.487717">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Store Manufacturing Data in S3 and Use It with Athena: Best Practices for the AI Era Seen at AWS re:Invent 2026">
+    <meta name="twitter:description" content="Among the announcements at AWS re:Invent 2026, one that engineers involved in manufacturing data utilization should pay attention to is the DuckDB support ">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/345347071/rectangle_large_type_2_efcb4dd1cb29bd06bbbf62c7031dd249.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Store Manufacturing Data in S3 and Use It with Athena: Best Practices for the AI Era Seen at AWS re:Invent 2026</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 05 Dec 2026 &bull; ⏱️ 9 min read (1834 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Store Manufacturing Data in S3 and Use It with Athena: Best Practices for the AI Era Seen at AWS re:Invent 2026%20https://railfansday.github.io/artikelsemua5menit/artikel/store-manufacturing-data-in-s3-and-use-it-with-athena-best-practi-11845.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Store Manufacturing Data in S3 and Use It with Athena: Best Practices for the AI Era Seen at AWS re:Invent 2026&url=https://railfansday.github.io/artikelsemua5menit/artikel/store-manufacturing-data-in-s3-and-use-it-with-athena-best-practi-11845.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Among the announcements at AWS re:Invent 2026, one that engineers involved in manufacturing data utilization should pay attention to is the DuckDB support for Amazon Athena.</li><li style='margin-bottom:6px;'>It has been revealed that on December 1, 2026, AWS revealed a preview of Athena powered by the open-source analysis engine DuckDB.</li><li style='margin-bottom:6px;'>Another point of interest is that you can prototype SQL with local DuckDB and then scale up by executing the corresponding processing in Athena.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-11845"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-11845"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-11845"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Store Manufacturing Data in S3 and Use It with Athena: Best Practices for the AI Era Seen at AWS re:Invent 2026" loading="lazy" src="https://assets.st-note.com/production/uploads/images/345347071/rectangle_large_type_2_efcb4dd1cb29bd06bbbf62c7031dd249.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-11845">Among the announcements at AWS re:Invent 2026, one that engineers involved in manufacturing data utilization should pay attention to is the DuckDB support for Amazon Athena. As generative AI lowers the barrier to creating analytical code and applications, the value of data unique to a manufacturer increases. Equipment operating status, processing conditions, quality inspections, and maintenance records—how do we preserve this information generated daily in a format that future AI can use? In this article, taking AWS's upcoming announcement as a starting point, I will introduce a design that I would make my first choice as a history and analysis platform for the manufacturing industry. This is a design proposal based on public technology, not a case study of a specific company.</p>
+<p>It has been revealed that on December 1, 2026, AWS revealed a preview of Athena powered by the open-source analysis engine DuckDB. This also applies to the Tokyo region. According to AWS, compared to the Athena engine v3, it is expected to be up to 2 times faster and reduce costs by up to 50% for queries over 100GB. Distributed execution, result streaming via Apache Arrow, and Apache Iceberg v3 support were also announced.</p>
+<p>Another point of interest is that you can prototype SQL with local DuckDB and then scale up by executing the corresponding processing in Athena. The value of separating the location where data is stored from the engine that analyzes it is further enhanced. These performance figures are the upper limits declared by AWS and are not achieved in all queries. This article does not perform performance measurements in a real environment.</p>
+<p>The official AWS Japanese announcement and the organization of data platforms for agents unveiled at re:Invent are also helpful references.</p>
+<p>In the manufacturing industry, the basic approach is to determine the purpose of analysis and collect the necessary data for it. However, you cannot re-acquire the equipment state at the time after an abnormality has occurred. Even if future analysis themes are not yet determined, it is vital to decide on the purpose of storage, confidentiality, and retention period, and then prioritize the accumulation of information that is difficult to re-acquire.</p>
+<p>Temperature, vibration, current, pressure: Predictive maintenance, anomaly detection.</p>
+<p>Operation, stop, and alarm history: Stop causes, improvement of equipment utilization rate.</p>
+<p>Processing conditions and setting changes: Quality improvement, condition optimization.</p>
+<p>Quality inspection by lot: Defect factors, traceability.</p>
+<p>Maintenance records and replacement parts: Review of maintenance cycles.</p>
+<p>Energy measurement: Unit consumption, improvement of peak power.</p>
+<p>AI analysis and judgment history: Model evaluation, reproduction of improvements.</p>
+<p>Recent findings suggest that for example, if you can identify a lot with increased defects and analyze the temperature, vibration, equipment setting changes, and recent maintenance history corresponding to the processing time of that lot, you can narrow down the candidate causes that are difficult to find with individual data alone. It is necessary to confirm the correspondence between lots, equipment, and processes, rather than concluding the cause based solely on the proximity of time.</p>
+<p>Sources indicate that the basic configuration is to store data acquired from factory equipment and business systems in S3, convert the data for analysis into Parquet, register the table definition in the Glue Data Catalog, and reference it from Athena using SQL. DuckDB is used when trying out small amounts of data locally. You can start without assuming that a dedicated analysis database is always running, and you can review the storage and calculation methods individually later.</p>
+<p>AWS's reference architecture for the manufacturing industry also includes a configuration that integrates OT and IT data, stores original and processed data in S3, and connects it to analysis and machine learning. The following is a design proposal for introducing this concept on a small scale.</p>
+<p>S3: Storage for history and original documents.</p>
+<p>Parquet: Storing data for analysis in a typed, columnar format.</p>
+<p>Glue Data Catalog: Managing schemas, partitions, and locations.</p>
+<p>Athena: Serverless SQL analysis.</p>
+<p>DuckDB: Local analysis and SQL prototyping.</p>
+<p>It has been revealed that if you use a configuration where you save original CSV or JSON files and only convert them to Parquet for analysis, you can still use the originals if you need to change preprocessing and recalculate. Parquet makes it easy to read only the necessary columns, and compression can sometimes reduce storage and read volumes. The compression ratio depends on the content of the data.</p>
+<p>Store received originals in Raw, data with unified times, units, and equipment identifiers in Standardized, and aggregations, features, and AI analysis results in Analytics. Raw is used for reprocessing and auditing, Standardized for joining multiple data sources, and Analytics for streamlining analysis by people and AI. Design the retention period, access rights, and deletion conditions for each layer individually.</p>
+<p>For example, configure the keys on S3 as follows. The dates are an example classified by event time in UTC. If the daily reports from the site are in Japan Standard Time, clearly define the conversion between business days and UTC to ensure they are not confused.</p>
+<p>Recent findings suggest that consider a design where the date is the base partition and factory ID or equipment ID are initially held as columns. Check the query filtering conditions and data volume, and add partitions such as factory or time units only when necessary. The AWS data optimization guide also recommends selecting keys that fit frequently used queries, using columnar formats, and avoiding the excessive generation of small files.</p>
+<p id="sec-mid-11845">In a recent development, 1. Separate storage and analysis. Use S3 as the history foundation so that you do not have to recreate originals when changing analysis engines.</p>
+<p>Sources indicate that 2. Separate occurrence time, reception time, and availability time. Because there are delays or inspection results corrected at a later date, ensure that information not available at the time is not mixed in when evaluating prediction accuracy for a past point in time.</p>
+<p>Recent findings suggest that 3. Define common IDs. Manage factories, equipment, lots, measurement items, units, and master versions to link information obtained from different systems.</p>
+<p>4. Do not overwrite easily. Keep changes and corrections to setting values and inspection standards as history. For personal and confidential information, also implement deletion in accordance with laws, contracts, and storage purposes.</p>
+<p>According to recent reports, 5. Batch a certain amount of data into Parquet. Avoid one file per sensor record, and choose buffering and compaction according to size and latency requirements. If frequent updates or deletions are necessary, also consider table formats like Iceberg.</p>
+<p>Industry observers note that 6. Record data quality. Inspect for missing values, duplicates, units, time synchronization, and schema versions, and ensure they can be isolated or reprocessed. Do not equate the absence of a record with zero or normal status.</p>
+<p>7. Determine objectives and permissions first. Define data owners, least privilege, encryption, auditing, retention periods, and budget. Separate those who can access raw data from those who can only use aggregated results.</p>
+<p>According to recent reports, for example, assume a standardized sensor table, sensor_readings, is registered in the Glue Data Catalog, with dt as a STRING-type date partition, and equipment_id and temperature_c as columns. Here is an example of using Athena v3 SQL to retrieve the average, maximum, and valid count of temperatures by specified date and equipment. This is sample SQL and not an execution result in an actual AWS environment.</p>
+<p>Industry observers note that the key is to filter the date partition in the WHERE clause and select only the necessary columns. In a real environment, compare the expected count with the missing count, and measure the scan volume, execution time, and query costs. While designing to reduce scan volume in Athena v3 helps improve costs, the cost and control methods for the DuckDB preview are not necessarily the same.</p>
+<p>In a recent development, when using AI to determine equipment anomalies, associate not only the anomaly/no-anomaly results but also the target equipment, analysis time, reference to input data, version of the model/prompt used, output, data presented as evidence, the person who verified it, and subsequent performance labels. Record as much as necessary, and appropriately process any confidential information contained in inputs or outputs before storage.</p>
+<p>This allows you to evaluate whether missed detections or false alarms have increased in past anomaly cases when changing models in the future. However, it is important not to treat AI output as ground truth data as-is, but to distinguish it from human verification and actual results. A mechanism where data accumulation leads to analysis, improvement, and re-evaluation is the foundation of AI utilization.</p>
+<p>Recent findings suggest that limit the initial target to one piece of equipment, one type of sensor log, and quality data, and build the entire process of original storage, Parquet conversion, catalog registration, and SQL analysis. Next, check for missing data detection, reprocessing, scan volume, storage costs, permissions, and auditing before increasing the number of equipment or data types. Decide whether to adopt the newly introduced engine after evaluating result consistency with v3, performance, cost, and operational constraints using this fixed data.</p>
+<p>As of December 6, 2026, the DuckDB version of Athena is in preview. There are limitations regarding tables in S3 locations registered in Lake Formation, cross-region S3 reading, query result reuse, query termination due to traditional byte scan limits, and some Iceberg maintenance operations. I recommend maintaining existing production operations with v3 and trying the new engine in a validation workgroup. Use S3/Athena for analysis and historical purposes, and leave millisecond-level equipment control or high-frequency business transactions to appropriate dedicated systems like PLCs or existing databases.</p>
+<p>Sources indicate that store data in S3, format it for easy analysis with Parquet, and use it in Athena when needed. Even considering the announcements at re:Invent 2026, I believe this simple configuration is one of the most powerful best practices for starting a long-term historical and analytical foundation for manufacturing.</p>
+<p>AI models and analysis algorithms will continue to evolve. However, yesterday's equipment status, processing conditions, quality inspections, and events that occurred on the shop floor cannot necessarily be recaptured today. Do not wait for AI to evolve; accumulate data that future AI can use starting now. That is the data strategy that supports AI utilization in manufacturing.</p>
+<p>If you want to systematically understand not just the technology for collecting data, but the design from collection, storage, and provision to quality management, "Fundamentals of Data Engineering" by Joe Reis and Matt Housley (O'Reilly Japan) is a good reference. First, you can check the scope you can learn at the publisher's introduction.</p>
+<p>View "Fundamentals of Data Engineering" on Amazon.</p>
+<p>If you want to compare learning books related to AI, data, and development, please also refer to Book Media Tech.</p>
+<p>AWS What's Latest: Amazon Athena powered by DuckDB.</p>
+<p>AWS Official Blog: Analytics in the Agent Era and DuckDB.</p>
+<p>Limitations of Athena for DuckDB.</p>
+<p>AWS Data Lake Architecture for Manufacturing.</p>
+<p>Zenn Article by Tomoya Kitayama: Time-Series Data Lake with DuckDB × S3.</p>
+<p>#AWS #reInvent #Athena #DuckDB #S3 #DataEngineering #ManufacturingDX #GenerativeAI #SmartFactory.</p>
+<p id="sec-end-11845">*As an Amazon Associate, light_arnica2159 earns from qualifying purchases.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="aws-rethinks-enterprise-security-and-data-architecture-for-the-ag-7923.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">AWS rethinks enterprise security and data architecture for the agentic AI era</a></li><li><a href="aws-bets-its-next-cloud-era-on-ai-agents-at-reinvent-7768.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">AWS bets its next cloud era on AI agents at re:Invent</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b1aa2d44dad4fe09a10fe4b7e2092f2&amp;url=https%3a%2f%2fnote.com%2flight_arnica2159%2fn%2fnb99e05c38b82%3fhl%3den&amp;c=1242378246646850488&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="the-10-coolest-ai-tools-and-agentic-products-of-2026-11846.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #11846. The 10 Coolest AI Tools And Agentic Products Of 2026</a></div>
+        <div><a href="a-deep-dive-into-5-copy-paste-prompts-for-ai-in-side-hustles-incl-11844.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #11844. A Deep Dive into 5 Copy-Paste Prompts for AI in Side Hu &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="breaking-6-best-free-data-recovery-software-comparing-limitations-12468.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #12468. Breaking: 6 Best Free Data Recovery Software! Comparing Limitations of Free Versions with Unlimited Use
+        </a>
+        
+        <a href="aws-rethinks-enterprise-security-and-data-architecture-for-the-ag-7923.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #7923. AWS rethinks enterprise security and data architecture for the agentic AI era
+        </a>
+        
+        <a href="cloud-data-security-best-practices-for-protecting-business-data-i-7831.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #7831. Cloud Data Security: Best Practices for Protecting Business Data in the Cloud
+        </a>
+        
+        <a href="aws-bets-its-next-cloud-era-on-ai-agents-at-reinvent-7768.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #7768. AWS bets its next cloud era on AI agents at re:Invent
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="gold-price-today-wednesday-december-9-2026-gold-prices-open-lower-12741.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12741. Gold price today, Wednesday, December 9, 2026: Gold prices open lower ahead of widely expected Fed decision</a></li><li style="margin-bottom:5px;"><a href="gold-hits-three-week-high-as-fed-chairman-warshs-remarks-weigh-on-12740.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12740. Gold hits three-week high as Fed Chairman Warsh&#x27;s remarks weigh on yields</a></li><li style="margin-bottom:5px;"><a href="gold-silver-prices-in-focus-as-fed-unveils-policy-today-two-possi-12739.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12739. Gold, silver prices in focus as Fed unveils policy today; two possible outcomes and their impact decoded</a></li><li style="margin-bottom:5px;"><a href="gold-prices-today-thursday-december-10-2026-gold-prices-open-at-h-12738.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12738. Gold prices today, Thursday, December 10, 2026: Gold prices open at highest point since Nov. 17 following Fed rate hike</a></li><li style="margin-bottom:5px;"><a href="industry-news-gold-price-today-tuesday-december-8-2026-gold-price-12737.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12737. Industry News: Gold price today, Tuesday, December 8, 2026: Gold prices open lower ahead of Fed meeting later today</a></li><li style="margin-bottom:5px;"><a href="the-central-banks-buying-and-selling-the-most-gold-in-october-202-12736.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12736. The Central Banks Buying and Selling the Most Gold in October 2026</a></li><li style="margin-bottom:5px;"><a href="industry-news-the-price-of-gold-today-dec-10-2026-and-the-best-pl-12735.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12735. Industry News: The price of gold today, Dec. 10, 2026 — and the best places to buy</a></li><li style="margin-bottom:5px;"><a href="artemis-gold-drills-142-metres-of-066-gt-gold-in-deep-drilling-12734.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12734. Artemis Gold Drills 142 Metres of 0.66 g/t Gold In Deep Drilling</a></li><li style="margin-bottom:5px;"><a href="gold-todays-forecast-128-tue-yesterdays-dip-buy-at-hit-its-take-p-12733.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12733. [GOLD Today&#x27;s Forecast] 12/8 (Tue) Yesterday&#x27;s dip buy at ① hit its take-profit. Where to pick it up after the pullback from the latest high? The main target is $3,730–$3,740</a></li><li style="margin-bottom:5px;"><a href="gold-price-forecast-2026-27-bullion-under-pressure-as-us-producti-12732.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12732. Gold Price Forecast 2026-27: Bullion under Pressure as US Productivity surges 4.9pc</a></li><li style="margin-bottom:5px;"><a href="new-common-sense-in-the-4200-era-decoding-structural-changes-in-t-12731.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12731. [New Common Sense in the $4,200 Era] Decoding Structural Changes in the Gold Market from the World Gold Council (WGC) &quot;Gold Demand Trends: Q3 2026&quot;</a></li><li style="margin-bottom:5px;"><a href="gold-rebounds-as-weak-jobs-report-complicates-fed-outlook-12730.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12730. Gold Rebounds as Weak Jobs Report Complicates Fed Outlook</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
