@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latest Update: Your Synology NAS is still running a 2023 Docker engine, and one change fixes it</title>
+    <meta name="description" content="Sources indicate that my Synology DS1621xs+ says its Container Manager package is up to date. Version 24.0.2-1707 landed in November, and Package Center ha">
+    <meta name="keywords" content="synology, still, running, docker, engine, change">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-your-synology-nas-is-still-running-a-2023-docker-en-14961.html">
+    <meta property="og:title" content="Latest Update: Your Synology NAS is still running a 2023 Docker engine, and one change fixes it">
+    <meta property="og:description" content="Sources indicate that my Synology DS1621xs+ says its Container Manager package is up to date. Version 24.0.2-1707 landed in November, and Package Center ha">
+    <meta property="og:image" content="https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/synology-container-manager-window-open.jpg?w=1600&h=900&fit=crop">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-your-synology-nas-is-still-running-a-2023-docker-en-14961.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Latest Update: Your Synology NAS is still running a 2023 Docker engine, and one change fixes it", "image": ["https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/synology-container-manager-window-open.jpg?w=1600&h=900&fit=crop"], "datePublished": "2026-12-11T18:00:22Z", "dateModified": "2026-12-12T03:29:25.130101", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-your-synology-nas-is-still-running-a-2023-docker-en-14961.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua5menit/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Latest Update: Your Synology NAS is still running a 2023 Docker engine, and one change fixes it", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-your-synology-nas-is-still-running-a-2023-docker-en-14961.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Latest Update: Your Synology NAS is still running a 2023 Docker engine, and one ?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that my Synology DS1621xs+ says its Container Manager package is up to date. Version 24.0.2-1707 landed in November, and Package Center has nothing newer to offer. The catch is in that first number, because 24.0.2 is the Docker Engine version, and Docker shipped it in May 2023. If y"}}, {"@type": "Question", "name": "What are the key details about Latest Update: Your Synology NAS is still running a 2023 Docker engine, and one ?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, docker has moved on by five major versions since then, and modern containers are starting to notice. Synology's outdated Container Manager has been a sore spot for a while, so I stopped waiting and swapped the engine myself. It took under an hour, it survived a reboot, and o"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-11T18:00:22Z">
+    <meta property="article:modified_time" content="2026-12-12T03:29:25.130101">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Latest Update: Your Synology NAS is still running a 2023 Docker engine, and one change fixes it">
+    <meta name="twitter:description" content="Sources indicate that my Synology DS1621xs+ says its Container Manager package is up to date. Version 24.0.2-1707 landed in November, and Package Center ha">
+    <meta name="twitter:image" content="https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/synology-container-manager-window-open.jpg?w=1600&h=900&fit=crop">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Latest Update: Your Synology NAS is still running a 2023 Docker engine, and one change fixes it</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 11 Dec 2026 &bull; ⏱️ 7 min read (1387 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Latest Update: Your Synology NAS is still running a 2023 Docker engine, and one change fixes it%20https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-your-synology-nas-is-still-running-a-2023-docker-en-14961.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Latest Update: Your Synology NAS is still running a 2023 Docker engine, and one change fixes it&url=https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-your-synology-nas-is-still-running-a-2023-docker-en-14961.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Sources indicate that my Synology DS1621xs+ says its Container Manager package is up to date.</li><li style='margin-bottom:6px;'>In a recent development, docker has moved on by five major versions since then, and modern containers are starting to notice.</li><li style='margin-bottom:6px;'>Recent findings suggest that synology moved its Docker package to Docker Engine 24.0.2 as a beta in May 2024, and Docker Engine 24.0 reached end of life on June 8, 2024, eleven days later.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-14961"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-14961"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-14961"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Latest Update: Your Synology NAS is still running a 2023 Docker engine, and one change fixes it" loading="lazy" src="https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/synology-container-manager-window-open.jpg?w=1600&amp;h=900&amp;fit=crop" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-14961">Sources indicate that my Synology DS1621xs+ says its Container Manager package is up to date. Version 24.0.2-1707 landed in November, and Package Center has nothing newer to offer. The catch is in that first number, because 24.0.2 is the Docker Engine version, and Docker shipped it in May 2023. If you run Docker containers on your Synology NAS, that's the engine every one of them sits on, and nothing in DSM tells you.</p>
+<p>In a recent development, docker has moved on by five major versions since then, and modern containers are starting to notice. Synology's outdated Container Manager has been a sore spot for a while, so I stopped waiting and swapped the engine myself. It took under an hour, it survived a reboot, and on my NAS it cost me exactly one feature I can live without.</p>
+<p>Recent findings suggest that synology moved its Docker package to Docker Engine 24.0.2 as a beta in May 2024, and Docker Engine 24.0 reached end of life on June 8, 2024, eleven days later. The package came out of beta in February 2025, and every release since has kept the same engine. Synology's own release notes list 24.0.2-1606, 24.0.2-1706, and 24.0.2-1707, with fixes for things like adding images from a URL and Web Station version updates. None of them touch the engine.</p>
+<p>In a recent development, my NAS is on DSM 7.4.1-90080 Patch 2, the latest it can get. Here's what docker version reported before I touched anything:.</p>
+<p>Server:Engine:Version: 24.0.2API version: 1.43 (minimum version 1.12)Go version: go1.20.4Built: Wed Oct 28 06:12:00 2026containerd:Version: v1.7.1runc:Version: v1.1.7.</p>
+<p>According to recent reports, look at that build date. Synology recompiled this engine six weeks ago, using a Go toolchain from 2023, so the package looks fresh while the code inside is not. The runc version is worth a second glance too, because the Leaky Vessels container breakout (CVE-2024-21626) affects runc up to 1.1.11 and was fixed in 1.1.12. Synology may well have backported that patch, but I couldn't find an advisory saying so either way, and a version string inside the affected range isn't reassuring.</p>
+<p>In a recent development, every Docker Engine speaks a range of API versions, and 24.0.2 tops out at 1.43. Anything built for Docker 25 or newer can ask for 1.44 or higher, and a 2023 engine simply refuses. I asked my NAS for API 1.44 directly over its Docker socket:.</p>
+<p>curl -s --unix-socket /var/run/docker.sock http://localhost/v1.44/version{"message":"client version 1.44 is too fresh. Maximum supported API version is 1.43"}.</p>
+<p>Sources indicate that that exact message is all over GitHub. Nextcloud's HaRP fails to register on Synology with it, according to its matter tracker, and the reporter found that setting DOCKER_API_VERSION=1.43 didn't help. Linuxserver's SWAG container logged a version of it every minute for one Synology user running its Docker mods.</p>
+<p>Sources indicate that but here's why most Synology owners never notice. Docker's own command-line tool is polite about it. I ran the current Docker CLI, version 29.10.2, in a container against the old engine, and it quietly stepped down with a note reading "API version: 1.43 (downgraded from 1.57)". It did the same even when I pinned it to 1.44 with DOCKER_API_VERSION. So everything looks fine in a terminal, right up until an app that hard-codes a newer API path refuses to start.</p>
+<p>It has been revealed that the fix is telnetdoogie's synology-docker, an unofficial script that downloads the official Docker Engine and Docker Compose binaries, backs up Synology's versions, and swaps them in. Synology doesn't support it, and the README says as much, so back up anything you care about first. The README says it was live-tested on DSM 7.4.1, though the current revision hadn't been retested on a real NAS. The revision I used was three days old, so consider this one NAS's worth of retesting.</p>
+<p id="sec-mid-14961">Sources indicate that DSM doesn't ship git, so I grabbed the repo as a tarball over SSH and ran the bundled preflight check first. Every check passed, so I started the upgrade: sudo ./syno_docker_update.sh update.</p>
+<p>It picks the latest releases at run time, which meant Docker 29.10.2 and Docker Compose 5.8.1, up from Compose 2.20.1. It then backed up the old binaries, downloaded the kernel modules Docker 28 and newer use for their hardened firewall rules, added a systemd drop-in so they load before Docker starts, and loaded an AppArmor profile. Container Manager restarted cleanly, and my test container came back up on its own.</p>
+<p>Server: Docker Engine - CommunityEngine:Version: 29.10.2API version: 1.57 (minimum version 1.40)Go version: go1.27.5containerd:Version: v2.4.3runc:Version: 1.5.3.</p>
+<p>Sources indicate that the same API 1.44 request that failed before now returns a full answer. The script's own network test passed 7 of 7 checks both before and after, covering container isolation, published ports, and outbound traffic. And a full reboot later, the NAS was still on Docker 29.10.2.</p>
+<p>Synology's engine logs containers through its own `db` driver, which newer Docker doesn't have. The script won't run the revision until every container is on Docker's `local` driver, so the first step is: sudo ./syno_docker_update.sh logger.</p>
+<p>In a recent development, that changes the default, but existing containers keep the driver they were created with, so they need recreating. Compose projects just need a forced recreate. For containers made by hand, the script prints a best-guess docker run command, and the guess for my iperf3 test container left out --network host. Running it as printed would have moved a host-network container onto Docker's default bridge without a word, so check every suggestion with docker inspect before you trust it.</p>
+<p>Recent findings suggest that container Manager still lists my containers, and stopping and restarting them from DSM works fine. The Log tab doesn't, and it now shows "no logs available" for everything. The logs are still there, and docker logs in a terminal prints them, but Container Manager's viewer comes up empty. The script's README warns that the UI won't work reliably for viewing logs after the upgrade, so it's not a surprise, just a trade.</p>
+<p>According to recent reports, package Center gets confused, too. It still reports Container Manager 24.0.2-1707 after the swap, so the version number that used to oversell the engine now undersells it. That also means you should turn off automatic updates for Container Manager in Package Center, because a future Synology update could put 24.0.2 back. I haven't seen that happen yet, but I'd rather not find out the hard way.</p>
+<p>Newer Docker changed the minimum API version went from 1.12 to 1.40, so anything ancient that hardcodes an older API will now fail the other way. The original container Watchtower is the known example, which sent API 1.25 and got turned away once Docker 29 raised its minimum to 1.44.</p>
+<p>It has been revealed that the bigger limit is under the engine. My NAS still runs kernel 4.4.302+ with cgroup v1, and Docker 29 now prints a warning about it: support for cgroup v1 is deprecated and "planned to be removed by no later than May 2029." Docker's tracking glitch frames May 2029 as the earliest that maintained support ends, but either way the countdown has started. No script can fix that, because the kernel comes from DSM. If you'd rather not touch system binaries at all, running Docker inside a Virtual Machine Manager VM or moving containers to a separate box, like a Proxmox server, sidesteps the whole thing.</p>
+<p>Synology has had two and a half years to move past Docker 24.0.2, and every Container Manager upgrade so far has come with the same engine. Swapping it myself took under an hour, including a reboot, and the only thing I lost was a Log tab I rarely open. If an app has ever refused to start on your NAS with "client version is too new", this is the fix.</p>
+<p id="sec-end-14961">It's still a workaround for Synology's job, and that cgroup v1 warning means DSM 7's kernel is on borrowed time either way. Until Synology updates both, keep the script's backup somewhere safe, leave Container Manager's auto-updates off, and send Synology a feature request. Oh, and while you're poking at Docker's plumbing, it's worth knowing how Docker bypasses your firewall silently on a typical Linux host. DSM handles it differently, and on my NAS the DSM firewall chain still sits ahead of Docker's rules after the swap.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="industry-news-one-chatgpt-query-uses-as-much-electricity-as-runni-12058.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: One ChatGPT query uses as much electricity as running a TV for 15 seconds: OpenAI</a></li><li><a href="household-premium-inflation-still-running-double-digit-fagen-says-14563.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Household premium inflation still running double digit, Fagen says</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b1cbf9462d9428c85aaee8b7506ec6c&amp;url=https%3a%2f%2fwww.xda-developers.com%2fyour-synology-nas-is-still-running-a-2023-docker-engine-and-one-change-fixes-it%2f&amp;c=16059957926447046019&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div></div>
+        <div><a href="industry-news-linkedin-runs-self-managed-kubernetes-across-500000-14960.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #14960. Industry News: LinkedIn Runs Self-Managed Kubernetes Ac &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="household-premium-inflation-still-running-double-digit-fagen-says-14563.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #14563. Household premium inflation still running double digit, Fagen says
+        </a>
+        
+        <a href="industry-news-household-premium-inflation-still-running-double-di-13866.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #13866. Industry News: Household premium inflation still running double digit, Fagen indicates
+        </a>
+        
+        <a href="industry-news-one-chatgpt-query-uses-as-much-electricity-as-runni-12058.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #12058. Industry News: One ChatGPT query uses as much electricity as running a TV for 15 seconds: OpenAI
+        </a>
+        
+        <a href="tech-report-introduction-to-docker-multi-stage-builds-how-to-redu-14959.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #14959. Tech Report: Introduction to Docker Multi-Stage Builds: How to Reduce Image Size (Python Edition)
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="latest-update-your-synology-nas-is-still-running-a-2023-docker-en-14961.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14961. Latest Update: Your Synology NAS is still running a 2023 Docker engine, and one change fixes it</a></li><li style="margin-bottom:5px;"><a href="industry-news-linkedin-runs-self-managed-kubernetes-across-500000-14960.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14960. Industry News: LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers</a></li><li style="margin-bottom:5px;"><a href="tech-report-introduction-to-docker-multi-stage-builds-how-to-redu-14959.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14959. Tech Report: Introduction to Docker Multi-Stage Builds: How to Reduce Image Size (Python Edition)</a></li><li style="margin-bottom:5px;"><a href="tech-report-the-10-coolest-ai-tools-and-agentic-products-of-2026-14958.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14958. Tech Report: The 10 Coolest AI Tools And Agentic Products Of 2026</a></li><li style="margin-bottom:5px;"><a href="tech-report-kubernetes-at-the-edge-from-cloud-native-to-resource--14957.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14957. Tech Report: Kubernetes At The Edge: From Cloud Native To Resource-Constrained Devices</a></li><li style="margin-bottom:5px;"><a href="latest-update-spectro-cloud-and-carahsoft-announce-spectro-clouds-14956.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14956. Latest Update: Spectro Cloud and Carahsoft Announce Spectro Cloud’s Achievement of FedRAMP Moderate Authorization for Its Infrastructure and Kubernetes Management Platform</a></li><li style="margin-bottom:5px;"><a href="sidero-labs-passes-150-trial-sign-ups-for-talos-director-ahead-of-14955.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14955. Sidero Labs passes 150 trial sign-ups for Talos Director ahead of general availability</a></li><li style="margin-bottom:5px;"><a href="tech-report-how-to-study-for-the-cloud-devops-engineer-exam-using-14954.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14954. Tech Report: How to Study for the Cloud DevOps Engineer Exam Using 4 Field Questions</a></li><li style="margin-bottom:5px;"><a href="bluemeteor-introduces-autonera-and-ushers-in-the-autonomous-era-o-14953.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14953. Bluemeteor Introduces Autonera™ and Ushers In the Autonomous Era of Enterprise Data</a></li><li style="margin-bottom:5px;"><a href="car-prices-to-tick-up-as-ai-data-centers-gobble-up-chips-needed-b-14952.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14952. Car prices to tick up as AI data centers gobble up chips needed by automakers</a></li><li style="margin-bottom:5px;"><a href="gaotu-techedu-reports-cybersecurity-breach-on-december-9-2026-aff-14951.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14951. Gaotu Techedu Reports Cybersecurity Breach on December 9, 2026, Affecting Business System Data</a></li><li style="margin-bottom:5px;"><a href="latest-update-ipm-comments-on-recent-ai-assisted-attacks-data-bre-14950.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14950. Latest Update: IPM Comments on Recent AI-Assisted Attacks, Data Breaches, and Cybersecurity Risks Faced Across the Industry and the Government</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

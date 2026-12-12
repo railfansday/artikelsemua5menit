@@ -7,187 +7,195 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/artikelsemua5menit/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 09:56:01 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:35:29 -0000</lastBuildDate>
     
         <item>
-            <title>Industry News: PPA and ASMP Announce Strategic Partnership to Strengthen Advocacy for Professional Photographers and Visual Creators</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-ppa-and-asmp-announce-strategic-partnership-to-stre-13906.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-ppa-and-asmp-announce-strategic-partnership-to-stre-13906.html</guid>
-            <description>The two leading photography associations in the nation unite to protect creators' rights, strengthen industry advocacy, and support the future of professional photography. Together, the organizations represent more than 42,000 photographers, videographers, filmmakers, and other v...</description>
+            <title>Latest Update: Your Synology NAS is still running a 2023 Docker engine, and one change fixes it</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-your-synology-nas-is-still-running-a-2023-docker-en-14961.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-your-synology-nas-is-still-running-a-2023-docker-en-14961.html</guid>
+            <description>Sources indicate that my Synology DS1621xs+ says its Container Manager package is up to date. Version 24.0.2-1707 landed in November, and Package Center has nothing newer to offer. The catch is in that first number, because 24.0.2 is the Docker Engine version, and Docker shipped ...</description>
         </item>
         <item>
-            <title>Latest Update: Chinese firms delay AI releases over cybersecurity concerns: Media</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-chinese-firms-delay-ai-releases-over-cybersecurity--13905.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-chinese-firms-delay-ai-releases-over-cybersecurity--13905.html</guid>
-            <description>The moves mark a significant shift in China’s AI ecosystem, which has been built on the philosophy of open models. Published Dec 08, 2026, 07:33 AM. HONG KONG – Chinese start-up MiniMax has postponed the release of parameters of its latest AI model for fear they could be used to ...</description>
+            <title>Industry News: LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-linkedin-runs-self-managed-kubernetes-across-500000-14960.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-linkedin-runs-self-managed-kubernetes-across-500000-14960.html</guid>
+            <description>InfoQ Homepage
+News
+LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers. Dec 10, 2026
+								
+								
+								
+									
+									2
+									min read. LinkedIn has described how it runs self-managed Kubernetes across more than 500,000 bare-metal servers. Its...</description>
         </item>
         <item>
-            <title>Trump Media faces $25 million margin call after Bitcoin drop, report states</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/trump-media-faces-25-million-margin-call-after-bitcoin-drop-repor-13904.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/trump-media-faces-25-million-margin-call-after-bitcoin-drop-repor-13904.html</guid>
-            <description>Trump Media &amp; Technology Group has had to put up an extra $25 million to back a Bitcoin-secured loan, just days after taking it out. According to Reuters, as reported by Gizmodo, the margin call is tied to a $200 million loan from Blockchain.com that uses Trump Media's Bitcoin ho...</description>
+            <title>Tech Report: Introduction to Docker Multi-Stage Builds: How to Reduce Image Size (Python Edition)</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-introduction-to-docker-multi-stage-builds-how-to-redu-14959.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-introduction-to-docker-multi-stage-builds-how-to-redu-14959.html</guid>
+            <description>I use Docker regularly, but since I recently started learning Kubernetes, I've become more conscious of "image size." If an image is large, both downloading and starting it become slow, which makes an even bigger difference in scenarios like Kubernetes where many containers are r...</description>
         </item>
         <item>
-            <title>Industry News: How Low Could Bitcoin Go Before Trump Media Faces Another Margin Call?</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-how-low-could-bitcoin-go-before-trump-media-faces-a-13903.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-how-low-could-bitcoin-go-before-trump-media-faces-a-13903.html</guid>
-            <description>The Crypto Desk desk. Editor: Sam Daodu. This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. According to recent reports, on November 30, 2026, Trump Media &amp; Technology Group (NASDAQ: DJT) ...</description>
+            <title>Tech Report: The 10 Coolest AI Tools And Agentic Products Of 2026</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-the-10-coolest-ai-tools-and-agentic-products-of-2026-14958.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-the-10-coolest-ai-tools-and-agentic-products-of-2026-14958.html</guid>
+            <description>From Anthropic, AWS, Microsoft and OpenAI to Portal26 and Singulr AI, CRN breaks down the 10 coolest AI tools and agentic products of 2026 that solution providers need to know about. Agentic AI innovation exploded in 2026 as tech giants Anthropic, Amazon Web Services, Microsoft a...</description>
         </item>
         <item>
-            <title>Trump Media’s $200M bitcoin loan: title transfer, no margin call</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/trump-medias-200m-bitcoin-loan-title-transfer-no-margin-call-13902.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/trump-medias-200m-bitcoin-loan-title-transfer-no-margin-call-13902.html</guid>
-            <description>Trump Media &amp; Technology Group (DJT) took out a $200 million bitcoin-backed loan from Blockchain.com on November 30 on terms that let the lender seize the pledged bitcoin with no margin call first. The loan agreement, filed with the Securities and Exchange Commission, transfers o...</description>
+            <title>Tech Report: Kubernetes At The Edge: From Cloud Native To Resource-Constrained Devices</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-kubernetes-at-the-edge-from-cloud-native-to-resource--14957.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-kubernetes-at-the-edge-from-cloud-native-to-resource--14957.html</guid>
+            <description>The interesting thing about Kubernetes at the edge is that it reflects a broader change in how we think about infrastructure. In a recent development, A friend of mine runs operations for a mid-sized retail chain. About two years ago, he called me with a problem that sounded simp...</description>
         </item>
         <item>
-            <title>Trump Media Indicates It Could Sell Bitcoin to Pay Loan Interest — How Much Would It Need To Sell?</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/trump-media-indicates-it-could-sell-bitcoin-to-pay-loan-interest--13901.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/trump-media-indicates-it-could-sell-bitcoin-to-pay-loan-interest--13901.html</guid>
-            <description>Trump Media named Bitcoin sales as one of four ways it could cover interest on $450 million in borrowing. A wallet linked to the Truth Social owner moved 1,773.8 BTC after its lender reportedly made margin calls. At $20,000 per Bitcoin, the low end of Haipo Yang's forecast, Trump...</description>
+            <title>Latest Update: Spectro Cloud and Carahsoft Announce Spectro Cloud’s Achievement of FedRAMP Moderate Authorization for Its Infrastructure and Kubernetes Management Platform</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-spectro-cloud-and-carahsoft-announce-spectro-clouds-14956.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-spectro-cloud-and-carahsoft-announce-spectro-clouds-14956.html</guid>
+            <description>SAN JOSE, Calif. and RESTON, Va., Dec. 07, 2026 (GLOBE NEWSWIRE) -- Spectro Cloud, a provider of AI infrastructure management software, and Carahsoft Technology Corp., The Trusted Government IT Solutions Provider®, today announced Spectro Cloud has achieved Federal Risk and Autho...</description>
         </item>
         <item>
-            <title>Tech Report: IBN Announces Latest Episode of The TechMediaWire Podcast featuring Dr. Muhammad Ali Khan, CEO of SuperQ Quantum Computing Inc.</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-ibn-announces-latest-episode-of-the-techmediawire-pod-13900.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-ibn-announces-latest-episode-of-the-techmediawire-pod-13900.html</guid>
-            <description>Sources indicate that AUSTIN, Texas, Dec. 09, 2026 (GLOBE NEWSWIRE) --  via IBN – IBN, a multifaceted communications organization engaged in connecting public companies to the investment community, is pleased to announce the release of the latest episode of The TechMediaWire Podc...</description>
+            <title>Sidero Labs passes 150 trial sign-ups for Talos Director ahead of general availability</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/sidero-labs-passes-150-trial-sign-ups-for-talos-director-ahead-of-14955.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/sidero-labs-passes-150-trial-sign-ups-for-talos-director-ahead-of-14955.html</guid>
+            <description>Talos Hypervisor reaches release candidate, and Yardi and The Ring Ring Company take the TalosCon stage Jan. 26-27, 2027. Recent findings suggest that SANTA BARBARA, Calif., Dec. 11, 2026 /PRNewswire/ -- Sidero Labs, a Yardi® company, today confirmed that Talos Director, its reso...</description>
         </item>
         <item>
-            <title>Industry News: Myseum.AI Details Post-Quantum Cryptography Peer-to-Peer Communications Platform, Privacy-First Social Media Progress and Path to Scale and Revenue in Letter to Shareholders</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-myseumai-details-post-quantum-cryptography-peer-to--13899.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-myseumai-details-post-quantum-cryptography-peer-to--13899.html</guid>
-            <description>CEO Darin Myman outlines post-quantum cryptography and AI-resistant messaging platform built on the Firm's patented encryption, blockchain, DRM and secure WebRTC technology. Federal call to accelerate post-quantum migration underscores demand for privacy-first communications. UPC...</description>
+            <title>Tech Report: How to Study for the Cloud DevOps Engineer Exam Using 4 Field Questions</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-how-to-study-for-the-cloud-devops-engineer-exam-using-14954.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-how-to-study-for-the-cloud-devops-engineer-exam-using-14954.html</guid>
+            <description>To study for the Google Cloud Professional Cloud DevOps Engineer exam, start by replacing the five domains in the exam guide with "questions asked in the field.". Next, solve the 50 free practice questions and count which questions you get stuck on. Finally, solve the practice ex...</description>
         </item>
         <item>
-            <title>Breaking: REMAPSEN urges African media leaders to make mental health a sustained public health priority</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/breaking-remapsen-urges-african-media-leaders-to-make-mental-heal-13898.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/breaking-remapsen-urges-african-media-leaders-to-make-mental-heal-13898.html</guid>
-            <description>The African Media Network for the Promotion of Health and Environment (REMAPSEN), Nigeria, has urged media leaders across Africa to make mental health a sustained public health and human rights issue, rather than limiting coverage to occasional awareness campaigns. The Deputy Nat...</description>
+            <title>Bluemeteor Introduces Autonera™ and Ushers In the Autonomous Era of Enterprise Data</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/bluemeteor-introduces-autonera-and-ushers-in-the-autonomous-era-o-14953.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/bluemeteor-introduces-autonera-and-ushers-in-the-autonomous-era-o-14953.html</guid>
+            <description>Autonera does the work of making enterprise data clean, complete and trusted: the foundation every business system and AI initiative depends on. Recent findings suggest that NAPERVILLE, Ill., Dec. 10, 2026 /PRNewswire/ -- Bluemeteor today introduced Autonera™, a platform that bri...</description>
         </item>
         <item>
-            <title>Latest Update: How a 1st-year agent used iPhone real estate videos to close 33 deals</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-how-a-1st-year-agent-used-iphone-real-estate-videos-13897.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-how-a-1st-year-agent-used-iphone-real-estate-videos-13897.html</guid>
-            <description>No videographer, no ad budget, no followers. See how iPhone real estate videos and a simple comment-for-details call to action turned views into clients. What if you could start from scratch in real estate with zero social media followers, no advertising budget and no professiona...</description>
+            <title>Car prices to tick up as AI data centers gobble up chips needed by automakers</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/car-prices-to-tick-up-as-ai-data-centers-gobble-up-chips-needed-b-14952.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/car-prices-to-tick-up-as-ai-data-centers-gobble-up-chips-needed-b-14952.html</guid>
+            <description>It has been revealed that anyone looking to buy a latest car could pay higher prices because of the global semiconductor shortage driven by AI data centers. It’s the latest knock-on effect of Big Tech’s fierce competition for the world’s limited chip production capacity. The aver...</description>
         </item>
         <item>
-            <title>Breaking: 2 Auto Parts Retailers to Watch as Vehicle Sales Slow and Costs Rise</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/breaking-2-auto-parts-retailers-to-watch-as-vehicle-sales-slow-an-13896.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/breaking-2-auto-parts-retailers-to-watch-as-vehicle-sales-slow-an-13896.html</guid>
-            <description>Industry observers note that the Zacks Automotive - Retail and Wholesale - Parts industry's outlook remains muted as slowing vehicle sales, rising investment needs and cost pressures weigh on growth and profitability. While an aging vehicle base could support replacement-parts de...</description>
+            <title>Gaotu Techedu Reports Cybersecurity Breach on December 9, 2026, Affecting Business System Data</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/gaotu-techedu-reports-cybersecurity-breach-on-december-9-2026-aff-14951.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/gaotu-techedu-reports-cybersecurity-breach-on-december-9-2026-aff-14951.html</guid>
+            <description>Marie Myers Executes Multiple Stock Transactions at Hewlett Packard En... Saba Capital Acquires 370,465 Shares of BlackRock TCP Capital Corp. at... Maeve C. Culloty Executes Sale of 3,695 HPE Shares Under 10b5-1 Plan A... Recent findings suggest that john F. Schultz Reports RSU V...</description>
         </item>
         <item>
-            <title>Latest Update: Zacks Industry Outlook Highlights Lithia and Group 1 Automotive</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-zacks-industry-outlook-highlights-lithia-and-group--13895.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-zacks-industry-outlook-highlights-lithia-and-group--13895.html</guid>
-            <description>Chicago, IL – December 10, 2026 – Today, Zacks Equity Research discusses Lithia Motors LAD and Group 1 Automotive GPI. Industry: Auto - Retail &amp; Wholesale. Link: https://www.zacks.com/commentary/3042363/auto-retail-industry-outlook-weakens-2-stocks-that-still-hold-promise. It has...</description>
+            <title>Latest Update: IPM Comments on Recent AI-Assisted Attacks, Data Breaches, and Cybersecurity Risks Faced Across the Industry and the Government</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-ipm-comments-on-recent-ai-assisted-attacks-data-bre-14950.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-ipm-comments-on-recent-ai-assisted-attacks-data-bre-14950.html</guid>
+            <description>IPM to Hold Cybersecurity Conference Call on December 16, 2026, at 4:30pm ET. It has been revealed that JERICHO, NY / ACCESS Newswire / December 8, 2026 / Intelligent Protection Management Corp. ("IPM," "we," "us," "our" or the "Company") (NASDAQ:IPM), a managed technology soluti...</description>
         </item>
         <item>
-            <title>AI, Biometrics and Cybersecurity to Reshape Retail and Hospitality by 2027: IDC</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/ai-biometrics-and-cybersecurity-to-reshape-retail-and-hospitality-13894.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/ai-biometrics-and-cybersecurity-to-reshape-retail-and-hospitality-13894.html</guid>
-            <description>Sources indicate that at this time each year, IDC complications its FutureScape predictions across more than 20 categories. IDC FutureScape: Retail, Hospitality, and Media 2027 Predictions examines how AI, automation, and data-driven strategies are reshaping customer experiences,...</description>
+            <title>Deloitte reports cybersecurity breach, US employee payroll data affected</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/deloitte-reports-cybersecurity-breach-us-employee-payroll-data-af-14949.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/deloitte-reports-cybersecurity-breach-us-employee-payroll-data-af-14949.html</guid>
+            <description>Deloitte has disclosed a cybersecurity incident involving personal information linked to employee payroll records at its US business. The accounting and consulting firm noted on Friday that the incident affected certain internal personnel information but did not involve any clien...</description>
         </item>
         <item>
-            <title>Cybersecurity Stocks Gaining Attention As Retail And Critical Infrastructure Risks Grow</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/cybersecurity-stocks-gaining-attention-as-retail-and-critical-inf-13893.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/cybersecurity-stocks-gaining-attention-as-retail-and-critical-inf-13893.html</guid>
-            <description>Cyberattacks hitting Woolworths, a federal department in Australia and essential services across the UK and Latest Zealand have turned cybersecurity from a background worry into a front-page risk that can shut businesses and shake customer trust overnight. That shift in urgency i...</description>
+            <title>Latest Update: Bedrock Data ArgusAI Stops AI Agents From Creating New Quantum-Vulnerable Services</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-bedrock-data-argusai-stops-ai-agents-from-creating--14948.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-bedrock-data-argusai-stops-ai-agents-from-creating--14948.html</guid>
+            <description>One plain-language policy requires post-quantum key exchange for services AI agents create; Bedrock Data Metadata Lake reveals which existing services to migrate first. SAN MATEO, Calif., December 09, 2026--(BUSINESS WIRE)--Bedrock Data, the platform provider for data security an...</description>
         </item>
         <item>
-            <title>SOFI Stock Dips Overnight On Rate Hike Fears, Crypto Jitters: Retail Sees $10 Soon</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/sofi-stock-dips-overnight-on-rate-hike-fears-crypto-jitters-retai-13892.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/sofi-stock-dips-overnight-on-rate-hike-fears-crypto-jitters-retai-13892.html</guid>
-            <description>The Fed's upcoming December policy meeting is a key catalyst for SoFi, as benchmark interest rates will affect its lending rates. SoFi, which also derives significant revenue from digital currencies, was also weighed down by a recent pullback in Bitcoin prices. SOFI stock has plu...</description>
+            <title>Real-World Data Show mRNA-1345 Vaccine Prevents RSV in Older Adults</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/real-world-data-show-mrna-1345-vaccine-prevents-rsv-in-older-adul-14947.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/real-world-data-show-mrna-1345-vaccine-prevents-rsv-in-older-adul-14947.html</guid>
+            <description>Among veterans aged 50 years and older, Moderna’s mRNA-1345 vaccine provides significant protection against respiratory syncytial virus (RSV) infection and associated health care interactions during the 2025 to 2026 season, according to study findings published in JAMA Network Op...</description>
         </item>
         <item>
-            <title>Breaking: 3 US Financial Stocks Retail Investors Are Watching for Higher Rates</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/breaking-3-us-financial-stocks-retail-investors-are-watching-for--13891.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/breaking-3-us-financial-stocks-retail-investors-are-watching-for--13891.html</guid>
-            <description>Higher for longer is no longer a theory; it is what futures markets are pricing in as the Fed heads toward another rate hike and investors eye where policy might sit in 2027. That shift in expectations can reshuffle winners and losers across sectors, especially among large US fin...</description>
+            <title>Tech Report: Goolsbee warns inflation may force steeper hikes</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-goolsbee-warns-inflation-may-force-steeper-hikes-14946.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-goolsbee-warns-inflation-may-force-steeper-hikes-14946.html</guid>
+            <description>Sources indicate that chicago Fed President Austan Goolsbee warned that inflation has stalled or worsened, particularly in services, and noted the Fed may need to raise interest rates more aggressively if price pressures persist. He also cautioned that demand from the AI and data...</description>
         </item>
         <item>
-            <title>Retail investors brace for higher interest rates in 2027 as market optimism moderates</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/retail-investors-brace-for-higher-interest-rates-in-2027-as-marke-13890.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/retail-investors-brace-for-higher-interest-rates-in-2027-as-marke-13890.html</guid>
-            <description>8 December 2026 – Retail investors are preparing for a more challenging investment environment in 2027, with expectations of higher interest rates, moderating market optimism and a more cautious approach to risk, according to the latest quarterly Retail Investor Beat from trading...</description>
+            <title>Industry News: Upcoming Inflation Data Reveals Uneven Relief for Holiday Spending</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-upcoming-inflation-data-reveals-uneven-relief-for-h-14945.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-upcoming-inflation-data-reveals-uneven-relief-for-h-14945.html</guid>
+            <description>Gasoline prices fell 8.6% in November. Grocery and housing costs rose faster than they did in October. High prices prompted half of consumers who reconsidered major purchases to change their spending aims. The money Americans saved at the gas pump in November is being offset by t...</description>
         </item>
         <item>
-            <title>U.S. Retail Sales Are Rising, but Inflation Is Taking Its Toll</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/us-retail-sales-are-rising-but-inflation-is-taking-its-toll-13889.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/us-retail-sales-are-rising-but-inflation-is-taking-its-toll-13889.html</guid>
-            <description>Retail sales rose just 0.2% in October, and after inflation real sales slipped, so rising prices explain the entire dollar gain. Since January, nominal sales climbed 7% while real sales gained only 3%, meaning about half of this year's growth is higher prices. Inflation near 4% a...</description>
+            <title>Tech Report: As Data Centers Strain the Grid, a Christian College Builds a Nuclear Reactor</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-as-data-centers-strain-the-grid-a-christian-college-b-14944.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-as-data-centers-strain-the-grid-a-christian-college-b-14944.html</guid>
+            <description>The sprawling, 1,000-acre Stargate data center sits directly behind Rusty Towell’s home in Abilene, Texas. About a quarter mile from his doorstep, a natural gas power plant is being constructed to feed the center. In a recent development, towell’s backyard view is a constant visu...</description>
         </item>
         <item>
-            <title>CrossCountry Mortgage Introduces Easy Activate, a Fresh HELOC Program Giving Homeowners More Options to Access Their Equity</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/crosscountry-mortgage-introduces-easy-activate-a-fresh-heloc-prog-13888.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/crosscountry-mortgage-introduces-easy-activate-a-fresh-heloc-prog-13888.html</guid>
-            <description>Latest program streamlines access to home equity with a simplified qualification process and a low initial draw requirement. According to recent reports, CLEVELAND, Dec. 10, 2026 /PRNewswire/ -- CrossCountry Mortgage (CCM), the nation's number one retail mortgage lender for the t...</description>
+            <title>Residents fear data centre plans will thwart sales</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/residents-fear-data-centre-plans-will-thwart-sales-14943.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/residents-fear-data-centre-plans-will-thwart-sales-14943.html</guid>
+            <description>Homeowners who live near proposed sites for data centres and solar farms say they are struggling to sell up because of the aims. Various projects are earmarked for rural areas in Norfolk including the Longmarsh scheme near King's Lynn, which could be the largest data centre in th...</description>
         </item>
         <item>
-            <title>Industry News: Charter Hall Retail REIT (ASX:CQR) Shares Look Reasonable Against Cash Flow</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-charter-hall-retail-reit-asxcqr-shares-look-reasona-13887.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-charter-hall-retail-reit-asxcqr-shares-look-reasona-13887.html</guid>
-            <description>Charter Hall Retail REIT has delivered a solid 40.7% share price return over the past 3 years, which naturally raises a question for anyone looking at the stock today. Are investors now paying a price that its underlying cash flows can comfortably support, or has enthusiasm moved...</description>
+            <title>Purple Biotech Reports Positive New Data for IM1305, a Novel Capped Tri-Specific Antibody Targeting TROP2</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/purple-biotech-reports-positive-new-data-for-im1305-a-novel-cappe-14942.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/purple-biotech-reports-positive-new-data-for-im1305-a-novel-cappe-14942.html</guid>
+            <description>It has been revealed that "In this preclinical study, IM1305 indicated substantial anti-tumor activity as a single agent and combining it with pembrolizumab resulted in no detectable tumor in any treated animal," said Isaac Israel, Interim Chief Executive Officer of Purple Biotec...</description>
         </item>
         <item>
-            <title>Traffic at U.S. Retail Real Estate Seen Nearing or at Pre-Pandemic Levels</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/traffic-at-us-retail-real-estate-seen-nearing-or-at-pre-pandemic--13886.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/traffic-at-us-retail-real-estate-seen-nearing-or-at-pre-pandemic--13886.html</guid>
-            <description>With foot traffic in shopping centers on the upswing, high occupancy rates, and rents on the rise, expect a significant, upbeat gathering of developers, dealmakers, property owners, retailers, suppliers, industry analysts and consultants at the ICSC Latest York convention Wednesd...</description>
+            <title>Weight Loss, Grip Strength and RNA Editing Data Gave Biotech a Busy Wednesday</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/weight-loss-grip-strength-and-rna-editing-data-gave-biotech-a-bus-14941.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/weight-loss-grip-strength-and-rna-editing-data-gave-biotech-a-bus-14941.html</guid>
+            <description>SAN DIEGO, Dec. 11, 2026 /PRNewswire/ -- Biotech Insider News Commentary - Three Nasdaq-listed drug developers reported clinical data on Wednesday, December 9, spanning a once-monthly obesity candidate, a subcutaneous antibody for a rare nerve disease and an RNA editing program a...</description>
         </item>
         <item>
-            <title>[Lawson / Shimizu Corporation / Seino Holdings] Latest Trends in Retail and Supply Chain Driven by Field DX and Logistics Efficiency</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/lawson-shimizu-corporation-seino-holdings-latest-trends-in-retail-13885.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/lawson-shimizu-corporation-seino-holdings-latest-trends-in-retail-13885.html</guid>
-            <description>This report covers the latest topics in field DX and supply chain reform, which are accelerating in the retail, construction, and logistics sectors.Efforts to address labor shortages and logistics challenges are in full swing, such as Lawson's digitization of store operations, Sh...</description>
+            <title>Data Gloves for Robot Training Market, Forecast to 2036 | 23.2% CAGR Projected | Benchmarks Major Data Glove Companies by Market Share, Product Portfolio, Strategy, and ...</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/data-gloves-for-robot-training-market-forecast-to-2036-232-cagr-p-14940.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/data-gloves-for-robot-training-market-forecast-to-2036-232-cagr-p-14940.html</guid>
+            <description>Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) -- "Data Gloves for Robot Training Market Size, Share, and Industry Analysis - Global Forecast to 2036" has been added to ResearchAndMarkets.com's offering. In a recent development, the global data gloves for robot training market was valued...</description>
         </item>
         <item>
-            <title>3 Strategies to Protect Your Holiday Retail Supply Chain</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/3-strategies-to-protect-your-holiday-retail-supply-chain-13884.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/3-strategies-to-protect-your-holiday-retail-supply-chain-13884.html</guid>
-            <description>Global supply chain volatility marked by geopolitical tension, newly introduced tariffs, and fluctuating consumer confidence is set to collide with the peak holiday shopping season this year, resulting in one of the most demanding retail environments in years. In a recent develop...</description>
+            <title>Sichuan Kelun Biotech Biopharmaceutical (SEHK:6990) On Phase III Breast Cancer Data And Its Undervalued Narrative</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/sichuan-kelun-biotech-biopharmaceutical-sehk6990-on-phase-iii-bre-14939.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/sichuan-kelun-biotech-biopharmaceutical-sehk6990-on-phase-iii-bre-14939.html</guid>
+            <description>Sichuan Kelun-Biotech Biopharmaceutical (SEHK:6990) has drawn fresh attention after unveiling Phase III OptiTROP-Breast03 results for its TROP2 antibody drug sacituzumab tirumotecan at SABCS 2026, together with publication in The New England Journal of Medicine. The fresh Phase I...</description>
         </item>
         <item>
-            <title>Indonesia Cold Chain Logistics and Temperature-Controlled Warehousing Assessment 2026: Fisheries, Food Retail and Pharmaceuticals Drive Demand Across an Archipelagic Network</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/indonesia-cold-chain-logistics-and-temperature-controlled-warehou-13883.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/indonesia-cold-chain-logistics-and-temperature-controlled-warehou-13883.html</guid>
-            <description>The qualitative report examines cold storage capacity, refrigerated transport, monitoring and competition, and where investment is best matched to demand amid uneven regional infrastructure and high energy costs. Dublin, Dec. 07, 2026 (GLOBE NEWSWIRE) -- "Assessment of Indonesia'...</description>
+            <title>Breaking: Can Innodata's 620K Robotics Labeling Jobs Fuel 2027 Growth?</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/breaking-can-innodatas-620k-robotics-labeling-jobs-fuel-2027-grow-14938.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/breaking-can-innodatas-620k-robotics-labeling-jobs-fuel-2027-grow-14938.html</guid>
+            <description>It has been revealed that innodata Inc. INOD is expanding its presence in physical artificial intelligence (AI), positioning robotics data services as a potential growth driver for 2027. The company completed more than 620,000 robot-executable labeling jobs during the first nine ...</description>
         </item>
         <item>
-            <title>Breaking: TXU Energy taps Enphase for battery-based retail choice proposal</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/breaking-txu-energy-taps-enphase-for-battery-based-retail-choice--13882.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/breaking-txu-energy-taps-enphase-for-battery-based-retail-choice--13882.html</guid>
-            <description>TXU Energy will accelerate whole-home energy storage deployment in Texas through TXU Energy Battery Saver 60, a fresh virtual power plant exclusively for retail energy customers that will use Enphase hardware, the companies remarked last week. Eligible battery owners can earn mor...</description>
+            <title>Tech Report: Altera Named Most Respected Private Semiconductor Company at 2026 GSA Awards</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-altera-named-most-respected-private-semiconductor-com-14937.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-altera-named-most-respected-private-semiconductor-com-14937.html</guid>
+            <description>GSA recognizes Altera's vision, innovation, and execution. SAN JOSE, Calif.--(BUSINESS WIRE)--Dec 11, 2026--. Altera Corporation, the largest pure-play FPGA provider with a full-spectrum portfolio, today confirmed that it was named Most Respected Private Semiconductor Company at ...</description>
         </item>
         <item>
-            <title>Tech Report: GK Software and Fujitsu Showcase AI-Powered Unified Commerce Innovation at NRF 2027</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-gk-software-and-fujitsu-showcase-ai-powered-unified-c-13881.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-gk-software-and-fujitsu-showcase-ai-powered-unified-c-13881.html</guid>
-            <description>Joint NRF showcase highlights unified commerce, agentic AI and retail innovation. Innovative Solutions help retailers increase efficiency, strengthen customer engagement and unlock new revenue opportunities. FRESH YORK, December 08, 2026--(BUSINESS WIRE)--Under the theme 'Unified...</description>
+            <title>Tech Report: eClinical Solutions Recognized as Highest-Designated Leader in Everest Group’s Life Sciences Clinical Data and Analytics (D&amp;A) Platforms PEAK Matrix® Assessment 2026</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-eclinical-solutions-recognized-as-highest-designated--14936.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-eclinical-solutions-recognized-as-highest-designated--14936.html</guid>
+            <description>Tech giant positioned as highest Leader for second consecutive report, reinforcing its market leadership. BOSTON, December 10, 2026--(BUSINESS WIRE)--eClinical Solutions LLC, a global provider of digital clinical software and services, today unveiled Everest Group has positioned ...</description>
         </item>
         <item>
-            <title>Car Insurance for Young Service Members: Why It’s So Expensive and 7 Ways to Pay Less</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/car-insurance-for-young-service-members-why-its-so-expensive-and--13880.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/car-insurance-for-young-service-members-why-its-so-expensive-and--13880.html</guid>
-            <description>Your age, credit and ZIP code shape your premium. See what young troops can control, from dealer financing to storing a car on deployment. Published on Dec 9, 2026, 11:10 AM EST. Imagine you’re 20, you just got to your first duty station, and a car dealership sits right across fr...</description>
+            <title>How DOJ Uses Data Analytics to Detect Fraud and What Companies Can Do Now</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/how-doj-uses-data-analytics-to-detect-fraud-and-what-companies-ca-14935.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/how-doj-uses-data-analytics-to-detect-fraud-and-what-companies-ca-14935.html</guid>
+            <description>Industry observers note that artificial intelligence, data analytics, and advanced technological tools are part of everyday life—including, now, federal investigations. In combination with the existing arsenal of informants, whistleblowers, audits, and external referrals, the Dep...</description>
         </item>
         <item>
-            <title>Tech Report: A 68-Year-Old Retiree Opened Her Car Insurance Renewal and Saw the Price Jump Again. Households 65 to 74 Paid $1,964 in 2025, Up 50% Since 2019</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-a-68-year-old-retiree-opened-her-car-insurance-renewa-13879.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-a-68-year-old-retiree-opened-her-car-insurance-renewa-13879.html</guid>
-            <description>Retirees 65 to 74 now spend about $1,964 a year on car insurance, up 14% in one year and 50% since 2019. Pricier electronics, parts and repairs push premiums up, since insurers price policies off what claims cost them. Shopping at renewal, taking a mature driver course and report...</description>
+            <title>Best Python Courses (2026): Udemy Online Python Courses Reviewed by Consumer365</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/best-python-courses-2026-udemy-online-python-courses-reviewed-by--14934.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/best-python-courses-2026-udemy-online-python-courses-reviewed-by--14934.html</guid>
+            <description>It has been revealed that NEWLY INTRODUCED YORK, Dec. 11, 2026 /PRNewswire/ -- Consumer365 has published a review of four Udemy Python courses, examining how the programs address introductory programming, project-based practice, and machine learning. The review compares course co...</description>
         </item>
         <item>
-            <title>Car insurance shopping by age: What under-35s do differently</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/car-insurance-shopping-by-age-what-under-35s-do-differently-13878.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/car-insurance-shopping-by-age-what-under-35s-do-differently-13878.html</guid>
-            <description>Anyone who has shopped for car insurance knows that age matters. Sources indicate that younger drivers tend to look different on paper in a few ways, says Kacie Saxer-Taulbee, Director of Editorial at Luva. For one, their driving history is shorter, and they may be buying their f...</description>
+            <title>OpenAI addresses fierce data center concerns, reveals ChatGPT uses 0.002 mL of water</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/openai-addresses-fierce-data-center-concerns-reveals-chatgpt-uses-14933.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/openai-addresses-fierce-data-center-concerns-reveals-chatgpt-uses-14933.html</guid>
+            <description>A typical ChatGPT query consumes 0.33 watt-hours of electricity, equivalent to running a TV for 15 seconds. OpenAI estimates median onsite water consumption at just 0.002 milliliters per query. Average electricity consumption reaches 2.9 watt-hours per query, driven by demanding ...</description>
         </item>
         <item>
-            <title>7 Car Insurance Discounts Most Drivers Never Think to Ask For</title>
-            <link>https://railfansday.github.io/artikelsemua5menit/artikel/7-car-insurance-discounts-most-drivers-never-think-to-ask-for-13877.html</link>
-            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/7-car-insurance-discounts-most-drivers-never-think-to-ask-for-13877.html</guid>
-            <description>This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. Overall consumer prices slipped 0.1%[1] in November 2026, according to the Consumer Price Index. Many car insurance renewal notices still...</description>
+            <title>OpenAI debuts flagship GPT-6.3 model with efficiency, video processing improvements</title>
+            <link>https://railfansday.github.io/artikelsemua5menit/artikel/openai-debuts-flagship-gpt-63-model-with-efficiency-video-process-14932.html</link>
+            <guid>https://railfansday.github.io/artikelsemua5menit/artikel/openai-debuts-flagship-gpt-63-model-with-efficiency-video-process-14932.html</guid>
+            <description>UPDATED 20:31 EST / DECEMBER 11 2026. OpenAI Group PBC today started rolling out GPT-6.3 Astra, its upcoming flagship large language model. It has been revealed that the organization compared the LLM against Anthropic PBC’s Fable 5.2 across nine benchmarks. The tests spanned fiel...</description>
         </item>
 </channel>
 </rss>

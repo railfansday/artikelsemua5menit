@@ -5,333 +5,333 @@
   "feed_url": "https://railfansday.github.io/artikelsemua5menit/feed.json",
   "items": [
     {
-      "id": "13906",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-ppa-and-asmp-announce-strategic-partnership-to-stre-13906.html",
-      "title": "Industry News: PPA and ASMP Announce Strategic Partnership to Strengthen Advocacy for Professional Photographers and Visual Creators",
-      "content_text": "The two leading photography associations in the nation unite to protect creators' rights, strengthen industry advocacy, and support the future of professional photography. Together, the organizations represent more than 42,000 photographers, videographers, filmmakers, and other visual creators, establishing a stronger, more unified voice at a critical moment for the profession. The partnership will allow ASMP and PPA to strengthen their coordinated advocacy in Congress and the courts, advance pr",
-      "image": "https://s.yimg.com/lo/mysterio/api/6e2ee22f1e80b7763264102ce1001e5ad119766cc314d068a228e49e0b2f98e9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2Fbfe47fa3b05098f286aafb727464df6a.jpg",
-      "date_published": "2026-12-08T10:53:00",
+      "id": "14961",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-your-synology-nas-is-still-running-a-2023-docker-en-14961.html",
+      "title": "Latest Update: Your Synology NAS is still running a 2023 Docker engine, and one change fixes it",
+      "content_text": "Sources indicate that my Synology DS1621xs+ says its Container Manager package is up to date. Version 24.0.2-1707 landed in November, and Package Center has nothing newer to offer. The catch is in that first number, because 24.0.2 is the Docker Engine version, and Docker shipped it in May 2023. If you run Docker containers on your Synology NAS, that's the engine every one of them sits on, and nothing in DSM tells you. In a recent development, docker has moved on by five major versions since then",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/synology-container-manager-window-open.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-11T18:00:22Z",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "13905",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-chinese-firms-delay-ai-releases-over-cybersecurity--13905.html",
-      "title": "Latest Update: Chinese firms delay AI releases over cybersecurity concerns: Media",
-      "content_text": "The moves mark a significant shift in China’s AI ecosystem, which has been built on the philosophy of open models. Published Dec 08, 2026, 07:33 AM. HONG KONG – Chinese start-up MiniMax has postponed the release of parameters of its latest AI model for fear they could be used to compromise encryption systems that protect the internet, a company official told the South China Morning Post on Dec 7. Another leading Chinese company, DeepSeek, stated on Dec 3 it was considering not publishing the par",
-      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/1326a47ae16d992a4be00656c8e1baebd267943f0cee97bd0de78f4b15f70455?t=og",
-      "date_published": "2026-12-07T23:33:00.000Z",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "13904",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/trump-media-faces-25-million-margin-call-after-bitcoin-drop-repor-13904.html",
-      "title": "Trump Media faces $25 million margin call after Bitcoin drop, report states",
-      "content_text": "Trump Media & Technology Group has had to put up an extra $25 million to back a Bitcoin-secured loan, just days after taking it out. According to Reuters, as reported by Gizmodo, the margin call is tied to a $200 million loan from Blockchain.com that uses Trump Media's Bitcoin holdings as collateral. A margin call occurs when the collateral backing a loan loses value, and the lender requires the borrower to post additional collateral. SEC filings show that Trump Media borrowed $200 million from ",
-      "image": "https://helios-i.mashable.com/imagery/articles/05ho6UO1RxQlJbbfIA1xLmh/hero-image.fill.size_1200x675.v1796490578.jpg",
-      "date_published": "2026-12-05T17:10:56+00:00",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "13903",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-how-low-could-bitcoin-go-before-trump-media-faces-a-13903.html",
-      "title": "Industry News: How Low Could Bitcoin Go Before Trump Media Faces Another Margin Call?",
-      "content_text": "The Crypto Desk desk. Editor: Sam Daodu. This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. According to recent reports, on November 30, 2026, Trump Media & Technology Group (NASDAQ: DJT) borrowed $450 million secured by its Bitcoin (CRYPTO: BTC). The manufacturer took out two separate loans: $250 million from Coinbase Credit, a subsidiary of Coinbase Global (NASDAQ: COIN | COIN Price Prediction), and $20",
-      "image": "https://247wallst.com/wp-content/uploads/2026/12/shutterstock_1971319880-scaled.jpg",
-      "date_published": "2026-12-05T15:17:44+00:00",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "13902",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/trump-medias-200m-bitcoin-loan-title-transfer-no-margin-call-13902.html",
-      "title": "Trump Media’s $200M bitcoin loan: title transfer, no margin call",
-      "content_text": "Trump Media & Technology Group (DJT) took out a $200 million bitcoin-backed loan from Blockchain.com on November 30 on terms that let the lender seize the pledged bitcoin with no margin call first. The loan agreement, filed with the Securities and Exchange Commission, transfers outright title of the collateral to the lender, a structure that matters to anyone holding BTC through this volatility. According to recent reports, bitcoin's slide has pushed the loan past its estimated liquidation trigg",
-      "image": "https://s.yimg.com/lo/mysterio/api/5f9d1a3fd028b8ed38c048f183d8b60851069bcf2c21221d6f317d1655575d47/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F99bitcoins_us_315%2F4bb54415238d50ab1627916bf8ba9b99.jpg_up.jpg",
-      "date_published": "2026-12-06T08:13:00",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "13901",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/trump-media-indicates-it-could-sell-bitcoin-to-pay-loan-interest--13901.html",
-      "title": "Trump Media Indicates It Could Sell Bitcoin to Pay Loan Interest — How Much Would It Need To Sell?",
-      "content_text": "Trump Media named Bitcoin sales as one of four ways it could cover interest on $450 million in borrowing. A wallet linked to the Truth Social owner moved 1,773.8 BTC after its lender reportedly made margin calls. At $20,000 per Bitcoin, the low end of Haipo Yang's forecast, Trump Media would need about 826 BTC to cover a full year's interest on its Blockchain.com loan. Trump Media & Technology Group says it could sell some of its Bitcoin to pay interest on the $450 million it borrowed last month",
-      "image": "https://s.yimg.com/lo/mysterio/api/af21ec52e654c742384237e8814733a85d1b65f535736b079aefa77fd60ba109/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fccn_928%2F6442708d8d79a7531e38da40543b2d66",
-      "date_published": "2026-12-09T06:49:00",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "13900",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-ibn-announces-latest-episode-of-the-techmediawire-pod-13900.html",
-      "title": "Tech Report: IBN Announces Latest Episode of The TechMediaWire Podcast featuring Dr. Muhammad Ali Khan, CEO of SuperQ Quantum Computing Inc.",
-      "content_text": "Sources indicate that AUSTIN, Texas, Dec. 09, 2026 (GLOBE NEWSWIRE) --  via IBN – IBN, a multifaceted communications organization engaged in connecting public companies to the investment community, is pleased to announce the release of the latest episode of The TechMediaWire Podcast as part of its sustained effort to provide specialized content distribution via widespread syndication channels. Sources indicate that the TechMediaWire Podcast delivers informative updates and exclusive interviews w",
-      "image": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
-      "date_published": "Wed Dec 09 2026 13:00:00 GMT+0000 (Coordinated Universal Time)",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "13899",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-myseumai-details-post-quantum-cryptography-peer-to--13899.html",
-      "title": "Industry News: Myseum.AI Details Post-Quantum Cryptography Peer-to-Peer Communications Platform, Privacy-First Social Media Progress and Path to Scale and Revenue in Letter to Shareholders",
-      "content_text": "CEO Darin Myman outlines post-quantum cryptography and AI-resistant messaging platform built on the Firm's patented encryption, blockchain, DRM and secure WebRTC technology. Federal call to accelerate post-quantum migration underscores demand for privacy-first communications. UPCOMING BRUNSWICK, N.J., Dec. 09, 2026 (GLOBE NEWSWIRE) -- Myseum.AI, Inc. (Nasdaq: MYSE) (\"Myseum.AI\" or the \"Firm\"), a privacy-first AI and social media innovator, today issued a letter to shareholders from Chief Executi",
-      "image": "https://s.yimg.com/lo/mysterio/api/27d1c486323d090a026ba29bec08b999d6253d0b9d7849077d049aee6c964cb6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2Fbc1c1e73623a5b24d22b9e55ea3df082.png",
-      "date_published": "2026-12-09T06:21:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "13898",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/breaking-remapsen-urges-african-media-leaders-to-make-mental-heal-13898.html",
-      "title": "Breaking: REMAPSEN urges African media leaders to make mental health a sustained public health priority",
-      "content_text": "The African Media Network for the Promotion of Health and Environment (REMAPSEN), Nigeria, has urged media leaders across Africa to make mental health a sustained public health and human rights issue, rather than limiting coverage to occasional awareness campaigns. The Deputy National Coordinator of REMAPSEN Nigeria, Khadijah Aliyu, made the call during a panel discussion on How Women Are Reshaping Mental Health in Africa Through Well-being at the Women's Forum of the 9th edition of Galien Forum",
-      "image": "https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-08.43.23.jpeg",
-      "date_published": "2026-12-11T08:55:31+00:00",
+      "id": "14960",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-linkedin-runs-self-managed-kubernetes-across-500000-14960.html",
+      "title": "Industry News: LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers",
+      "content_text": "InfoQ Homepage\nNews\nLinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers. Dec 10, 2026\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t2\n\t\t\t\t\t\t\t\t\tmin read. LinkedIn has described how it runs self-managed Kubernetes across more than 500,000 bare-metal servers. Its platform coordinates machine maintenance with workload availability and gives application teams APIs that hide much of the underlying Kubernetes infrastructure. According to recent reports, in a November engineering pos",
+      "image": "https://res.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/en/headerimage/header-1796767694696.jpeg",
+      "date_published": "2026-12-10T12:10:00",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "13897",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-how-a-1st-year-agent-used-iphone-real-estate-videos-13897.html",
-      "title": "Latest Update: How a 1st-year agent used iPhone real estate videos to close 33 deals",
-      "content_text": "No videographer, no ad budget, no followers. See how iPhone real estate videos and a simple comment-for-details call to action turned views into clients. What if you could start from scratch in real estate with zero social media followers, no advertising budget and no professional videographer, and build a business approaching $30 million in annual sales volume in roughly 18 months? That’s exactly what Dallen Russell with Long & Foster, serving the Washington, D.C., Maryland and Virginia markets",
-      "image": "https://assets.inman.com/wp-content/uploads/2026/07/MURDOCK-1860x1046-2026-07-31T081640.546-1024x576.jpg",
-      "date_published": "2026-12-05T16:01:00",
+      "id": "14959",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-introduction-to-docker-multi-stage-builds-how-to-redu-14959.html",
+      "title": "Tech Report: Introduction to Docker Multi-Stage Builds: How to Reduce Image Size (Python Edition)",
+      "content_text": "I use Docker regularly, but since I recently started learning Kubernetes, I've become more conscious of \"image size.\" If an image is large, both downloading and starting it become slow, which makes an even bigger difference in scenarios like Kubernetes where many containers are running. In this article, I will introduce a standard technique for reducing image size called \"multi-stage builds,\" using a Python example. According to recent reports, when \"building\" an app, you sometimes need heavy to",
+      "image": "https://assets.st-note.com/production/uploads/images/346092832/rectangle_large_type_2_f5ffcab91948e999e64ee6ab1fb90d26.jpeg?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-12-06T23:59:00",
       "tags": [
-        "Gadgets"
+        "General"
       ]
     },
     {
-      "id": "13896",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/breaking-2-auto-parts-retailers-to-watch-as-vehicle-sales-slow-an-13896.html",
-      "title": "Breaking: 2 Auto Parts Retailers to Watch as Vehicle Sales Slow and Costs Rise",
-      "content_text": "Industry observers note that the Zacks Automotive - Retail and Wholesale - Parts industry's outlook remains muted as slowing vehicle sales, rising investment needs and cost pressures weigh on growth and profitability. While an aging vehicle base could support replacement-parts demand, weaker consumer spending may hurt discretionary categories. Increasing vehicle complexity is also shifting repairs away from DIY customers, creating opportunities in the professional repair segment but potentially ",
-      "image": "https://s.yimg.com/lo/mysterio/api/13266713a687eb0f4478fe582844884ea27cfe96b1faffe15080eb972314ee48/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F1e3f7ccd2009f5214d9661b57b5fe725.jpg_up.jpg",
-      "date_published": "2026-12-10T05:08:00",
+      "id": "14958",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-the-10-coolest-ai-tools-and-agentic-products-of-2026-14958.html",
+      "title": "Tech Report: The 10 Coolest AI Tools And Agentic Products Of 2026",
+      "content_text": "From Anthropic, AWS, Microsoft and OpenAI to Portal26 and Singulr AI, CRN breaks down the 10 coolest AI tools and agentic products of 2026 that solution providers need to know about. Agentic AI innovation exploded in 2026 as tech giants Anthropic, Amazon Web Services, Microsoft and OpenAI poured serious R&D firepower into groundbreaking upcoming products. From AWS’ upcoming open-weight Ergo model and OpenAI’s always-on Dots AI agents to more niche offerings like Portal26’s new Managed Intelligen",
+      "image": "https://www.crn.com/news/ai/2026/media_163a6a1428a7d3f46ff53ed4a52d4f95828bc70c3.jpg?width=1200&format=pjpg&optimize=medium",
+      "date_published": "2026-12-09T12:20:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "14957",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-kubernetes-at-the-edge-from-cloud-native-to-resource--14957.html",
+      "title": "Tech Report: Kubernetes At The Edge: From Cloud Native To Resource-Constrained Devices",
+      "content_text": "The interesting thing about Kubernetes at the edge is that it reflects a broader change in how we think about infrastructure. In a recent development, A friend of mine runs operations for a mid-sized retail chain. About two years ago, he called me with a problem that sounded simple on the surface. Each of their stores had a small server tucked away in a back room, running a mix of point-of-sale software, inventory sync jobs, customer display screens, and a tiny analytics agent. The whole thing h",
+      "image": "https://www.opensourceforu.com/wp-content/uploads/2026/11/Kubernetes-at-the-Edge.webp",
+      "date_published": "2026-12-07T10:00:53+05:30",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "14956",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-spectro-cloud-and-carahsoft-announce-spectro-clouds-14956.html",
+      "title": "Latest Update: Spectro Cloud and Carahsoft Announce Spectro Cloud’s Achievement of FedRAMP Moderate Authorization for Its Infrastructure and Kubernetes Management Platform",
+      "content_text": "SAN JOSE, Calif. and RESTON, Va., Dec. 07, 2026 (GLOBE NEWSWIRE) -- Spectro Cloud, a provider of AI infrastructure management software, and Carahsoft Technology Corp., The Trusted Government IT Solutions Provider®, today announced Spectro Cloud has achieved Federal Risk and Authorization Management Program (FedRAMP®) Class C (Moderate) certification for its infrastructure and Kubernetes management platform, Palette VerteX. Sources indicate that \"Achieving FedRAMP certification is a significant m",
+      "image": "https://s.yimg.com/lo/mysterio/api/abb56d2a6623836bf9451f238bf9eb74ae47d1dd9a9a6872b820090caf7a7a4f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2Ff9c31e6f100aa562e1507a84e84d894c.png",
+      "date_published": "2026-12-07T09:00:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "14955",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/sidero-labs-passes-150-trial-sign-ups-for-talos-director-ahead-of-14955.html",
+      "title": "Sidero Labs passes 150 trial sign-ups for Talos Director ahead of general availability",
+      "content_text": "Talos Hypervisor reaches release candidate, and Yardi and The Ring Ring Company take the TalosCon stage Jan. 26-27, 2027. Recent findings suggest that SANTA BARBARA, Calif., Dec. 11, 2026 /PRNewswire/ -- Sidero Labs, a Yardi® company, today confirmed that Talos Director, its resource management platform for data centers, has received more than 150 trial sign-ups ahead of general availability, planned for Jan. 1, 2027. Talos Hypervisor, which brings virtual machines to the open-source Talos Linux",
+      "image": "https://s.yimg.com/lo/mysterio/api/34e87a1af2ed8b410f1158a07ee6e05df2963cc18e28e76d6ad9cb0e566f038f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcnwgroup.com%2Fa6eb5f19a2d0acc6ed1d52ae8cb16f4b.jpg",
+      "date_published": "2026-12-11T05:00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "14954",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-how-to-study-for-the-cloud-devops-engineer-exam-using-14954.html",
+      "title": "Tech Report: How to Study for the Cloud DevOps Engineer Exam Using 4 Field Questions",
+      "content_text": "To study for the Google Cloud Professional Cloud DevOps Engineer exam, start by replacing the five domains in the exam guide with \"questions asked in the field.\". Next, solve the 50 free practice questions and count which questions you get stuck on. Finally, solve the practice exams round by round, and reread the questions you got wrong until you can explain them to a junior colleague in 30 seconds. As an instructor for infrastructure training, I have recommended this study method to my students",
+      "image": "https://assets.st-note.com/production/uploads/images/333917165/rectangle_large_type_2_00ac16a340a1e0651aa4afbca322effe.png?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-12-05T18:20:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "14953",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/bluemeteor-introduces-autonera-and-ushers-in-the-autonomous-era-o-14953.html",
+      "title": "Bluemeteor Introduces Autonera™ and Ushers In the Autonomous Era of Enterprise Data",
+      "content_text": "Autonera does the work of making enterprise data clean, complete and trusted: the foundation every business system and AI initiative depends on. Recent findings suggest that NAPERVILLE, Ill., Dec. 10, 2026 /PRNewswire/ -- Bluemeteor today introduced Autonera™, a platform that brings Autonomous Data Operations to the enterprise. Enterprise data software has always rested on one assumption: people have to operate it. Autonera removes that assumption. Organizations define the outcome they want and ",
+      "image": "https://s.yimg.com/lo/mysterio/api/d2be09fe4603fc0b93b905fb1d61e7ac8802bb3d37e454185ee5bf1e00509e14/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2Fdc7affbed48524e8d7298d32c1786912.png",
+      "date_published": "2026-12-10T09:38:00",
       "tags": [
         "EV & Auto"
       ]
     },
     {
-      "id": "13895",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-zacks-industry-outlook-highlights-lithia-and-group--13895.html",
-      "title": "Latest Update: Zacks Industry Outlook Highlights Lithia and Group 1 Automotive",
-      "content_text": "Chicago, IL – December 10, 2026 – Today, Zacks Equity Research discusses Lithia Motors LAD and Group 1 Automotive GPI. Industry: Auto - Retail & Wholesale. Link: https://www.zacks.com/commentary/3042363/auto-retail-industry-outlook-weakens-2-stocks-that-still-hold-promise. It has been revealed that the  Zacks Auto Retail and Wholesale industry faces a challenging road ahead as 2026 draws to a close. New-vehicle sales are losing momentum amid economic uncertainty, persistent affordability concern",
-      "image": "https://s.yimg.com/lo/mysterio/api/dd00bedc5624c42fc73fe9593e05e02a8f030e81bb7f51196e138d14fcb24b3d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Fe21266ff833fe796fca69c6787ad2cc2.jpg_up.jpg",
-      "date_published": "2026-12-09T21:51:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "13894",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/ai-biometrics-and-cybersecurity-to-reshape-retail-and-hospitality-13894.html",
-      "title": "AI, Biometrics and Cybersecurity to Reshape Retail and Hospitality by 2027: IDC",
-      "content_text": "Sources indicate that at this time each year, IDC complications its FutureScape predictions across more than 20 categories. IDC FutureScape: Retail, Hospitality, and Media 2027 Predictions examines how AI, automation, and data-driven strategies are reshaping customer experiences, business operations, and the future of these industries. Here are three predictions in this category:. Recent findings suggest that in an interview with Retail Insider, IDC analysts & FutureScape authors Dorothy Creamer",
-      "image": "https://retail-insider.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-04-at-6.43.06-AM.png",
-      "date_published": "2026-12-07T17:00:00+00:00",
+      "id": "14952",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/car-prices-to-tick-up-as-ai-data-centers-gobble-up-chips-needed-b-14952.html",
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "content_text": "It has been revealed that anyone looking to buy a latest car could pay higher prices because of the global semiconductor shortage driven by AI data centers. It’s the latest knock-on effect of Big Tech’s fierce competition for the world’s limited chip production capacity. The average cost of a latest car will be $300 higher in 2027 because automakers are struggling to compete with tech companies in securing chip supplies, according to the automotive intelligence firm Mobility Global in Wall Stree",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-2560x1440.jpg",
+      "date_published": "2026-12-08T17:53:05+00:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "13893",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/cybersecurity-stocks-gaining-attention-as-retail-and-critical-inf-13893.html",
-      "title": "Cybersecurity Stocks Gaining Attention As Retail And Critical Infrastructure Risks Grow",
-      "content_text": "Cyberattacks hitting Woolworths, a federal department in Australia and essential services across the UK and Latest Zealand have turned cybersecurity from a background worry into a front-page risk that can shut businesses and shake customer trust overnight. That shift in urgency is already changing where boards direct technology budgets. This article unpacks that story and introduces 3 stocks exposed to these headlines to help you decide which opportunities deserve a closer look. The stocks in th",
-      "image": "https://s.yimg.com/lo/mysterio/api/3d791af94c722870179c4e1b9564a3339373f8f920133d507f2aab8cd2f64d28/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F871af692fc2d5847de076172309213fa.jpg",
-      "date_published": "2026-12-11T00:13:00",
+      "id": "14951",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/gaotu-techedu-reports-cybersecurity-breach-on-december-9-2026-aff-14951.html",
+      "title": "Gaotu Techedu Reports Cybersecurity Breach on December 9, 2026, Affecting Business System Data",
+      "content_text": "Marie Myers Executes Multiple Stock Transactions at Hewlett Packard En... Saba Capital Acquires 370,465 Shares of BlackRock TCP Capital Corp. at... Maeve C. Culloty Executes Sale of 3,695 HPE Shares Under 10b5-1 Plan A... Recent findings suggest that john F. Schultz Reports RSU Vesting and PARSU Share Acquisitions at He... Make Kalkine Media\n\n                                       My Trusted Source. Recent findings suggest that on December 11, 2026, Gaotu Techedu Inc. confirmed via an 8-K style ",
+      "image": "https://kalkinemedia.com/storage/uploads/original/shutterstock_2765269355_07_02_2026_23_45_45_484072.jpg",
+      "date_published": "2026-12-11T06:27:00",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "13892",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/sofi-stock-dips-overnight-on-rate-hike-fears-crypto-jitters-retai-13892.html",
-      "title": "SOFI Stock Dips Overnight On Rate Hike Fears, Crypto Jitters: Retail Sees $10 Soon",
-      "content_text": "The Fed's upcoming December policy meeting is a key catalyst for SoFi, as benchmark interest rates will affect its lending rates. SoFi, which also derives significant revenue from digital currencies, was also weighed down by a recent pullback in Bitcoin prices. SOFI stock has plunged nearly 49% year-to-date. Shares of SoFi Technologies Inc. (SOFI) slipped more than 0.5% in the overnight session late Sunday as investors digested rate-hike concerns and a dip in cryptocurrencies. Meanwhile, retail ",
-      "image": "https://s.yimg.com/lo/mysterio/api/329b7ee222898d56e70de4c3766e8b980d9344f74a963be87a9365156a424c94/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F2d7c58e392889ccdcff1256b4cdaf3a8.jpg",
-      "date_published": "2026-12-07T00:29:00",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "13891",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/breaking-3-us-financial-stocks-retail-investors-are-watching-for--13891.html",
-      "title": "Breaking: 3 US Financial Stocks Retail Investors Are Watching for Higher Rates",
-      "content_text": "Higher for longer is no longer a theory; it is what futures markets are pricing in as the Fed heads toward another rate hike and investors eye where policy might sit in 2027. That shift in expectations can reshuffle winners and losers across sectors, especially among large US financial stocks whose earnings often hinge on interest income. This article walks through three such companies exposed to this rate story and how the latest Fed signals may matter for their share prices. Sources indicate t",
-      "image": "https://s.yimg.com/lo/mysterio/api/090adb624358a29a9205b7230b1231356b0e97a63afce78420ad793b8fb14a5e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F7f825c94d3b28732b4c0ebb8edb2418e.jpg",
-      "date_published": "2026-12-06T12:07:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "13890",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/retail-investors-brace-for-higher-interest-rates-in-2027-as-marke-13890.html",
-      "title": "Retail investors brace for higher interest rates in 2027 as market optimism moderates",
-      "content_text": "8 December 2026 – Retail investors are preparing for a more challenging investment environment in 2027, with expectations of higher interest rates, moderating market optimism and a more cautious approach to risk, according to the latest quarterly Retail Investor Beat from trading and investing platform etoro. Recent findings suggest that the study, which surveyed 11,000 retail investors across 13 countries, reveals a marked shift in interest rate expectations. Nearly half (48%) of retail investo",
-      "image": "https://www.etoro.com/wp-content/uploads/2019/12/etoro_logo_social_share1.png",
-      "date_published": "2026-12-08T08:11:40+00:00",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "13889",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/us-retail-sales-are-rising-but-inflation-is-taking-its-toll-13889.html",
-      "title": "U.S. Retail Sales Are Rising, but Inflation Is Taking Its Toll",
-      "content_text": "Retail sales rose just 0.2% in October, and after inflation real sales slipped, so rising prices explain the entire dollar gain. Since January, nominal sales climbed 7% while real sales gained only 3%, meaning about half of this year's growth is higher prices. Inflation near 4% and a 22% energy price jump are squeezing households, though gas prices have fallen 18% in a month. According to recent reports, read: Building a portfolio and living off one are two completely different skills, and almos",
-      "image": "https://s.yimg.com/lo/mysterio/api/36fc282cddd1692e3cfba77357f3da7cc6650b8fe9e43f6b88d9abcd5aea1855/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fe7fe44a1799d47b3359dc40a699782cf",
-      "date_published": "2026-12-07T07:47:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "13888",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/crosscountry-mortgage-introduces-easy-activate-a-fresh-heloc-prog-13888.html",
-      "title": "CrossCountry Mortgage Introduces Easy Activate, a Fresh HELOC Program Giving Homeowners More Options to Access Their Equity",
-      "content_text": "Latest program streamlines access to home equity with a simplified qualification process and a low initial draw requirement. According to recent reports, CLEVELAND, Dec. 10, 2026 /PRNewswire/ -- CrossCountry Mortgage (CCM), the nation's number one retail mortgage lender for the third consecutive year, has debuted Easy Activate, a new home equity line of credit (HELOC) program that gives eligible homebuyers and homeowners a convenient way to access their home equity shortly after closing on a pur",
-      "image": "https://s.yimg.com/lo/mysterio/api/c2cf4d188c082254ead14f78e7ab5a9fc0425eb7566d84fc50edf7c90274cd5c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2Fd3903f9cd6a007ae8658fd156313943f.jpg",
-      "date_published": "2026-12-10T06:45:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "13887",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-charter-hall-retail-reit-asxcqr-shares-look-reasona-13887.html",
-      "title": "Industry News: Charter Hall Retail REIT (ASX:CQR) Shares Look Reasonable Against Cash Flow",
-      "content_text": "Charter Hall Retail REIT has delivered a solid 40.7% share price return over the past 3 years, which naturally raises a question for anyone looking at the stock today. Are investors now paying a price that its underlying cash flows can comfortably support, or has enthusiasm moved ahead of the income the trust is likely to generate? The 40.7% gain over 3 years puts real weight on the concern of whether Charter Hall Retail REIT's current unit price still lines up with the cash the portfolio throws",
-      "image": "https://s.yimg.com/lo/mysterio/api/c5214531a4f9e264e8a261b71dc7c8a8d9f4e8dda3ad2d68fe73bf9e9ceaf91b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff5a210760908d97935771220324a42ed.jpg",
-      "date_published": "2026-12-10T15:16:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "13886",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/traffic-at-us-retail-real-estate-seen-nearing-or-at-pre-pandemic--13886.html",
-      "title": "Traffic at U.S. Retail Real Estate Seen Nearing or at Pre-Pandemic Levels",
-      "content_text": "With foot traffic in shopping centers on the upswing, high occupancy rates, and rents on the rise, expect a significant, upbeat gathering of developers, dealmakers, property owners, retailers, suppliers, industry analysts and consultants at the ICSC Latest York convention Wednesday and Thursday at Manhattan’s Javits Center. Real estate organizations, including the National Council of Real Estate Investment Fiduciaries (NCREIF) and the CBRE Group, place current occupancy rates at major retail rea",
-      "image": "https://wwd.com/wp-content/uploads/2026/12/2025-ICSC-NEW-YORK-3.jpg?crop=0px%2C87px%2C1620px%2C907px&resize=1000%2C563",
-      "date_published": "2026-12-09T05:01:00+00:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "13885",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/lawson-shimizu-corporation-seino-holdings-latest-trends-in-retail-13885.html",
-      "title": "[Lawson / Shimizu Corporation / Seino Holdings] Latest Trends in Retail and Supply Chain Driven by Field DX and Logistics Efficiency",
-      "content_text": "This report covers the latest topics in field DX and supply chain reform, which are accelerating in the retail, construction, and logistics sectors.Efforts to address labor shortages and logistics challenges are in full swing, such as Lawson's digitization of store operations, Shimizu Corporation's visualization system for waiting times in compliance with legal amendments, and the shared use of facilities by Seino HD and others.From a field marketing perspective, we will explain each company's i",
-      "image": "https://assets.st-note.com/production/uploads/images/346587144/rectangle_large_type_2_5eb93adc4ab41aed1e56b33413254742.png?fit=bounds&quality=85&width=1280",
-      "date_published": "2026-12-08T00:40:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "13884",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/3-strategies-to-protect-your-holiday-retail-supply-chain-13884.html",
-      "title": "3 Strategies to Protect Your Holiday Retail Supply Chain",
-      "content_text": "Global supply chain volatility marked by geopolitical tension, newly introduced tariffs, and fluctuating consumer confidence is set to collide with the peak holiday shopping season this year, resulting in one of the most demanding retail environments in years. In a recent development, rising prices on processed goods due to soaring diesel costs are driving up expenses, while the potential for stockouts is threatening holiday profits. Retailers will need to adapt their supply chain strategies for",
-      "image": "https://www.mytotalretail.com/wp-content/uploads/sites/14/2021/02/GettyImages-1200738314.jpg",
-      "date_published": "2026-12-07T17:57:46+00:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "13883",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/indonesia-cold-chain-logistics-and-temperature-controlled-warehou-13883.html",
-      "title": "Indonesia Cold Chain Logistics and Temperature-Controlled Warehousing Assessment 2026: Fisheries, Food Retail and Pharmaceuticals Drive Demand Across an Archipelagic Network",
-      "content_text": "The qualitative report examines cold storage capacity, refrigerated transport, monitoring and competition, and where investment is best matched to demand amid uneven regional infrastructure and high energy costs. Dublin, Dec. 07, 2026 (GLOBE NEWSWIRE) -- \"Assessment of Indonesia's Cold Chain Logistics & Temperature-Controlled Warehousing Market 2026\" has been added to ResearchAndMarkets.com's offering. Indonesia's cold chain logistics and temperature-controlled warehousing market is gaining stra",
-      "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
-      "date_published": "2026-12-07T07:42:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "13882",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/breaking-txu-energy-taps-enphase-for-battery-based-retail-choice--13882.html",
-      "title": "Breaking: TXU Energy taps Enphase for battery-based retail choice proposal",
-      "content_text": "TXU Energy will accelerate whole-home energy storage deployment in Texas through TXU Energy Battery Saver 60, a fresh virtual power plant exclusively for retail energy customers that will use Enphase hardware, the companies remarked last week. Eligible battery owners can earn more than $2,000 over the life of the plan, potentially more when the batteries are paired with solar systems eligible for solar buyback credits, Enphase and TXU mentioned. The TXU-Enphase partnership comes amid rapid growt",
-      "image": "https://s.yimg.com/lo/mysterio/api/0513115054939f1e3002dcc31ccf5a5b63f88d8c3a3651a7b81e76f460ff44ae/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Futility_dive_591%2Fcaaa44da846dee4f28d2eb5751c8b40d.jpg",
-      "date_published": "2026-12-08T09:57:00",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "13881",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-gk-software-and-fujitsu-showcase-ai-powered-unified-c-13881.html",
-      "title": "Tech Report: GK Software and Fujitsu Showcase AI-Powered Unified Commerce Innovation at NRF 2027",
-      "content_text": "Joint NRF showcase highlights unified commerce, agentic AI and retail innovation. Innovative Solutions help retailers increase efficiency, strengthen customer engagement and unlock new revenue opportunities. FRESH YORK, December 08, 2026--(BUSINESS WIRE)--Under the theme 'Unified to Innovate Retail', GK Software and Fujitsu will demonstrate how retailers can combine unified commerce, AI and retail expertise to accelerate innovation, improve operational efficiency and create more engaging custome",
-      "image": "https://s.yimg.com/lo/mysterio/api/bc3912fc010186ec33e2e3d76a8b16b694a76636806c4f5f347d86a760b209d5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2Ff9a349faffa1036374824d9bbe86687c.jpg",
-      "date_published": "2026-12-08T06:00:00",
+      "id": "14950",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-ipm-comments-on-recent-ai-assisted-attacks-data-bre-14950.html",
+      "title": "Latest Update: IPM Comments on Recent AI-Assisted Attacks, Data Breaches, and Cybersecurity Risks Faced Across the Industry and the Government",
+      "content_text": "IPM to Hold Cybersecurity Conference Call on December 16, 2026, at 4:30pm ET. It has been revealed that JERICHO, NY / ACCESS Newswire / December 8, 2026 / Intelligent Protection Management Corp. (\"IPM,\" \"we,\" \"us,\" \"our\" or the \"Company\") (NASDAQ:IPM), a managed technology solutions provider focused on enterprise cybersecurity and cloud infrastructure, commented today on the recent government and leading technology companies' warnings to accelerate the modernization of cryptographic and security",
+      "image": "https://s.yimg.com/lo/mysterio/api/ea6e39ac74ec4920c3be5fc9e68ffe992d291aca825bf7b9cd576da5d160297c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faccesswire.ca%2F38ef799ddede2d1a8de6d581a5c2cd65.png",
+      "date_published": "2026-12-08T03:30:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "13880",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/car-insurance-for-young-service-members-why-its-so-expensive-and--13880.html",
-      "title": "Car Insurance for Young Service Members: Why It’s So Expensive and 7 Ways to Pay Less",
-      "content_text": "Your age, credit and ZIP code shape your premium. See what young troops can control, from dealer financing to storing a car on deployment. Published on Dec 9, 2026, 11:10 AM EST. Imagine you’re 20, you just got to your first duty station, and a car dealership sits right across from the gate. Before you sign anything, it helps to know what car insurance for young military members costs, since your premium affects how much car you can afford. This guide covers why rates are often higher for driver",
-      "image": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/12/candid-smile-behind-the-wheel.png?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-09T16:10:22Z",
+      "id": "14949",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/deloitte-reports-cybersecurity-breach-us-employee-payroll-data-af-14949.html",
+      "title": "Deloitte reports cybersecurity breach, US employee payroll data affected",
+      "content_text": "Deloitte has disclosed a cybersecurity incident involving personal information linked to employee payroll records at its US business. The accounting and consulting firm noted on Friday that the incident affected certain internal personnel information but did not involve any client data or client systems. The firm has reported the matter to law enforcement authorities, is notifying regulatory agencies, and is providing support to affected employees. Deloitte mentioned the breach was limited to in",
+      "image": "https://images.financialexpressdigital.com/2026/06/deloitte-benefit-cuts-us-employees-pto-parental-leave_20260623145400.jpg",
+      "date_published": "2026-12-11T18:45:00",
       "tags": [
-        "EV & Auto"
+        "General"
       ]
     },
     {
-      "id": "13879",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-a-68-year-old-retiree-opened-her-car-insurance-renewa-13879.html",
-      "title": "Tech Report: A 68-Year-Old Retiree Opened Her Car Insurance Renewal and Saw the Price Jump Again. Households 65 to 74 Paid $1,964 in 2025, Up 50% Since 2019",
-      "content_text": "Retirees 65 to 74 now spend about $1,964 a year on car insurance, up 14% in one year and 50% since 2019. Pricier electronics, parts and repairs push premiums up, since insurers price policies off what claims cost them. Shopping at renewal, taking a mature driver course and reporting fewer miles can cut costs, but keep liability coverage that protects your savings. Car insurance has been on a relentless 'more expensive' march higher for five years. Americans fed up with the price hikes can enter ",
-      "image": "https://s.yimg.com/lo/mysterio/api/d7891db3d5eb578533cea8ab3b27b0aa16b66d7bd2e08e85c0e9be817dec4df7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F37f93ddfdc5249e5a7552748b236a0cc.jpg",
+      "id": "14948",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-bedrock-data-argusai-stops-ai-agents-from-creating--14948.html",
+      "title": "Latest Update: Bedrock Data ArgusAI Stops AI Agents From Creating New Quantum-Vulnerable Services",
+      "content_text": "One plain-language policy requires post-quantum key exchange for services AI agents create; Bedrock Data Metadata Lake reveals which existing services to migrate first. SAN MATEO, Calif., December 09, 2026--(BUSINESS WIRE)--Bedrock Data, the platform provider for data security and AI governance, today declared post-quantum readiness support in ArgusAI, its AI security and governance product. ArgusAI gives security teams two capabilities for the post-quantum transition. Agent DLP, ArgusAI's runti",
+      "image": "https://s.yimg.com/lo/mysterio/api/bb4dc9182131ece434e88fbad5a66a01638fa5f1769f07fbba08586402e85585/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2F3836a3b3b9a925da2c5d6a00776b6b06.jpg_up.jpg",
+      "date_published": "2026-12-09T06:00:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "14947",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/real-world-data-show-mrna-1345-vaccine-prevents-rsv-in-older-adul-14947.html",
+      "title": "Real-World Data Show mRNA-1345 Vaccine Prevents RSV in Older Adults",
+      "content_text": "Among veterans aged 50 years and older, Moderna’s mRNA-1345 vaccine provides significant protection against respiratory syncytial virus (RSV) infection and associated health care interactions during the 2025 to 2026 season, according to study findings published in JAMA Network Open. Industry observers note that clinical trials have established the safety and efficacy of the mRNA-1345 vaccine, which was approved by the US Food and Drug Administration 1 year after 2 protein-based RSV vaccines were",
+      "image": "https://www.infectiousdiseaseadvisor.com/wp-content/uploads/sites/16/2024/12/Infectious-Disease.png",
+      "date_published": "2026-12-09T17:11:58+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "14946",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-goolsbee-warns-inflation-may-force-steeper-hikes-14946.html",
+      "title": "Tech Report: Goolsbee warns inflation may force steeper hikes",
+      "content_text": "Sources indicate that chicago Fed President Austan Goolsbee warned that inflation has stalled or worsened, particularly in services, and noted the Fed may need to raise interest rates more aggressively if price pressures persist. He also cautioned that demand from the AI and data-center boom may be spreading into consumer prices, turning temporary supply shocks into more persistent, broad-based inflation. Right-leaning outlets: Goolsbee remarked it is definitely possible the Fed was late in hiki",
+      "image": "https://ijr.com/api/v1/discover/reel-frame?storyId=b59a226e-e902-4c35-b53c-2d4631866145&graphic=points&size=feed",
+      "date_published": "2026-12-11T17:36:44.000Z",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "14945",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-upcoming-inflation-data-reveals-uneven-relief-for-h-14945.html",
+      "title": "Industry News: Upcoming Inflation Data Reveals Uneven Relief for Holiday Spending",
+      "content_text": "Gasoline prices fell 8.6% in November. Grocery and housing costs rose faster than they did in October. High prices prompted half of consumers who reconsidered major purchases to change their spending aims. The money Americans saved at the gas pump in November is being offset by the bills coming due elsewhere in their household budgets. Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. The Consumer Price Index, released",
+      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB6-Prices-holiday-shopping.jpeg",
+      "date_published": "2026-12-10T22:25:07+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "14944",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-as-data-centers-strain-the-grid-a-christian-college-b-14944.html",
+      "title": "Tech Report: As Data Centers Strain the Grid, a Christian College Builds a Nuclear Reactor",
+      "content_text": "The sprawling, 1,000-acre Stargate data center sits directly behind Rusty Towell’s home in Abilene, Texas. About a quarter mile from his doorstep, a natural gas power plant is being constructed to feed the center. In a recent development, towell’s backyard view is a constant visual reminder of the energy demand surging in Texas with the rise in AI. As a Christian immersed in the science of energy, he wrestles with ethical ways to answer that demand and create clean energy around the world. “I wa",
+      "image": "https://www.christianitytoday.com/wp-content/uploads/2026/12/abilene-christian-nuclear-reactor.jpeg?resize=1200,628",
+      "date_published": "2026-12-10T11:00:00+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "14943",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/residents-fear-data-centre-plans-will-thwart-sales-14943.html",
+      "title": "Residents fear data centre plans will thwart sales",
+      "content_text": "Homeowners who live near proposed sites for data centres and solar farms say they are struggling to sell up because of the aims. Various projects are earmarked for rural areas in Norfolk including the Longmarsh scheme near King's Lynn, which could be the largest data centre in the UK. Pauline Stock, who lives in the hamlet of Eastmoor near Barton Bendish, said if the Longmarsh scheme went through it would be \"financially catastrophic\" for her plan to downsize. The developer Longmarsh Green Energ",
+      "image": "https://s.yimg.com/lo/mysterio/api/441d2ada7f286e8ac7ade127d1b7a739dd260c6b6905402b4220ac8b3b6c94fa/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fb78c21259bba749cecb670f8d941b007.jpg",
       "date_published": "2026-12-10T16:00:00",
       "tags": [
-        "EV & Auto"
+        "General"
       ]
     },
     {
-      "id": "13878",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/car-insurance-shopping-by-age-what-under-35s-do-differently-13878.html",
-      "title": "Car insurance shopping by age: What under-35s do differently",
-      "content_text": "Anyone who has shopped for car insurance knows that age matters. Sources indicate that younger drivers tend to look different on paper in a few ways, says Kacie Saxer-Taulbee, Director of Editorial at Luva. For one, their driving history is shorter, and they may be buying their first policy. Luva's 2026 study conducted in partnership with Money.com revealed the following:. Below, we'll look at how drivers of the 35-and-under set do car insurance shopping differently than older generations — and ",
-      "image": "https://i.insider.com/6b18301333b0583e59ba2aa1?width=1200&format=jpeg",
-      "date_published": "2026-12-09T16:19:01.302Z",
+      "id": "14942",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/purple-biotech-reports-positive-new-data-for-im1305-a-novel-cappe-14942.html",
+      "title": "Purple Biotech Reports Positive New Data for IM1305, a Novel Capped Tri-Specific Antibody Targeting TROP2",
+      "content_text": "It has been revealed that \"In this preclinical study, IM1305 indicated substantial anti-tumor activity as a single agent and combining it with pembrolizumab resulted in no detectable tumor in any treated animal,\" said Isaac Israel, Interim Chief Executive Officer of Purple Biotech. \"These data support the further development of IM1305, both as a monotherapy and in combination with pembrolizumab or other PD-1 inhibitors. Together with our earlier preclinical results in triple-negative breast canc",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/07/1339121.jpg",
+      "date_published": "2026-12-07T20:21:25+08:00",
       "tags": [
-        "EV & Auto"
+        "General"
       ]
     },
     {
-      "id": "13877",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/7-car-insurance-discounts-most-drivers-never-think-to-ask-for-13877.html",
-      "title": "7 Car Insurance Discounts Most Drivers Never Think to Ask For",
-      "content_text": "This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. Overall consumer prices slipped 0.1%[1] in November 2026, according to the Consumer Price Index. Many car insurance renewal notices still show a higher number. CBS News reported on December 1, 2026 that insurers have spent several years raising premiums because of higher repair costs, costlier replacement parts and rising claim expenses. It also reported ",
-      "image": "https://247wallst.com/wp-content/uploads/2026/12/7-car-insurance-discounts-most-drivers-never-think-featured-1796919732475.webp",
-      "date_published": "2026-12-10T21:14:00+00:00",
+      "id": "14941",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/weight-loss-grip-strength-and-rna-editing-data-gave-biotech-a-bus-14941.html",
+      "title": "Weight Loss, Grip Strength and RNA Editing Data Gave Biotech a Busy Wednesday",
+      "content_text": "SAN DIEGO, Dec. 11, 2026 /PRNewswire/ -- Biotech Insider News Commentary - Three Nasdaq-listed drug developers reported clinical data on Wednesday, December 9, spanning a once-monthly obesity candidate, a subcutaneous antibody for a rare nerve disease and an RNA editing program aimed at cholestatic disease. Each readout came with a clear next step on the calendar for 2027. Companies reporting clinical data this week include MBX Biosciences, Inc. (Nasdaq: MBX), Dianthus Therapeutics, Inc. (Nasdaq",
+      "image": "https://s.yimg.com/lo/mysterio/api/045036c924a34a97b060a8cb0a16501070f7381b8fbec9af65829af82e8b8d11/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcnwgroup.com%2Fbef2d150beac013560518f649af5b56a.jpg",
+      "date_published": "2026-12-11T09:54:00",
       "tags": [
-        "EV & Auto"
+        "General"
+      ]
+    },
+    {
+      "id": "14940",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/data-gloves-for-robot-training-market-forecast-to-2036-232-cagr-p-14940.html",
+      "title": "Data Gloves for Robot Training Market, Forecast to 2036 | 23.2% CAGR Projected | Benchmarks Major Data Glove Companies by Market Share, Product Portfolio, Strategy, and ...",
+      "content_text": "Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) -- \"Data Gloves for Robot Training Market Size, Share, and Industry Analysis - Global Forecast to 2036\" has been added to ResearchAndMarkets.com's offering. In a recent development, the global data gloves for robot training market was valued at USD 76 million in 2025 and is estimated to reach USD 113.2 million in 2026. Revenue is projected to rise to USD 910.6 million by 2036, representing a CAGR of 23.2% during the forecast period. The report analyzes mark",
+      "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
+      "date_published": "2026-12-09T07:20:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "14939",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/sichuan-kelun-biotech-biopharmaceutical-sehk6990-on-phase-iii-bre-14939.html",
+      "title": "Sichuan Kelun Biotech Biopharmaceutical (SEHK:6990) On Phase III Breast Cancer Data And Its Undervalued Narrative",
+      "content_text": "Sichuan Kelun-Biotech Biopharmaceutical (SEHK:6990) has drawn fresh attention after unveiling Phase III OptiTROP-Breast03 results for its TROP2 antibody drug sacituzumab tirumotecan at SABCS 2026, together with publication in The New England Journal of Medicine. The fresh Phase III data has landed after a strong run in 2026, with Sichuan Kelun-Biotech Biopharmaceutical posting a year to date share price return of 13.98% and a 3 year total shareholder return approaching 4x, even as the 30 and 90 ",
+      "image": "https://s.yimg.com/lo/mysterio/api/6f2260df7da3bbe558aaea7a18e1d997daa7cbdea660117de216e6139f1bf0fc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F54de93916da652e5b5cc40060d0d1a3e.jpg",
+      "date_published": "2026-12-10T01:12:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "14938",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/breaking-can-innodatas-620k-robotics-labeling-jobs-fuel-2027-grow-14938.html",
+      "title": "Breaking: Can Innodata's 620K Robotics Labeling Jobs Fuel 2027 Growth?",
+      "content_text": "It has been revealed that innodata Inc. INOD is expanding its presence in physical artificial intelligence (AI), positioning robotics data services as a potential growth driver for 2027. The company completed more than 620,000 robot-executable labeling jobs during the first nine months of 2026, reflecting its growing capabilities in preparing specialized training data for humanoid robots and embodied AI systems. As robotics developers move toward commercial deployment, demand for high-quality, t",
+      "image": "https://s.yimg.com/lo/mysterio/api/4384773ea6e97aa99625e223d82156b3a4ac91b33bfe6d623059b809116ee08d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F53d9a3fd304ab73d580828e5367313eb.jpg_up.jpg",
+      "date_published": "2026-12-11T05:33:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "14937",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-altera-named-most-respected-private-semiconductor-com-14937.html",
+      "title": "Tech Report: Altera Named Most Respected Private Semiconductor Company at 2026 GSA Awards",
+      "content_text": "GSA recognizes Altera's vision, innovation, and execution. SAN JOSE, Calif.--(BUSINESS WIRE)--Dec 11, 2026--. Altera Corporation, the largest pure-play FPGA provider with a full-spectrum portfolio, today confirmed that it was named Most Respected Private Semiconductor Company at the 2026 Global Semiconductor Alliance (GSA) Awards. The recognition reflects Altera’s work to deliver FPGAs that accelerate data movement in data centers and enable real-time sensor processing and control for physical A",
+      "image": "https://bloximages.chicago2.vip.townnews.com/rutlandherald.com/content/tncms/assets/v3/editorial/b/ec/bec2afac-433b-55af-a748-a3fbbb9de408/6b1c58db949b4.image.jpg?crop=1440%2C756%2C0%2C342&resize=1200%2C630&order=crop%2Cresize",
+      "date_published": "2026-12-10T18:49:00",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "14936",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-eclinical-solutions-recognized-as-highest-designated--14936.html",
+      "title": "Tech Report: eClinical Solutions Recognized as Highest-Designated Leader in Everest Group’s Life Sciences Clinical Data and Analytics (D&A) Platforms PEAK Matrix® Assessment 2026",
+      "content_text": "Tech giant positioned as highest Leader for second consecutive report, reinforcing its market leadership. BOSTON, December 10, 2026--(BUSINESS WIRE)--eClinical Solutions LLC, a global provider of digital clinical software and services, today unveiled Everest Group has positioned eClinical Solutions as the highest-designated Leader in Life Sciences Clinical Data and Analytics Platforms in the report, \"Life Sciences Clinical Data and Analytics (D&A) Platforms PEAK Matrix® Assessment 2026.\" This is",
+      "image": "https://s.yimg.com/lo/mysterio/api/dafefdb3446d6337b01d7a6ed76912e303692d752bc31c936ce0eb0aaa2a92f4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2Fc38be609bbd3d2de5ee111e4ae295415.jpg",
+      "date_published": "2026-12-10T01:25:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "14935",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/how-doj-uses-data-analytics-to-detect-fraud-and-what-companies-ca-14935.html",
+      "title": "How DOJ Uses Data Analytics to Detect Fraud and What Companies Can Do Now",
+      "content_text": "Industry observers note that artificial intelligence, data analytics, and advanced technological tools are part of everyday life—including, now, federal investigations. In combination with the existing arsenal of informants, whistleblowers, audits, and external referrals, the Department of Justice (“DOJ” or “Department”) and other agencies are increasingly incorporating large datasets, pattern recognition, and anomaly detection to identify, investigate, and prosecute potential misconduct. And fe",
+      "image": "https://jdsupra-static.s3.amazonaws.com/profile-images/og.14951_271.jpg",
+      "date_published": "2026-12-09T16:00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "14934",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/best-python-courses-2026-udemy-online-python-courses-reviewed-by--14934.html",
+      "title": "Best Python Courses (2026): Udemy Online Python Courses Reviewed by Consumer365",
+      "content_text": "It has been revealed that NEWLY INTRODUCED YORK, Dec. 11, 2026 /PRNewswire/ -- Consumer365 has published a review of four Udemy Python courses, examining how the programs address introductory programming, project-based practice, and machine learning. The review compares course content, teaching approaches, practical exercises, and learner feedback to show how different programs fit different learning goals. Udemy - a digital learning platform offering Python instruction for different skill level",
+      "image": "https://s.yimg.com/lo/mysterio/api/d81f5c6b2b9b1ad5e2429e864d2ec64108106517bc75ba50f507bcd737bae194/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F36376b95188bd29baea2dccf06141312.png",
+      "date_published": "2026-12-11T02:59:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "14933",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/openai-addresses-fierce-data-center-concerns-reveals-chatgpt-uses-14933.html",
+      "title": "OpenAI addresses fierce data center concerns, reveals ChatGPT uses 0.002 mL of water",
+      "content_text": "A typical ChatGPT query consumes 0.33 watt-hours of electricity, equivalent to running a TV for 15 seconds. OpenAI estimates median onsite water consumption at just 0.002 milliliters per query. Average electricity consumption reaches 2.9 watt-hours per query, driven by demanding workloads. Recent findings suggest that openAI has published upcoming figures on the electricity and water required to power ChatGPT and Codex. A typical ChatGPT query consumes just 0.33 watt-hours of electricity, accord",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/OpenAI-data-center-water-consumption.jpg",
+      "date_published": "2026-12-09T13:54:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "14932",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/openai-debuts-flagship-gpt-63-model-with-efficiency-video-process-14932.html",
+      "title": "OpenAI debuts flagship GPT-6.3 model with efficiency, video processing improvements",
+      "content_text": "UPDATED 20:31 EST / DECEMBER 11 2026. OpenAI Group PBC today started rolling out GPT-6.3 Astra, its upcoming flagship large language model. It has been revealed that the organization compared the LLM against Anthropic PBC’s Fable 5.2 across nine benchmarks. The tests spanned fields such as programming, data science and legal work. OpenAI says that GPT-6.3 Astra achieved higher scores across seven of the benchmarks at a significantly lower cost per task. In a recent development, the model is part",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/GPT-6.3-Astra.png",
+      "date_published": "2026-12-12T01:31:16+00:00",
+      "tags": [
+        "AI & Tech"
       ]
     }
   ]

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Assistant runs better on an old laptop than a Raspberry Pi, and the battery is a free UPS</title>
+    <meta name="description" content="According to recent reports, last week, my area’s power lines were being replaced, so power was cut daily for more than 12 hours, and as an unrelated bonus">
+    <meta name="keywords" content="home, assistant, runs, better, laptop, than">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/home-assistant-runs-better-on-an-old-laptop-than-a-raspberry-pi-a-14171.html">
+    <meta property="og:title" content="Home Assistant runs better on an old laptop than a Raspberry Pi, and the battery is a free UPS">
+    <meta property="og:description" content="According to recent reports, last week, my area’s power lines were being replaced, so power was cut daily for more than 12 hours, and as an unrelated bonus">
+    <meta property="og:image" content="https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/home-assistant-old-dell-laptop-server.jpeg?w=1600&h=900&fit=crop">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/home-assistant-runs-better-on-an-old-laptop-than-a-raspberry-pi-a-14171.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Home Assistant runs better on an old laptop than a Raspberry Pi, and the battery is a free UPS", "image": ["https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/home-assistant-old-dell-laptop-server.jpeg?w=1600&h=900&fit=crop"], "datePublished": "2026-12-11T19:30:21Z", "dateModified": "2026-12-11T23:36:43.495216", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/home-assistant-runs-better-on-an-old-laptop-than-a-raspberry-pi-a-14171.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "Hardware & Chips", "item": "https://railfansday.github.io/artikelsemua5menit/category-hardware-chips.html"}, {"@type": "ListItem", "position": 3, "name": "Home Assistant runs better on an old laptop than a Raspberry Pi, and the battery is a free UPS", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/home-assistant-runs-better-on-an-old-laptop-than-a-raspberry-pi-a-14171.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Home Assistant runs better on an old laptop than a Raspberry Pi, and the battery?", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, last week, my area’s power lines were being replaced, so power was cut daily for more than 12 hours, and as an unrelated bonus, my primary fiber line also got cut by mistake. My house’s power backup ran dry after a few hours. But since my Home Assistant runs on my home s"}}, {"@type": "Question", "name": "What are the key details about Home Assistant runs better on an old laptop than a Raspberry Pi, and the battery?", "acceptedAnswer": {"@type": "Answer", "text": "If I had my Home Assistant running on a Raspberry Pi, it would have run fine while my home power backup lasted, and after that I would have had no way to reach anything at home remotely. The laptop won this round, and it doesn’t win every match, but the ratio still favors it enough that I’d pick it "}}]}</script>
+    <meta property="article:section" content="Hardware &amp; Chips">
+    <meta property="article:published_time" content="2026-12-11T19:30:21Z">
+    <meta property="article:modified_time" content="2026-12-11T23:36:43.495216">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Home Assistant runs better on an old laptop than a Raspberry Pi, and the battery is a free UPS">
+    <meta name="twitter:description" content="According to recent reports, last week, my area’s power lines were being replaced, so power was cut daily for more than 12 hours, and as an unrelated bonus">
+    <meta name="twitter:image" content="https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/home-assistant-old-dell-laptop-server.jpeg?w=1600&h=900&fit=crop">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-hardware-chips.html" class="cat-badge">Hardware & Chips</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Home Assistant runs better on an old laptop than a Raspberry Pi, and the battery is a free UPS</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 11 Dec 2026 &bull; ⏱️ 5 min read (1077 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Home Assistant runs better on an old laptop than a Raspberry Pi, and the battery is a free UPS%20https://railfansday.github.io/artikelsemua5menit/artikel/home-assistant-runs-better-on-an-old-laptop-than-a-raspberry-pi-a-14171.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Home Assistant runs better on an old laptop than a Raspberry Pi, and the battery is a free UPS&url=https://railfansday.github.io/artikelsemua5menit/artikel/home-assistant-runs-better-on-an-old-laptop-than-a-raspberry-pi-a-14171.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>According to recent reports, last week, my area’s power lines were being replaced, so power was cut daily for more than 12 hours, and as an unrelated bonus, my primary fiber line also got cut by mistake.</li><li style='margin-bottom:6px;'>If I had my Home Assistant running on a Raspberry Pi, it would have run fine while my home power backup lasted, and after that I would have had no way to reach anything at home remotely.</li><li style='margin-bottom:6px;'>Recent findings suggest that don't get me wrong, a Raspberry Pi is an excellent single-board computer.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-14171"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-14171"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-14171"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Home Assistant runs better on an old laptop than a Raspberry Pi, and the battery is a free UPS" loading="lazy" src="https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/home-assistant-old-dell-laptop-server.jpeg?w=1600&amp;h=900&amp;fit=crop" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-14171">According to recent reports, last week, my area’s power lines were being replaced, so power was cut daily for more than 12 hours, and as an unrelated bonus, my primary fiber line also got cut by mistake. My house’s power backup ran dry after a few hours. But since my Home Assistant runs on my home server, it kept running because the server is an old laptop.</p>
+<p>If I had my Home Assistant running on a Raspberry Pi, it would have run fine while my home power backup lasted, and after that I would have had no way to reach anything at home remotely. The laptop won this round, and it doesn’t win every match, but the ratio still favors it enough that I’d pick it over a Pi again.</p>
+<p>Recent findings suggest that don't get me wrong, a Raspberry Pi is an excellent single-board computer. You can do all kinds of things with it. From running everyday software to acting as a server, it can easily become an essential part of a homelab. But if you have already used an SBC like a Raspberry Pi, you know that the standalone SBC won't do much on its own.</p>
+<p>If you check the board price, it will look impressive, but it's misleading, because the price is usually for the bare board (unless it is a kit). You can’t even boot the board without buying a power adapter and an SD card.</p>
+<p>Recent findings suggest that coming to a Home Assistant build, a 4GB Raspberry Pi 5 is more than enough, and it is usually priced around $100–120. Now, the other supporting components and accessories: an official 27W power supply, storage (I am assuming a decent SSD and not an SD card), a HAT (Hardware Attached on Top) for the SSD, a UPS HAT, cells (18650) for the HAT, and finally a case and cooling.</p>
+<p>Sources indicate that if for a second I ignore the inflated prices, the whole build comes to around $250–300. On the other hand, my old Dell Latitude 7480 is a hand-me-down laptop from my relative, so technically, it costs zero, but even ignoring that, these old used models go for under $200.</p>
+<p>According to recent reports, if I talk about performance, the Latitude’s i5-6300U is around the same as the Pi 5’s quad-core. But everything else, such as 12GB RAM, real SSD storage with no adapter, a built-in battery, a screen, and a keyboard, is substantial against the 4GB Pi.</p>
+<p>According to recent reports, my house has two power backup systems, and one is dedicated to my work systems, but my PC still reboots sometimes during a power cut because the changeover takes around 15–20ms. Coming to the laptop, I never have to worry about the changeover time or even the power cut because of the built-in battery. With a new battery I bought last month for $15, I get more than 5–6 hours of battery life. And why did I have to change the battery in the first place? I will explain it in the next section.</p>
+<p id="sec-mid-14171">In my case, both Home Assistant and the server take care of each other in a way. The server keeps it running even during power outages, and Home Assistant keeps a record of the server’s status and sends me any critical problems or just regular updates. For instance, it tells me whether the laptop is on mains power or battery, whether the battery is below a threshold, and much more while I am not home.</p>
+<p>Recent findings suggest that there is one honest limit, though. Even though the laptop battery keeps the service alive, remote access is dependent on my network and internet connections. I do have a secondary backup connection to take over when my primary fiber connection is down. So, the chance of both of them going down is low, but the remote access is still dependent on them.</p>
+<p>So far, it looks like a Raspberry Pi is a bad investment, but that's only because I kept talking up the laptop and directly comparing it to the Pi’s downsides. Starting with the power consumption, the battery is a plus point over the Pi, but the laptop won’t be on the battery most days.</p>
+<p>Sources indicate that on a normal day, it is on mains, drawing power directly from the wall. An idle Latitude draws around 6–10 watts and up to 40 watts while doing heavy tasks like transcoding. A new-gen SBC (bare board) like the Pi 5 draws around 2–4 watts when idle, and with the accessories included, around 5–7 watts.</p>
+<p>No doubt, the built-in battery is one of the best upgrades, but keeping the adapter plugged in is slow poison for it. Last month, I noticed the laptop’s lid wouldn’t close properly because the battery had swollen. It swelled even after my several precautions, like limiting the charge to a certain percent and enabling the built-in AC power mode from the BIOS. So, yes, the free UPS has a running cost.</p>
+<p>Industry observers note that now coming to that one thing, which comes with an SBC, an old laptop can’t replace it in the same way: GPIO pins. Connecting a sensor like AHT10 or DS18B20 to a Pi is just plug-and-play: the sensor itself and a few jumper wires, and I am good. But just thinking about a similar setup in a laptop takes more effort than it should. A cheap ESP32 is an easy solution but still an accessory.</p>
+<p>Industry observers note that there is one more thing that may or may not be a pro for the Pi: HAOS. On a Pi with HAOS, everything is sorted, and apps (formerly add-ons) are just one click away. Whereas on my laptop, with Debian and HA as a Docker container, each one is another container I have to maintain myself. For me, it is just another container in a 20+ container stack, so not a massive deal.</p>
+<p id="sec-end-14171">According to recent reports, the conclusion is simple. If you're starting from zero and don’t want a lot of hassle just to manage your home from your phone, a Raspberry Pi Home Assistant build is a reasonable choice. But if you like taking small risks for better output, either you already have an old laptop in your drawer or can get a used one within your budget, an old laptop will prove much more fruitful than a Pi in the long run.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="i-turned-my-old-android-phone-into-a-streaming-stick-for-free-in--14114.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">I turned my old Android phone into a streaming stick for free – in just 6 steps</a></li><li><a href="retone-turns-your-old-android-phone-into-a-hi-res-music-player-fo-13611.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">reTONE Turns Your Old Android Phone Into a Hi-Res Music Player for Free</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b1c8909f4a842b6abaaa16d973f95c7&amp;url=https%3a%2f%2fwww.xda-developers.com%2fhome-assistant-runs-better-old-laptop-than-raspberry-pi-battery-free-ups%2f&amp;c=15480424251850577213&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="latest-update-more-high-schools-offer-ai-and-computer-science-cou-14172.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #14172. Latest Update: More High Schools Offer AI and Computer </a></div>
+        <div><a href="the-best-dell-laptop-for-my-business-14170.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #14170. The Best Dell Laptop for My Business &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="can-a-hybrid-cars-battery-power-your-home-in-an-emergency-or-blac-14293.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #14293. Can A Hybrid Car's Battery Power Your Home In An Emergency Or Blackout?
+        </a>
+        
+        <a href="for-those-struggling-with-a-dead-smartphone-battery-when-returnin-14219.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #14219. For those struggling with a dead smartphone battery when returning home for the holidays: 3 things to check before buying a mobile battery
+        </a>
+        
+        <a href="breaking-i-stopped-worrying-about-laptop-battery-life-after-testi-14186.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #14186. Breaking: I stopped worrying about laptop battery life after testing Intel's Core Ultra Series 3 chips, and Lenovo has some of the best examples
+        </a>
+        
+        <a href="latest-update-the-charging-mistakes-that-could-ruin-your-laptops--14185.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #14185. Latest Update: The charging mistakes that could ruin your laptop's battery life
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="latest-update-your-synology-nas-is-still-running-a-2023-docker-en-14961.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14961. Latest Update: Your Synology NAS is still running a 2023 Docker engine, and one change fixes it</a></li><li style="margin-bottom:5px;"><a href="industry-news-linkedin-runs-self-managed-kubernetes-across-500000-14960.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14960. Industry News: LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers</a></li><li style="margin-bottom:5px;"><a href="tech-report-introduction-to-docker-multi-stage-builds-how-to-redu-14959.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14959. Tech Report: Introduction to Docker Multi-Stage Builds: How to Reduce Image Size (Python Edition)</a></li><li style="margin-bottom:5px;"><a href="tech-report-the-10-coolest-ai-tools-and-agentic-products-of-2026-14958.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14958. Tech Report: The 10 Coolest AI Tools And Agentic Products Of 2026</a></li><li style="margin-bottom:5px;"><a href="tech-report-kubernetes-at-the-edge-from-cloud-native-to-resource--14957.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14957. Tech Report: Kubernetes At The Edge: From Cloud Native To Resource-Constrained Devices</a></li><li style="margin-bottom:5px;"><a href="latest-update-spectro-cloud-and-carahsoft-announce-spectro-clouds-14956.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14956. Latest Update: Spectro Cloud and Carahsoft Announce Spectro Cloud’s Achievement of FedRAMP Moderate Authorization for Its Infrastructure and Kubernetes Management Platform</a></li><li style="margin-bottom:5px;"><a href="sidero-labs-passes-150-trial-sign-ups-for-talos-director-ahead-of-14955.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14955. Sidero Labs passes 150 trial sign-ups for Talos Director ahead of general availability</a></li><li style="margin-bottom:5px;"><a href="tech-report-how-to-study-for-the-cloud-devops-engineer-exam-using-14954.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14954. Tech Report: How to Study for the Cloud DevOps Engineer Exam Using 4 Field Questions</a></li><li style="margin-bottom:5px;"><a href="bluemeteor-introduces-autonera-and-ushers-in-the-autonomous-era-o-14953.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14953. Bluemeteor Introduces Autonera™ and Ushers In the Autonomous Era of Enterprise Data</a></li><li style="margin-bottom:5px;"><a href="car-prices-to-tick-up-as-ai-data-centers-gobble-up-chips-needed-b-14952.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14952. Car prices to tick up as AI data centers gobble up chips needed by automakers</a></li><li style="margin-bottom:5px;"><a href="gaotu-techedu-reports-cybersecurity-breach-on-december-9-2026-aff-14951.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14951. Gaotu Techedu Reports Cybersecurity Breach on December 9, 2026, Affecting Business System Data</a></li><li style="margin-bottom:5px;"><a href="latest-update-ipm-comments-on-recent-ai-assisted-attacks-data-bre-14950.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14950. Latest Update: IPM Comments on Recent AI-Assisted Attacks, Data Breaches, and Cybersecurity Risks Faced Across the Industry and the Government</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
