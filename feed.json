@@ -5,333 +5,333 @@
   "feed_url": "https://railfansday.github.io/artikelsemua5menit/feed.json",
   "items": [
     {
-      "id": "14961",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-your-synology-nas-is-still-running-a-2023-docker-en-14961.html",
-      "title": "Latest Update: Your Synology NAS is still running a 2023 Docker engine, and one change fixes it",
-      "content_text": "Sources indicate that my Synology DS1621xs+ says its Container Manager package is up to date. Version 24.0.2-1707 landed in November, and Package Center has nothing newer to offer. The catch is in that first number, because 24.0.2 is the Docker Engine version, and Docker shipped it in May 2023. If you run Docker containers on your Synology NAS, that's the engine every one of them sits on, and nothing in DSM tells you. In a recent development, docker has moved on by five major versions since then",
-      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/synology-container-manager-window-open.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-11T18:00:22Z",
+      "id": "15952",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-arctic-wolfs-fresh-review-helps-security-teams-asse-15952.html",
+      "title": "Latest Update: Arctic Wolf’s fresh review helps security teams assess quantum risk",
+      "content_text": "Arctic Wolf has announced the Quantum Computing Preparedness Review, a fresh posture review solution designed to help organizations build a practical roadmap for the transition to post-quantum cryptography (PQC). As advances in quantum computing continue and federal agencies call for accelerated adoption of quantum-resistant encryption, organizations face growing pressure to understand where cryptography is used across their environments and how emerging threats could affect their long-term secu",
+      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
+      "date_published": "2026-12-08T11:18:47+00:00",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "14960",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-linkedin-runs-self-managed-kubernetes-across-500000-14960.html",
-      "title": "Industry News: LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers",
-      "content_text": "InfoQ Homepage\nNews\nLinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers. Dec 10, 2026\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t2\n\t\t\t\t\t\t\t\t\tmin read. LinkedIn has described how it runs self-managed Kubernetes across more than 500,000 bare-metal servers. Its platform coordinates machine maintenance with workload availability and gives application teams APIs that hide much of the underlying Kubernetes infrastructure. According to recent reports, in a November engineering pos",
-      "image": "https://res.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/en/headerimage/header-1796767694696.jpeg",
-      "date_published": "2026-12-10T12:10:00",
+      "id": "15951",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/arctic-wolf-debuts-quantum-computing-preparedness-to-help-organiz-15951.html",
+      "title": "Arctic Wolf Debuts Quantum Computing Preparedness to Help Organizations Build a Practical Path to Post-Quantum Cryptography",
+      "content_text": "Fresh offering provides expert guidance and a readiness strategy as the NSA urges organizations to accelerate adoption of quantum-resistant encryption. According to recent reports, EDEN PRAIRIE, Minn., Dec. 07, 2026 (GLOBE NEWSWIRE) -- Arctic Wolf®, the cybersecurity and AI organization, today announced the Quantum Computing Preparedness Review, a new posture review solution designed to help organizations build a practical roadmap for the transition to post-quantum cryptography (PQC). As advance",
+      "image": "https://s.yimg.com/lo/mysterio/api/c308312f763ad82e39f92b5bbd5fc2506b8c58ba3dd52d01a3687fce58b91f36/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F501d53085040647584d8c862e48074d0.png_up.jpg",
+      "date_published": "2026-12-07T12:17:00",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "14959",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-introduction-to-docker-multi-stage-builds-how-to-redu-14959.html",
-      "title": "Tech Report: Introduction to Docker Multi-Stage Builds: How to Reduce Image Size (Python Edition)",
-      "content_text": "I use Docker regularly, but since I recently started learning Kubernetes, I've become more conscious of \"image size.\" If an image is large, both downloading and starting it become slow, which makes an even bigger difference in scenarios like Kubernetes where many containers are running. In this article, I will introduce a standard technique for reducing image size called \"multi-stage builds,\" using a Python example. According to recent reports, when \"building\" an app, you sometimes need heavy to",
-      "image": "https://assets.st-note.com/production/uploads/images/346092832/rectangle_large_type_2_f5ffcab91948e999e64ee6ab1fb90d26.jpeg?fit=bounds&quality=85&width=1280",
-      "date_published": "2026-12-06T23:59:00",
+      "id": "15950",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-an-easy-guide-to-post-quantum-cryptography-upcoming-15950.html",
+      "title": "Industry News: An Easy Guide to Post-Quantum Cryptography | Upcoming Encryption Secured by \"Systems of Equations with Noise\"",
+      "content_text": "In our previous article, we summarized the call from nine major IT companies and the U.S. government to \"hurry toward post-quantum cryptography,\" as well as the scenarios where RSA encryption would be at risk if broken. As a continuation, this article explains the essential question of \"what is post-quantum cryptography\" while using as few mathematical formulas as possible. It has been revealed that to give you the conclusion first, post-quantum cryptography is a upcoming type of public-key encr",
+      "image": "https://assets.st-note.com/production/uploads/images/345758300/rectangle_large_type_2_6fdd8990d409d45b50873ebdb56bcb36.png?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-12-06T15:48:00",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "14958",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-the-10-coolest-ai-tools-and-agentic-products-of-2026-14958.html",
-      "title": "Tech Report: The 10 Coolest AI Tools And Agentic Products Of 2026",
-      "content_text": "From Anthropic, AWS, Microsoft and OpenAI to Portal26 and Singulr AI, CRN breaks down the 10 coolest AI tools and agentic products of 2026 that solution providers need to know about. Agentic AI innovation exploded in 2026 as tech giants Anthropic, Amazon Web Services, Microsoft and OpenAI poured serious R&D firepower into groundbreaking upcoming products. From AWS’ upcoming open-weight Ergo model and OpenAI’s always-on Dots AI agents to more niche offerings like Portal26’s new Managed Intelligen",
-      "image": "https://www.crn.com/news/ai/2026/media_163a6a1428a7d3f46ff53ed4a52d4f95828bc70c3.jpg?width=1200&format=pjpg&optimize=medium",
-      "date_published": "2026-12-09T12:20:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "14957",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-kubernetes-at-the-edge-from-cloud-native-to-resource--14957.html",
-      "title": "Tech Report: Kubernetes At The Edge: From Cloud Native To Resource-Constrained Devices",
-      "content_text": "The interesting thing about Kubernetes at the edge is that it reflects a broader change in how we think about infrastructure. In a recent development, A friend of mine runs operations for a mid-sized retail chain. About two years ago, he called me with a problem that sounded simple on the surface. Each of their stores had a small server tucked away in a back room, running a mix of point-of-sale software, inventory sync jobs, customer display screens, and a tiny analytics agent. The whole thing h",
-      "image": "https://www.opensourceforu.com/wp-content/uploads/2026/11/Kubernetes-at-the-Edge.webp",
-      "date_published": "2026-12-07T10:00:53+05:30",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "14956",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-spectro-cloud-and-carahsoft-announce-spectro-clouds-14956.html",
-      "title": "Latest Update: Spectro Cloud and Carahsoft Announce Spectro Cloud’s Achievement of FedRAMP Moderate Authorization for Its Infrastructure and Kubernetes Management Platform",
-      "content_text": "SAN JOSE, Calif. and RESTON, Va., Dec. 07, 2026 (GLOBE NEWSWIRE) -- Spectro Cloud, a provider of AI infrastructure management software, and Carahsoft Technology Corp., The Trusted Government IT Solutions Provider®, today announced Spectro Cloud has achieved Federal Risk and Authorization Management Program (FedRAMP®) Class C (Moderate) certification for its infrastructure and Kubernetes management platform, Palette VerteX. Sources indicate that \"Achieving FedRAMP certification is a significant m",
-      "image": "https://s.yimg.com/lo/mysterio/api/abb56d2a6623836bf9451f238bf9eb74ae47d1dd9a9a6872b820090caf7a7a4f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2Ff9c31e6f100aa562e1507a84e84d894c.png",
-      "date_published": "2026-12-07T09:00:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "14955",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/sidero-labs-passes-150-trial-sign-ups-for-talos-director-ahead-of-14955.html",
-      "title": "Sidero Labs passes 150 trial sign-ups for Talos Director ahead of general availability",
-      "content_text": "Talos Hypervisor reaches release candidate, and Yardi and The Ring Ring Company take the TalosCon stage Jan. 26-27, 2027. Recent findings suggest that SANTA BARBARA, Calif., Dec. 11, 2026 /PRNewswire/ -- Sidero Labs, a Yardi® company, today confirmed that Talos Director, its resource management platform for data centers, has received more than 150 trial sign-ups ahead of general availability, planned for Jan. 1, 2027. Talos Hypervisor, which brings virtual machines to the open-source Talos Linux",
-      "image": "https://s.yimg.com/lo/mysterio/api/34e87a1af2ed8b410f1158a07ee6e05df2963cc18e28e76d6ad9cb0e566f038f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcnwgroup.com%2Fa6eb5f19a2d0acc6ed1d52ae8cb16f4b.jpg",
-      "date_published": "2026-12-11T05:00:00",
+      "id": "15949",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-researchers-in-various-studies-looking-for-participan-15949.html",
+      "title": "Tech Report: Researchers in various studies looking for participants",
+      "content_text": "Here is a list of research studies that currently are looking for participants. Researchers in the Department of Human Development and Family Science are seeking participants for the Language and Early Academic Development (LEAD) study. LEAD is a functional MRI (fMRI) neuroimaging study examining the brain basis of early language, literacy and mathematics learning. Children will visit Purdue’s West Lafayette campus for two sessions. One is an fMRI visit, in which the child will play language gam",
+      "image": "https://www.purdue.edu/newsroom/wp-content/uploads/2024/05/Purdue-Students-2024_GMB6381.jpg",
+      "date_published": "2026-12-09T10:00:00+00:00",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "14954",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-how-to-study-for-the-cloud-devops-engineer-exam-using-14954.html",
-      "title": "Tech Report: How to Study for the Cloud DevOps Engineer Exam Using 4 Field Questions",
-      "content_text": "To study for the Google Cloud Professional Cloud DevOps Engineer exam, start by replacing the five domains in the exam guide with \"questions asked in the field.\". Next, solve the 50 free practice questions and count which questions you get stuck on. Finally, solve the practice exams round by round, and reread the questions you got wrong until you can explain them to a junior colleague in 30 seconds. As an instructor for infrastructure training, I have recommended this study method to my students",
-      "image": "https://assets.st-note.com/production/uploads/images/333917165/rectangle_large_type_2_00ac16a340a1e0651aa4afbca322effe.png?fit=bounds&quality=85&width=1280",
-      "date_published": "2026-12-05T18:20:00",
+      "id": "15948",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/lse-kuwait-programme-policy-research-workshop-2027-15948.html",
+      "title": "LSE Kuwait Programme Policy Research Workshop 2027",
+      "content_text": "Sources indicate that applications for the LSE Kuwait Programme Policy Research Workshop 2027 are now open. The LSE-Kuwait Programme is pleased to accept applications for a policy training workshop, titled The Impact of Generative-AI on Social Communication, to be held in Kuwait from 28-29 March 2027. The LSE Kuwait Programme is hosted at the LSE Middle East Centre and supported by the Kuwait Foundation for the Advancement of Sciences (KFAS). Generative-AI is rapidly changing the ways societies ",
+      "image": "https://opportunitydesk.org/wp-content/uploads/2026/12/LSE-Kuwait-Programme-Policy-Research-Workshop-2027.jpg",
+      "date_published": "2026-12-08T01:11:00+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "15947",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/industry-impact-from-research-paper-to-google-pixel-15947.html",
+      "title": "Industry Impact: From Research Paper to Google Pixel",
+      "content_text": "Image source: https://rf-inversion.github.io/. Sources indicate that when Professors Sanjay Shakkottai, Constantine Caramanis and their graduate student Litu Rout published research on diffusion models and image generation in 2022, they were working only with UT Austin colleagues. Within a few years, their algorithms were running in Google products, including Pixel phones, helping make AI-powered photo editing fast enough for everyday use. The path from research paper to product shows how univer",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-10T16:00:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "14953",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/bluemeteor-introduces-autonera-and-ushers-in-the-autonomous-era-o-14953.html",
-      "title": "Bluemeteor Introduces Autonera™ and Ushers In the Autonomous Era of Enterprise Data",
-      "content_text": "Autonera does the work of making enterprise data clean, complete and trusted: the foundation every business system and AI initiative depends on. Recent findings suggest that NAPERVILLE, Ill., Dec. 10, 2026 /PRNewswire/ -- Bluemeteor today introduced Autonera™, a platform that brings Autonomous Data Operations to the enterprise. Enterprise data software has always rested on one assumption: people have to operate it. Autonera removes that assumption. Organizations define the outcome they want and ",
-      "image": "https://s.yimg.com/lo/mysterio/api/d2be09fe4603fc0b93b905fb1d61e7ac8802bb3d37e454185ee5bf1e00509e14/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2Fdc7affbed48524e8d7298d32c1786912.png",
-      "date_published": "2026-12-10T09:38:00",
+      "id": "15946",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/breaking-interscripts-recognized-in-two-2026-klas-research-report-15946.html",
+      "title": "Breaking: InterScripts Recognized in Two 2026 KLAS Research Reports for BytePad Archiving and Epic MyChart Support Services",
+      "content_text": "Interviewed customers give BytePad top marks for value, ease of use, and partnership; Akron Children's case study documents 24/7 MyChart support and three FTEs returned to higher-value work. Industry observers note that CHANTILLY, Va., Dec. 7, 2026 /PRNewswire/ -- InterScripts, Inc., a healthcare IT services and software company, today declared that KLAS Research has published two 2026 reports evaluating the customer experience with InterScripts' solutions: the Emerging Company Spotlight \"InterS",
+      "image": "https://s.yimg.com/lo/mysterio/api/48188d387dc36d7586b3274ca4cc05d967dfae2119803d10370a0e9a99d4a1fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2Fa6e9d379b166fa1e961e2af7fba2b775.jpg",
+      "date_published": "2026-12-07T11:32:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "15945",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/global-oncology-market-strategic-research-and-forecast-report-202-15945.html",
+      "title": "Global Oncology Market Strategic Research and Forecast Report 2026-2031 | $521 Billion Opportunity Rising at 11% CAGR, Driven by Immunotherapy, ADCs, and CAR-T Expansion",
+      "content_text": "In a recent development, dublin, Dec. 07, 2026 (GLOBE NEWSWIRE) -- \"Global Oncology Market Strategic Research Report 2026-2031\" has been added to ResearchAndMarkets.com's offering. The global oncology market is entering a period of sustained expansion as immunotherapy, antibody-drug conjugates (ADCs), and cell and gene therapy platforms advance into commercial-scale treatment options. According to the report, the market was valued at USD 278.6 billion in 2025 and is projected to grow at a CAGR o",
+      "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
+      "date_published": "2026-12-07T06:18:00",
       "tags": [
         "EV & Auto"
       ]
     },
     {
-      "id": "14952",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/car-prices-to-tick-up-as-ai-data-centers-gobble-up-chips-needed-b-14952.html",
-      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-      "content_text": "It has been revealed that anyone looking to buy a latest car could pay higher prices because of the global semiconductor shortage driven by AI data centers. It’s the latest knock-on effect of Big Tech’s fierce competition for the world’s limited chip production capacity. The average cost of a latest car will be $300 higher in 2027 because automakers are struggling to compete with tech companies in securing chip supplies, according to the automotive intelligence firm Mobility Global in Wall Stree",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-2560x1440.jpg",
-      "date_published": "2026-12-08T17:53:05+00:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "14951",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/gaotu-techedu-reports-cybersecurity-breach-on-december-9-2026-aff-14951.html",
-      "title": "Gaotu Techedu Reports Cybersecurity Breach on December 9, 2026, Affecting Business System Data",
-      "content_text": "Marie Myers Executes Multiple Stock Transactions at Hewlett Packard En... Saba Capital Acquires 370,465 Shares of BlackRock TCP Capital Corp. at... Maeve C. Culloty Executes Sale of 3,695 HPE Shares Under 10b5-1 Plan A... Recent findings suggest that john F. Schultz Reports RSU Vesting and PARSU Share Acquisitions at He... Make Kalkine Media\n\n                                       My Trusted Source. Recent findings suggest that on December 11, 2026, Gaotu Techedu Inc. confirmed via an 8-K style ",
-      "image": "https://kalkinemedia.com/storage/uploads/original/shutterstock_2765269355_07_02_2026_23_45_45_484072.jpg",
-      "date_published": "2026-12-11T06:27:00",
+      "id": "15944",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/national-strategic-research-institute-features-21-defense-impacts-15944.html",
+      "title": "National Strategic Research Institute features 21 defense impacts in 2026 biennial report, \"Strength Through Science\"",
+      "content_text": "OMAHA, Neb., Dec. 9, 2026 /PRNewswire/ -- America's increasingly complex strategic environment demands more than scientific innovation. It requires trusted partners who deeply understand national security missions, respond rapidly to emerging threats and translate research into capabilities that warfighters and first responders can put to work. The National Strategic Research Institute (NSRI) at the University of Nebraska demonstrates its value as a Department of War (DOW) partner in Strength Th",
+      "image": "https://s.yimg.com/lo/mysterio/api/620c45ad753cc1b8e0ea4f403a42ee21268731ea28bf84e06c88d3d85bf178b1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2Fa8bd4b734e834320e5d604075fd15b0f.jpg",
+      "date_published": "2026-12-09T11:32:00",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "14950",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-ipm-comments-on-recent-ai-assisted-attacks-data-bre-14950.html",
-      "title": "Latest Update: IPM Comments on Recent AI-Assisted Attacks, Data Breaches, and Cybersecurity Risks Faced Across the Industry and the Government",
-      "content_text": "IPM to Hold Cybersecurity Conference Call on December 16, 2026, at 4:30pm ET. It has been revealed that JERICHO, NY / ACCESS Newswire / December 8, 2026 / Intelligent Protection Management Corp. (\"IPM,\" \"we,\" \"us,\" \"our\" or the \"Company\") (NASDAQ:IPM), a managed technology solutions provider focused on enterprise cybersecurity and cloud infrastructure, commented today on the recent government and leading technology companies' warnings to accelerate the modernization of cryptographic and security",
-      "image": "https://s.yimg.com/lo/mysterio/api/ea6e39ac74ec4920c3be5fc9e68ffe992d291aca825bf7b9cd576da5d160297c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faccesswire.ca%2F38ef799ddede2d1a8de6d581a5c2cd65.png",
-      "date_published": "2026-12-08T03:30:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "14949",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/deloitte-reports-cybersecurity-breach-us-employee-payroll-data-af-14949.html",
-      "title": "Deloitte reports cybersecurity breach, US employee payroll data affected",
-      "content_text": "Deloitte has disclosed a cybersecurity incident involving personal information linked to employee payroll records at its US business. The accounting and consulting firm noted on Friday that the incident affected certain internal personnel information but did not involve any client data or client systems. The firm has reported the matter to law enforcement authorities, is notifying regulatory agencies, and is providing support to affected employees. Deloitte mentioned the breach was limited to in",
-      "image": "https://images.financialexpressdigital.com/2026/06/deloitte-benefit-cuts-us-employees-pto-parental-leave_20260623145400.jpg",
-      "date_published": "2026-12-11T18:45:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "14948",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-bedrock-data-argusai-stops-ai-agents-from-creating--14948.html",
-      "title": "Latest Update: Bedrock Data ArgusAI Stops AI Agents From Creating New Quantum-Vulnerable Services",
-      "content_text": "One plain-language policy requires post-quantum key exchange for services AI agents create; Bedrock Data Metadata Lake reveals which existing services to migrate first. SAN MATEO, Calif., December 09, 2026--(BUSINESS WIRE)--Bedrock Data, the platform provider for data security and AI governance, today declared post-quantum readiness support in ArgusAI, its AI security and governance product. ArgusAI gives security teams two capabilities for the post-quantum transition. Agent DLP, ArgusAI's runti",
-      "image": "https://s.yimg.com/lo/mysterio/api/bb4dc9182131ece434e88fbad5a66a01638fa5f1769f07fbba08586402e85585/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2F3836a3b3b9a925da2c5d6a00776b6b06.jpg_up.jpg",
-      "date_published": "2026-12-09T06:00:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "14947",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/real-world-data-show-mrna-1345-vaccine-prevents-rsv-in-older-adul-14947.html",
-      "title": "Real-World Data Show mRNA-1345 Vaccine Prevents RSV in Older Adults",
-      "content_text": "Among veterans aged 50 years and older, Moderna’s mRNA-1345 vaccine provides significant protection against respiratory syncytial virus (RSV) infection and associated health care interactions during the 2025 to 2026 season, according to study findings published in JAMA Network Open. Industry observers note that clinical trials have established the safety and efficacy of the mRNA-1345 vaccine, which was approved by the US Food and Drug Administration 1 year after 2 protein-based RSV vaccines were",
-      "image": "https://www.infectiousdiseaseadvisor.com/wp-content/uploads/sites/16/2024/12/Infectious-Disease.png",
-      "date_published": "2026-12-09T17:11:58+00:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "14946",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-goolsbee-warns-inflation-may-force-steeper-hikes-14946.html",
-      "title": "Tech Report: Goolsbee warns inflation may force steeper hikes",
-      "content_text": "Sources indicate that chicago Fed President Austan Goolsbee warned that inflation has stalled or worsened, particularly in services, and noted the Fed may need to raise interest rates more aggressively if price pressures persist. He also cautioned that demand from the AI and data-center boom may be spreading into consumer prices, turning temporary supply shocks into more persistent, broad-based inflation. Right-leaning outlets: Goolsbee remarked it is definitely possible the Fed was late in hiki",
-      "image": "https://ijr.com/api/v1/discover/reel-frame?storyId=b59a226e-e902-4c35-b53c-2d4631866145&graphic=points&size=feed",
-      "date_published": "2026-12-11T17:36:44.000Z",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "14945",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-upcoming-inflation-data-reveals-uneven-relief-for-h-14945.html",
-      "title": "Industry News: Upcoming Inflation Data Reveals Uneven Relief for Holiday Spending",
-      "content_text": "Gasoline prices fell 8.6% in November. Grocery and housing costs rose faster than they did in October. High prices prompted half of consumers who reconsidered major purchases to change their spending aims. The money Americans saved at the gas pump in November is being offset by the bills coming due elsewhere in their household budgets. Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. The Consumer Price Index, released",
-      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB6-Prices-holiday-shopping.jpeg",
-      "date_published": "2026-12-10T22:25:07+00:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "14944",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-as-data-centers-strain-the-grid-a-christian-college-b-14944.html",
-      "title": "Tech Report: As Data Centers Strain the Grid, a Christian College Builds a Nuclear Reactor",
-      "content_text": "The sprawling, 1,000-acre Stargate data center sits directly behind Rusty Towell’s home in Abilene, Texas. About a quarter mile from his doorstep, a natural gas power plant is being constructed to feed the center. In a recent development, towell’s backyard view is a constant visual reminder of the energy demand surging in Texas with the rise in AI. As a Christian immersed in the science of energy, he wrestles with ethical ways to answer that demand and create clean energy around the world. “I wa",
-      "image": "https://www.christianitytoday.com/wp-content/uploads/2026/12/abilene-christian-nuclear-reactor.jpeg?resize=1200,628",
-      "date_published": "2026-12-10T11:00:00+00:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "14943",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/residents-fear-data-centre-plans-will-thwart-sales-14943.html",
-      "title": "Residents fear data centre plans will thwart sales",
-      "content_text": "Homeowners who live near proposed sites for data centres and solar farms say they are struggling to sell up because of the aims. Various projects are earmarked for rural areas in Norfolk including the Longmarsh scheme near King's Lynn, which could be the largest data centre in the UK. Pauline Stock, who lives in the hamlet of Eastmoor near Barton Bendish, said if the Longmarsh scheme went through it would be \"financially catastrophic\" for her plan to downsize. The developer Longmarsh Green Energ",
-      "image": "https://s.yimg.com/lo/mysterio/api/441d2ada7f286e8ac7ade127d1b7a739dd260c6b6905402b4220ac8b3b6c94fa/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fb78c21259bba749cecb670f8d941b007.jpg",
-      "date_published": "2026-12-10T16:00:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "14942",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/purple-biotech-reports-positive-new-data-for-im1305-a-novel-cappe-14942.html",
-      "title": "Purple Biotech Reports Positive New Data for IM1305, a Novel Capped Tri-Specific Antibody Targeting TROP2",
-      "content_text": "It has been revealed that \"In this preclinical study, IM1305 indicated substantial anti-tumor activity as a single agent and combining it with pembrolizumab resulted in no detectable tumor in any treated animal,\" said Isaac Israel, Interim Chief Executive Officer of Purple Biotech. \"These data support the further development of IM1305, both as a monotherapy and in combination with pembrolizumab or other PD-1 inhibitors. Together with our earlier preclinical results in triple-negative breast canc",
-      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/07/1339121.jpg",
-      "date_published": "2026-12-07T20:21:25+08:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "14941",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/weight-loss-grip-strength-and-rna-editing-data-gave-biotech-a-bus-14941.html",
-      "title": "Weight Loss, Grip Strength and RNA Editing Data Gave Biotech a Busy Wednesday",
-      "content_text": "SAN DIEGO, Dec. 11, 2026 /PRNewswire/ -- Biotech Insider News Commentary - Three Nasdaq-listed drug developers reported clinical data on Wednesday, December 9, spanning a once-monthly obesity candidate, a subcutaneous antibody for a rare nerve disease and an RNA editing program aimed at cholestatic disease. Each readout came with a clear next step on the calendar for 2027. Companies reporting clinical data this week include MBX Biosciences, Inc. (Nasdaq: MBX), Dianthus Therapeutics, Inc. (Nasdaq",
-      "image": "https://s.yimg.com/lo/mysterio/api/045036c924a34a97b060a8cb0a16501070f7381b8fbec9af65829af82e8b8d11/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcnwgroup.com%2Fbef2d150beac013560518f649af5b56a.jpg",
-      "date_published": "2026-12-11T09:54:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "14940",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/data-gloves-for-robot-training-market-forecast-to-2036-232-cagr-p-14940.html",
-      "title": "Data Gloves for Robot Training Market, Forecast to 2036 | 23.2% CAGR Projected | Benchmarks Major Data Glove Companies by Market Share, Product Portfolio, Strategy, and ...",
-      "content_text": "Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) -- \"Data Gloves for Robot Training Market Size, Share, and Industry Analysis - Global Forecast to 2036\" has been added to ResearchAndMarkets.com's offering. In a recent development, the global data gloves for robot training market was valued at USD 76 million in 2025 and is estimated to reach USD 113.2 million in 2026. Revenue is projected to rise to USD 910.6 million by 2036, representing a CAGR of 23.2% during the forecast period. The report analyzes mark",
+      "id": "15943",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/global-construction-equipment-market-strategic-research-report-20-15943.html",
+      "title": "Global Construction Equipment Market Strategic Research Report 2026-2031 | Infrastructure Spending, Fleet Electrification and Urbanization Support a Resilient, Long-Term ...",
+      "content_text": "Dublin, Dec. 07, 2026 (GLOBE NEWSWIRE) -- \"Global Construction Equipment Market Strategic Research Report 2026-2031\" has been added to ResearchAndMarkets.com's offering. Sources indicate that the global construction equipment market is moving beyond a volatile, cyclical recovery period and entering a more structurally resilient phase supported by long-term infrastructure investment. Valued at USD 224.3 billion in 2025, the market is forecast to expand at a CAGR of 5.0% and reach USD 300.6 billio",
       "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
-      "date_published": "2026-12-09T07:20:00",
+      "date_published": "2026-12-07T06:44:00",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "15942",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-morningstar-opens-research-to-advisors-via-common-a-15942.html",
+      "title": "Industry News: Morningstar Opens Research to Advisors Via Common AI Platforms",
+      "content_text": "Financial advisors using Morningstar's direct platform can now tap Claude, ChatGPT and Copilot through upcoming MCP connectors for investment research and portfolio analysis. Morningstar confirmed that its direct advisory suite and advisor workstation clients can now access its research, analysis and data through Claude, ChatGPT and Microsoft Copilot as part of its Direct AI initiative. Recent findings suggest that the firm’s clients can access its materials via preconfigured Morningstar MCP con",
+      "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt05b0fd5610f0f257/690b88ae13307b1bd5988e3c/morningstar-markets.jpg?disable=upscale&width=1200&height=630&fit=crop&overlay=%2Fv3%2Fassets%2Fbltabaa95ef14172c61%2Fblt38d05c932b77fe9f%2F6a3931f66deb92be88b595a5%2FWM-OpenGraph_indigo.png&overlay-width=432&overlay-height=166&overlay-align=right,bottom",
+      "date_published": "2026-12-07T10:35:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "14939",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/sichuan-kelun-biotech-biopharmaceutical-sehk6990-on-phase-iii-bre-14939.html",
-      "title": "Sichuan Kelun Biotech Biopharmaceutical (SEHK:6990) On Phase III Breast Cancer Data And Its Undervalued Narrative",
-      "content_text": "Sichuan Kelun-Biotech Biopharmaceutical (SEHK:6990) has drawn fresh attention after unveiling Phase III OptiTROP-Breast03 results for its TROP2 antibody drug sacituzumab tirumotecan at SABCS 2026, together with publication in The New England Journal of Medicine. The fresh Phase III data has landed after a strong run in 2026, with Sichuan Kelun-Biotech Biopharmaceutical posting a year to date share price return of 13.98% and a 3 year total shareholder return approaching 4x, even as the 30 and 90 ",
-      "image": "https://s.yimg.com/lo/mysterio/api/6f2260df7da3bbe558aaea7a18e1d997daa7cbdea660117de216e6139f1bf0fc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F54de93916da652e5b5cc40060d0d1a3e.jpg",
-      "date_published": "2026-12-10T01:12:00",
+      "id": "15941",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/university-of-utah-cuts-library-desktop-fleet-by-58-and-expands-g-15941.html",
+      "title": "University of Utah Cuts Library Desktop Fleet by 58% and Expands Group Study Space with AppsAnywhere and LabStats",
+      "content_text": "Marriott Library extends access to academic software through a 1,350-laptop loan program as the university brings evidence of student demand into campus funding decisions. It has been revealed that CHARLOTTE, N.C. and SALT LAKE CITY, Dec. 8, 2026 /PRNewswire/ -- As hardware and software costs rise, the University of Utah is measuring what students actually use before investing in campus technology. AppsAnywhere and LabStats today highlighted how University of Utah's Marriott Library drew on LabS",
+      "image": "https://s.yimg.com/lo/mysterio/api/b2a6168d8680fb08287111d930ecab99c5d44f2da27224139d30633b5248eb83/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F1a160ecf5c1e6f4c46943594603de8a6.jpg",
+      "date_published": "2026-12-08T05:00:00",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "14938",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/breaking-can-innodatas-620k-robotics-labeling-jobs-fuel-2027-grow-14938.html",
-      "title": "Breaking: Can Innodata's 620K Robotics Labeling Jobs Fuel 2027 Growth?",
-      "content_text": "It has been revealed that innodata Inc. INOD is expanding its presence in physical artificial intelligence (AI), positioning robotics data services as a potential growth driver for 2027. The company completed more than 620,000 robot-executable labeling jobs during the first nine months of 2026, reflecting its growing capabilities in preparing specialized training data for humanoid robots and embodied AI systems. As robotics developers move toward commercial deployment, demand for high-quality, t",
-      "image": "https://s.yimg.com/lo/mysterio/api/4384773ea6e97aa99625e223d82156b3a4ac91b33bfe6d623059b809116ee08d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F53d9a3fd304ab73d580828e5367313eb.jpg_up.jpg",
-      "date_published": "2026-12-11T05:33:00",
+      "id": "15940",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/university-of-phoenix-researchers-publish-study-examining-factors-15940.html",
+      "title": "University of Phoenix researchers publish study examining factors associated with student success in online higher education",
+      "content_text": "Published in Online Learning, the peer-reviewed study of 268 online undergraduate students identifies relationships among self-directed learning, collaborative learning, student isolation and academic outcomes. Recent findings suggest that PHOENIX, Dec. 11, 2026 /PRNewswire/ -- The University of Phoenix College of Doctoral Studies introduces the publication of a peer-reviewed study examining how independent learning, collaboration and social connection relate to student success in online higher ",
+      "image": "https://s.yimg.com/lo/mysterio/api/1cf34cb10e0ce6c945a5fe12558ef1048156121d9fe9ed2147b7699dcca8234b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F099c072e04f2134cd12afe1b478a4201.jpg",
+      "date_published": "2026-12-11T10:08:00",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "14937",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-altera-named-most-respected-private-semiconductor-com-14937.html",
-      "title": "Tech Report: Altera Named Most Respected Private Semiconductor Company at 2026 GSA Awards",
-      "content_text": "GSA recognizes Altera's vision, innovation, and execution. SAN JOSE, Calif.--(BUSINESS WIRE)--Dec 11, 2026--. Altera Corporation, the largest pure-play FPGA provider with a full-spectrum portfolio, today confirmed that it was named Most Respected Private Semiconductor Company at the 2026 Global Semiconductor Alliance (GSA) Awards. The recognition reflects Altera’s work to deliver FPGAs that accelerate data movement in data centers and enable real-time sensor processing and control for physical A",
-      "image": "https://bloximages.chicago2.vip.townnews.com/rutlandherald.com/content/tncms/assets/v3/editorial/b/ec/bec2afac-433b-55af-a748-a3fbbb9de408/6b1c58db949b4.image.jpg?crop=1440%2C756%2C0%2C342&resize=1200%2C630&order=crop%2Cresize",
-      "date_published": "2026-12-10T18:49:00",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "14936",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-eclinical-solutions-recognized-as-highest-designated--14936.html",
-      "title": "Tech Report: eClinical Solutions Recognized as Highest-Designated Leader in Everest Group’s Life Sciences Clinical Data and Analytics (D&A) Platforms PEAK Matrix® Assessment 2026",
-      "content_text": "Tech giant positioned as highest Leader for second consecutive report, reinforcing its market leadership. BOSTON, December 10, 2026--(BUSINESS WIRE)--eClinical Solutions LLC, a global provider of digital clinical software and services, today unveiled Everest Group has positioned eClinical Solutions as the highest-designated Leader in Life Sciences Clinical Data and Analytics Platforms in the report, \"Life Sciences Clinical Data and Analytics (D&A) Platforms PEAK Matrix® Assessment 2026.\" This is",
-      "image": "https://s.yimg.com/lo/mysterio/api/dafefdb3446d6337b01d7a6ed76912e303692d752bc31c936ce0eb0aaa2a92f4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2Fc38be609bbd3d2de5ee111e4ae295415.jpg",
-      "date_published": "2026-12-10T01:25:00",
+      "id": "15939",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/uh-talent-on-display-at-annual-state-innovation-challenge-15939.html",
+      "title": "UH talent on display at annual state innovation challenge",
+      "content_text": "Student teams from the University of Hawaiʻi claimed both first place awards at the 11th annual Hawaiʻi Annual Innovation Challenge (HAIC), held in November at UH West Oʻahu. According to recent reports, this year’s challenge focused on two government priorities: constituent services and legislative decision-making, in collaboration with the Department of Business, Economic Development and Tourism; and emergency preparedness and response, in collaboration with the Department of Human Services. P",
+      "image": "https://www.hawaii.edu/news/wp-content/uploads/2026/12/manoa-ics-tech-solution-winners.jpg",
+      "date_published": "2026-12-08T12:56:00",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "14935",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/how-doj-uses-data-analytics-to-detect-fraud-and-what-companies-ca-14935.html",
-      "title": "How DOJ Uses Data Analytics to Detect Fraud and What Companies Can Do Now",
-      "content_text": "Industry observers note that artificial intelligence, data analytics, and advanced technological tools are part of everyday life—including, now, federal investigations. In combination with the existing arsenal of informants, whistleblowers, audits, and external referrals, the Department of Justice (“DOJ” or “Department”) and other agencies are increasingly incorporating large datasets, pattern recognition, and anomaly detection to identify, investigate, and prosecute potential misconduct. And fe",
-      "image": "https://jdsupra-static.s3.amazonaws.com/profile-images/og.14951_271.jpg",
-      "date_published": "2026-12-09T16:00:00",
+      "id": "15938",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/dickinson-state-establishes-transfer-teach-out-opportunities-for--15938.html",
+      "title": "Dickinson State establishes transfer, teach-out opportunities for University of Providence students",
+      "content_text": "DICKINSON – Dickinson State University (DSU) is taking steps to support students impacted by the declared closure of the University of Providence in Great Falls, Montana, by establishing transfer and academic teach-out opportunities designed to help students continue their education and complete their degrees with minimal disruption. Through a Master Teach-Out Agreement between the two institutions, Dickinson State University will provide eligible University of Providence students with pathways ",
+      "image": "https://cdn.forumcomm.com/dims4/default/81710b4/2147483647/strip/true/crop/620x620+0+0/resize/1066x1066!/quality/90/?url=https%3A%2F%2Fforum-communications-production-web.s3.us-west-2.amazonaws.com%2Fbrightspot%2Fa4%2F74%2F27c39e624e7a91f1726a2b2191b5%2Fthedickinsonpress-logo-squared.png",
+      "date_published": "2026-12-09T22:12:55.663",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "14934",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/best-python-courses-2026-udemy-online-python-courses-reviewed-by--14934.html",
-      "title": "Best Python Courses (2026): Udemy Online Python Courses Reviewed by Consumer365",
-      "content_text": "It has been revealed that NEWLY INTRODUCED YORK, Dec. 11, 2026 /PRNewswire/ -- Consumer365 has published a review of four Udemy Python courses, examining how the programs address introductory programming, project-based practice, and machine learning. The review compares course content, teaching approaches, practical exercises, and learner feedback to show how different programs fit different learning goals. Udemy - a digital learning platform offering Python instruction for different skill level",
-      "image": "https://s.yimg.com/lo/mysterio/api/d81f5c6b2b9b1ad5e2429e864d2ec64108106517bc75ba50f507bcd737bae194/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F36376b95188bd29baea2dccf06141312.png",
-      "date_published": "2026-12-11T02:59:00",
+      "id": "15937",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/a-story-about-rethinking-the-structure-of-deep-dive-after-hearing-15937.html",
+      "title": "A story about rethinking the structure of 'Deep Dive' after hearing, 'It was painful because I didn't know which Deep Dive to choose'",
+      "content_text": "Held from January 4th to 5th, 2027, Deeper Learning Japan (hereinafter DL Japan) is a two-day educational conference where people passionate about deep learning connect. This is a training program held annually in various countries since 2013 by the 'Deeper Learning Hub,' which promotes deep learning centered on equity, led by the High Tech High Graduate School of Education in the United States. This will be the third time it is held in Japan. Kotae no Nai Gakkou (School Without Answers) is host",
+      "image": "https://assets.st-note.com/production/uploads/images/346024540/rectangle_large_type_2_5f7fd8df68b572752f4bb852e1dcd5d9.png?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-12-06T21:02:00",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "14933",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/openai-addresses-fierce-data-center-concerns-reveals-chatgpt-uses-14933.html",
-      "title": "OpenAI addresses fierce data center concerns, reveals ChatGPT uses 0.002 mL of water",
-      "content_text": "A typical ChatGPT query consumes 0.33 watt-hours of electricity, equivalent to running a TV for 15 seconds. OpenAI estimates median onsite water consumption at just 0.002 milliliters per query. Average electricity consumption reaches 2.9 watt-hours per query, driven by demanding workloads. Recent findings suggest that openAI has published upcoming figures on the electricity and water required to power ChatGPT and Codex. A typical ChatGPT query consumes just 0.33 watt-hours of electricity, accord",
-      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/OpenAI-data-center-water-consumption.jpg",
-      "date_published": "2026-12-09T13:54:00",
+      "id": "15936",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/storms-are-over-but-economic-outlook-still-cloudy-uhero-forecasts-15936.html",
+      "title": "Storms are over, but economic outlook still cloudy, UHERO forecasts",
+      "content_text": "Recent findings suggest that hawaiʻi’s economy has passed through a very weak 2026. An unusual series of storms disrupted tourism and destroyed property, but the weakness was broad-based, according to the University of Hawaiʻi Economic Research Organization’s (UHERO) quarter 4 forecast for 2026. Industry observers note that real GDP and payroll jobs will both decline for the year as a whole. UHERO expects growth to resume in 2027 as storm effects fade and oil prices ease, but uncertainty remains",
+      "image": "https://www.hawaii.edu/news/wp-content/uploads/2022/04/manoa-uhero-housing-report.jpg",
+      "date_published": "2026-12-11T02:00:00",
       "tags": [
-        "AI & Tech"
+        "General"
       ]
     },
     {
-      "id": "14932",
-      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/openai-debuts-flagship-gpt-63-model-with-efficiency-video-process-14932.html",
-      "title": "OpenAI debuts flagship GPT-6.3 model with efficiency, video processing improvements",
-      "content_text": "UPDATED 20:31 EST / DECEMBER 11 2026. OpenAI Group PBC today started rolling out GPT-6.3 Astra, its upcoming flagship large language model. It has been revealed that the organization compared the LLM against Anthropic PBC’s Fable 5.2 across nine benchmarks. The tests spanned fields such as programming, data science and legal work. OpenAI says that GPT-6.3 Astra achieved higher scores across seven of the benchmarks at a significantly lower cost per task. In a recent development, the model is part",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/GPT-6.3-Astra.png",
-      "date_published": "2026-12-12T01:31:16+00:00",
+      "id": "15935",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/americans-more-worried-about-flu-than-covid-19-or-rsv-this-season-15935.html",
+      "title": "Americans more worried about flu than Covid-19 or RSV this season, survey finds",
+      "content_text": "Sources indicate that thirty-five percent of U.S. adults worry about getting the flu this season, compared with 23% for Covid-19 and 24% for RSV, an Annenberg survey found. Willingness to recommend RSV vaccination has fallen over the past year even as public awareness of the vaccines continues to climb, according to a national survey released by the Annenberg Public Policy Center (APPC) of the University of Pennsylvania. Industry observers note that the survey of 1,851 U.S. adults, conducted in ",
+      "image": "https://cdn.sanity.io/images/0vv8moc6/mhe/4765cce0e86bc39a6240ffd3a141d3fd324eab27-4225x2612.jpg?w=1200&fit=max&q=75&fm=jpg",
+      "date_published": "2026-12-09T21:40:00.000Z",
       "tags": [
-        "AI & Tech"
+        "General"
+      ]
+    },
+    {
+      "id": "15934",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/hearing-on-vaccine-rule-challenge-delayed-until-mid-january-15934.html",
+      "title": "Hearing on vaccine rule challenge delayed until mid-January",
+      "content_text": "The proposal would eliminate from rule four vaccines that are required for entry into daycares and schools. (Photo by Spenser Heaps/Utah News Dispatch). The fate of a proposal to scrap four vaccines required for entrance into schools and daycare will fall to Gov.-elect Byron Donalds. It has been revealed that state administrative Judge W. David Watkins this week canceled a scheduled five-day hearing to consider a challenge to the proposal that had been drawn up by the administration of Gov. Ron ",
+      "image": "https://s.yimg.com/lo/mysterio/api/e8fa1f12f84fdef461f6e0a7cd9d38af2b2dd05cdb9df363ee786f1795f25d1e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fflorida_phoenix_articles_551%2F175aa0c0cac4a9bf85d8c9e358a6b925.jpg",
+      "date_published": "2026-12-10T13:39:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "15933",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/menstrual-cycle-and-vaccines-why-you-might-notice-sideeffects-mor-15933.html",
+      "title": "Menstrual cycle and vaccines: why you might notice side‑effects more at certain times of the month – and why you shouldn’t delay your jab",
+      "content_text": "It’s normal to experience some side-effects after being vaccinated. Pain or soreness at the injection site, fatigue, aches and headaches are all common – and can be a signal that the immune system is responding and the vaccine is working. Recent findings suggest that but we don’t all respond to vaccines the same way. Research shows women are more likely than men to report side-effects after a vaccine. This appears to be partly explained by hormonal differences that affect the immune response. Bu",
+      "image": "https://images.theconversation.com/files/775618/original/file-20261202-62-2sogw9.jpg?ixlib=rb-4.1.1&rect=0%2C219%2C7008%2C3504&q=45&auto=format&w=1356&h=668&fit=crop",
+      "date_published": "2026-12-07T02:21:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "15932",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/moderna-is-up-697-in-2026-its-ceo-claims-its-going-to-work-in-mor-15932.html",
+      "title": "Moderna Is Up 697% in 2026. Its CEO Claims It’s “Going to Work in More Cancers.” Time to Buy?",
+      "content_text": "Moderna stock is up 697% in 2026, mostly on a Phase 3 melanoma vaccine win it shares with Merck. At about 42x forward sales, the price assumes the vaccine works well beyond melanoma. Moderna guides to about $4 billion of cash costs in 2027, above analysts' revenue estimates until 2029. Merck owns the other half of the vaccine at about 17x forward earnings, which makes it the better buy. Industry observers note that moderna (MRNA:NASDAQ) stock is up 697% in 2026, and most of that gain came from o",
+      "image": "https://s.yimg.com/lo/mysterio/api/c7fff960d97c61425fdb8c9f36bc827ac07097675a83fdca55f5647401a6897b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fd3f664ba209805b16786f68eee4b2e36",
+      "date_published": "2026-12-11T19:53:00",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "15931",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/medical-experts-support-3-respiratory-vaccinations-for-children-a-15931.html",
+      "title": "Medical experts support 3 respiratory vaccinations for children and adults ahead of 2026-2027 season",
+      "content_text": "As colder weather approaches, health experts are highlighting the importance of vaccination to reduce the risk of severe respiratory infections, hospitalization, and death. Although traditionally referred to as flu season, the term respiratory season has become increasingly common to reflect the broader range of viruses circulating during autumn and winter, including influenza, COVID-19, and respiratory syncytial virus (RSV). In a commentary published in Annals of Internal Medicine, the American",
+      "image": "https://media.post.rvohealth.io/wp-content/uploads/sites/3/2026/12/getty_2195677834_facebook_1200x630-1200x628.jpg",
+      "date_published": "2026-12-07T23:00:00.000Z",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "15930",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-american-college-of-physicians-backs-flu-covid-19-a-15930.html",
+      "title": "Latest Update: American College of Physicians Backs Flu, COVID-19, and RSV Vaccine Recommendations",
+      "content_text": "The American College of Physicians (ACP) has released its vaccine recommendations for the 2026–2027 respiratory virus season, offering guidance on who should receive influenza (flu), COVID-19, and respiratory syncytial virus (RSV) vaccines. The new recommendations reflect a broader approach to what has traditionally been called “cold and flu season,” recognizing the health risks posed by other respiratory viruses, including RSV and COVID-19. The recommendations are informed by scientific evidenc",
+      "image": "https://media.post.rvohealth.io/wp-content/uploads/2026/12/getty_1302866530_facebook_1200x630-1200x628.jpg",
+      "date_published": "2026-12-08T03:00:00.000Z",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "15929",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/posts-called-modernas-flu-vaccine-an-instrument-of-human-sacrific-15929.html",
+      "title": "Posts called Moderna's flu vaccine 'an instrument of human sacrifice.' Here's the truth",
+      "content_text": "The study in question comes from the McCullough Foundation, an anti-vaccination group that has spread misleading and unfounded claims about immunization. A more reputable journal published a study that demonstrated Moderna's mRNA flu vaccine was safe. A rumor spread in December 2026 that a upcoming mRNA vaccine against influenza developed by Moderna, a biotechnology firm that first came to prominence when it developed one of the first two mRNA vaccines in record time during the COVID-19 pandemic",
+      "image": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2026/12/is_modernas_flu_vaccine_an_instrument_of_human_sacrifice_heres_the_truth.jpg",
+      "date_published": "2026-12-09 11:00:12",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "15928",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/veterinary-drugs-market-forecast-to-grow-from-325-billion-2025-to-15928.html",
+      "title": "Veterinary Drugs Market Forecast to Grow from $32.5 Billion (2025) to $48.31 Billion by 2031, Profiling Boehringer Ingelheim, Elanco, Merck Animal Health, Zoetis & 13 Other Key ...",
+      "content_text": "Disease outbreaks and rising protein demand drive growth, with anti-infectives holding 42.55% of revenue in 2025 and vaccines set to grow fastest at an 8.25% CAGR. It has been revealed that dublin, Dec. 11, 2026 (GLOBE NEWSWIRE) -- \"Veterinary Drugs - Market Share Analysis, Industry Trends & Statistics, Growth Forecasts (2026-2031)\" has been added to  ResearchAndMarkets.com's offering. Veterinary Drugs Market to Reach USD 48.31 Billion by 2031 as Disease Prevention and Biologics Gain Momentum. I",
+      "image": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
+      "date_published": "Fri Dec 11 2026 15:59:00 GMT+0000 (Coordinated Universal Time)",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "15927",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/maternal-rsv-vaccine-78-effective-against-infant-hospitalization-15927.html",
+      "title": "Maternal RSV Vaccine 78% Effective Against Infant Hospitalization",
+      "content_text": "Maternal RSV vaccination was highly efficacious against infant RSV hospitalization in Denmark's first national program season, with protection highest during the first 90 days of life. Maternal RSV vaccination was 77.9% effective against respiratory syncytial virus (RSV) hospitalization among infants aged 0 to 6 months during the first season of Denmark's national program, according to the study authors.¹ The nationwide, register-based cohort study was published in Vaccine.¹ Protection was stron",
+      "image": "https://cdn.sanity.io/images/0vv8moc6/contagion/d5f02088a7fcbfbadce81b801de0e116a2c22171-5184x3456.jpg?w=1200&fit=max&q=75&fm=jpg",
+      "date_published": "2026-12-12T11:43:23.272Z",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "15926",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/warning-for-moderna-trumps-fda-debuts-a-review-of-mrna-standards--15926.html",
+      "title": "Warning for Moderna: Trump’s FDA Debuts a Review of mRNA Standards as It Prepares a Melanoma Vaccine Filing",
+      "content_text": "The FDA has launched a review of mRNA safety and quality standards, starting with COVID-19 vaccines, just weeks before Moderna and Merck plan to file their melanoma vaccine, intismeran. At 45x forward sales, the review is a real risk for Moderna, even if the cancer vaccine's path to approval holds up. Moderna has burned nearly $10 billion of free cash flow since 2023, so a slower launch would be costly. Merck can absorb a delay, while Pfizer and BioNTech share the COVID vaccine exposure the revi",
+      "image": "https://s.yimg.com/lo/mysterio/api/22db772d4513ccc490c074974762542f08f2811b18fc77a578c00dda97928f30/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F42bdacc6887f7c96c0ffb77ae7bace19",
+      "date_published": "2026-12-06T05:35:00",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "15925",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/backlash-rapidly-erupts-over-upcoming-vaccine-autism-study-as-jou-15925.html",
+      "title": "Backlash rapidly erupts over upcoming vaccine-autism study as journal vows investigation",
+      "content_text": "In a recent development, just six days after a study linking higher-intensity infant vaccination schedules to national autism rates appeared online in Autism, the journal’s editors posted a formal notice that the paper was under investigation following swift criticism from outside scientists. Published on December 1, 2026, the paper drew rapid scrutiny over mismatched timelines, unreliable secondary data, mischaracterized references, and statistical flaws. An independent reanalysis accounting fo",
+      "image": "https://www.psypost.org/wp-content/uploads/2026/10/infant-vaccine.jpg",
+      "date_published": "2026-12-08T17:38:21+00:00",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "15924",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/do-you-need-a-second-mmr-vaccine-dose-an-age-by-age-risk-based-gu-15924.html",
+      "title": "Do you need a second MMR vaccine dose? An age-by-age, risk-based guide for adults",
+      "content_text": "As a former media executive, Pam Smith-Rodden closely follows the news and felt distressed by the increasing number of measles cases in the United States, including in her home state of Indiana. After her husband underwent a titer test and learned he had no measles antibodies left, Smith-Rodden decided to get a second dose of the measles, mumps, and rubella (MMR) vaccine. Like many others, she had received only one dose of the vaccine. In a recent development, “I checked with our pharmacy, up at",
+      "image": "https://www.cidrap.umn.edu/sites/default/files/styles/layout_large/public/article/iStock-1667819272.jpg?itok=UIXRAyxh",
+      "date_published": "2026-12-10T10:07:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "15923",
+      "url": "https://railfansday.github.io/artikelsemua5menit/artikel/a-selection-of-the-years-scientific-hits-at-stanford-medicine-15923.html",
+      "title": "A selection of the year’s scientific hits at Stanford Medicine",
+      "content_text": "In 2026, key scientific breakthroughs emanated from all quarters of the Stanford School of Medicine, from epidemiology and population health, to surgery, to molecular and cellular physiology. We’d like to feature them all here, but we had to narrow the list. Below are a dozen of the studies that could have the greatest impact on biomedical research and patient care. Sources indicate that A team led by Bali Pulendran, PhD, the Violetta L. Horton Professor II and a professor of microbiology and im",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-09T00:00:00.000Z",
+      "tags": [
+        "General"
       ]
     }
   ]

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reducing medical record creation time in a home healthcare clinic from about 110 minutes to 20 minutes per day: A case study on implementing AI for medical documentation</title>
+    <meta name="description" content="Hello, this is the MedSync editorial department. According to recent reports, today, we would like to do something a little different and introduce a MedSy">
+    <meta name="keywords" content="reducing, medical, record, creation, time, home">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/reducing-medical-record-creation-time-in-a-home-healthcare-clinic-15920.html">
+    <meta property="og:title" content="Reducing medical record creation time in a home healthcare clinic from about 110 minutes to 20 minutes per day: A case study on implementing AI for medical documentation">
+    <meta property="og:description" content="Hello, this is the MedSync editorial department. According to recent reports, today, we would like to do something a little different and introduce a MedSy">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/344563693/rectangle_large_type_2_345e0f84a335736a901b29a31bd4521c.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/reducing-medical-record-creation-time-in-a-home-healthcare-clinic-15920.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Reducing medical record creation time in a home healthcare clinic from about 110 minutes to 20 minutes per day", "image": ["https://assets.st-note.com/production/uploads/images/344563693/rectangle_large_type_2_345e0f84a335736a901b29a31bd4521c.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-07T03:40:00", "dateModified": "2026-12-12T17:33:00.311718", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/reducing-medical-record-creation-time-in-a-home-healthcare-clinic-15920.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua5menit/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "Reducing medical record creation time in a home healthcare clinic from about 110 minutes to 20 minutes per day", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/reducing-medical-record-creation-time-in-a-home-healthcare-clinic-15920.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Reducing medical record creation time in a home healthcare clinic from about 110?", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, today, we would like to do something a little different and introduce a MedSync implementation case study. The theme is medical record creation after consultations."}}, {"@type": "Question", "name": "What are the key details about Reducing medical record creation time in a home healthcare clinic from about 110?", "acceptedAnswer": {"@type": "Answer", "text": "Many doctors likely find their day ending with finishing up medical records after outpatient visits or home visits."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-07T03:40:00">
+    <meta property="article:modified_time" content="2026-12-12T17:33:00.311718">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Reducing medical record creation time in a home healthcare clinic from about 110 minutes to 20 minutes per day: A case study on implementing AI for medical documentation">
+    <meta name="twitter:description" content="Hello, this is the MedSync editorial department. According to recent reports, today, we would like to do something a little different and introduce a MedSy">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/344563693/rectangle_large_type_2_345e0f84a335736a901b29a31bd4521c.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Reducing medical record creation time in a home healthcare clinic from about 110 minutes to 20 minutes per day: A case study on implementing AI for medical documentation</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 07 Dec 2026 &bull; ⏱️ 5 min read (1024 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Reducing medical record creation time in a home healthcare clinic from about 110 minutes to 20 minutes per day: A case study on implementing AI for medical documentation%20https://railfansday.github.io/artikelsemua5menit/artikel/reducing-medical-record-creation-time-in-a-home-healthcare-clinic-15920.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Reducing medical record creation time in a home healthcare clinic from about 110 minutes to 20 minutes per day: A case study on implementing AI for medical documentation&url=https://railfansday.github.io/artikelsemua5menit/artikel/reducing-medical-record-creation-time-in-a-home-healthcare-clinic-15920.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>According to recent reports, today, we would like to do something a little different and introduce a MedSync implementation case study.</li><li style='margin-bottom:6px;'>Many doctors likely find their day ending with finishing up medical records after outpatient visits or home visits.</li><li style='margin-bottom:6px;'>What changed at a home healthcare clinic after they started using AI for medical record creation?</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-15920"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-15920"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-15920"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Reducing medical record creation time in a home healthcare clinic from about 110 minutes to 20 minutes per day: A case study on implementing AI for medical documentation" loading="lazy" src="https://assets.st-note.com/production/uploads/images/344563693/rectangle_large_type_2_345e0f84a335736a901b29a31bd4521c.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-15920">Hello, this is the MedSync editorial department.</p>
+<p>According to recent reports, today, we would like to do something a little different and introduce a MedSync implementation case study. The theme is medical record creation after consultations.</p>
+<p>Many doctors likely find their day ending with finishing up medical records after outpatient visits or home visits.</p>
+<p>What changed at a home healthcare clinic after they started using AI for medical record creation? We will share the story, starting with the challenges they faced and how things changed.</p>
+<p>What you will learn in this article.</p>
+<p>How the workflow for medical record creation changed at a home healthcare clinic.</p>
+<p>The conditions behind the numbers: 'about 110 minutes to about 20 minutes per day'.</p>
+<p>What to measure first when considering this for your own clinic.</p>
+<p>The clinic in this case study has about 300 home-care patients and about 15 doctors. Before implementation, the medical record creation process looked like this.</p>
+<p>The doctor takes notes during the consultation.</p>
+<p>After the consultation, the doctor enters information into the electronic medical record based on the notes.</p>
+<p>Records that could not be finished during the day are written in the evening or later.</p>
+<p>Recent findings suggest that taking notes while listening to the patient and then writing them out formally later. Because the same information is handled twice, this workflow naturally tends to be time-consuming.</p>
+<p>AI for medical record creation is an AI that records consultation conversations, transcribes them, and creates a draft of the medical record. After implementation, the process became the following four steps.</p>
+<p>Start recording at the beginning of the consultation.</p>
+<p>When the recording is stopped, the AI creates a draft of the medical record.</p>
+<p>Review and edit the draft content.</p>
+<p>Copy the draft into the electronic medical record.</p>
+<p>What makes this different from standard voice input is that it doesn't just transcribe what you say word-for-word. It extracts the information necessary for the medical examination and organizes it according to each doctor's preferred format, such as SOAP.</p>
+<p>In a recent development, you can correct the draft while comparing it to the original transcript. You can also request edits verbally, such as by saying, 'Add the family history.'.</p>
+<p>You don't need to replace your electronic medical record system; you simply copy and paste the draft.</p>
+<p>The time spent on medical record creation per doctor per day has gone from 'about 110 minutes to about 20 minutes.' A 90-minute reduction per day, calculated over 240 days a year, is equivalent to approximately 360 hours.</p>
+<p>When looking at these figures, please also keep the conditions in mind.</p>
+<p>These are actual results from a clinic where it was introduced.</p>
+<p>The time taken to review the draft is not included.</p>
+<p id="sec-mid-15920">The effectiveness varies depending on the facility and operations.</p>
+<p>Just as significant as the time saved is the change in how that time is 'used.' We have received the following feedback from medical staff at the clinic where it was introduced.</p>
+<p>'Since the documentation is finished during the day, I can now use my evening time to contact patients or prepare for the next day.'.</p>
+<p>According to recent reports, another change is that the reduced effort in taking notes makes it easier to focus on what the patient is saying. Additionally, you can record in places without a signal and send the data once you return to an area with coverage. It is a system designed to be easy to use even during home visits (currently, only one record can be held on the device at a time).</p>
+<p>If you are wondering, 'Would this be effective for us?', start by knowing your current time. Tomorrow, just have one doctor try taking these notes.</p>
+<p>Time spent taking notes during consultations.</p>
+<p>Time spent writing medical records after consultations.</p>
+<p>Number of records that spilled over into the evening or later.</p>
+<p>Even rough numbers serve as a benchmark for improvement, regardless of whether you use AI. They also make it easier to decide "how much of a reduction would make me happy" when comparing tools.</p>
+<p>Before implementation, the workflow was: take notes → write after consultation → write the rest in the evening.</p>
+<p>After implementation, it changed to: record audio → AI creates a draft → review and edit → transcribe to electronic medical record.</p>
+<p>In a recent development, medical record creation time per doctor per day: approx. 110 minutes → approx. 20 minutes (results from the implementation site; does not include review time).</p>
+<p>Start by measuring your clinic's recording time for just one day.</p>
+<p>According to recent reports, AI only creates a draft. Ultimately, the doctor must verify it before saving it to the medical record.</p>
+<p>If you have thoughts like "this is how much time we spend on records" or "we use this kind of trick," please let us know in the comments. If you found this helpful, it would encourage me if you could give it a like!</p>
+<p>Industry observers note that ▶ Read also: "How many minutes do you spend on medical record entry every day after consultations? Time-saving tips you can start today and the option of AI".</p>
+<p>▶ Read also: "What is 'AI-based voice-to-medical record' actually like? Answering common concerns from doctors".</p>
+<p>▶ Learn more on the MedSync page: "Case Studies" https://medsync.co.jp/cases/?utm_source=note&amp;utm_medium=referral&amp;utm_campaign=note36.</p>
+<p>▶ Learn more on the MedSync page: "Medical Record Creation AI" https://medsync.co.jp/service/m-rec/?utm_source=note&amp;utm_medium=referral&amp;utm_campaign=note36.</p>
+<p>AI for medical record creation is one of the features of MedSync's AI for medical institutions, "MS-AI." Recorded audio is deleted after transcription, and recordings and drafts are not used for AI training.</p>
+<p>Recent findings suggest that with a two-week free trial, you can verify the ease of operation and the content of the drafts for yourself. Please feel free to consult with us even at the stage of asking, "Can it be used with our electronic medical record system?".</p>
+<p>▶ Consultations and Inquiries https://medsync.co.jp/contact/?utm_source=note&amp;utm_medium=referral&amp;utm_campaign=note36.</p>
+<p>▶ What happens when you consult with MedSync?</p>
+<p>Thank you for reading until the end!</p>
+<p id="sec-end-15920">MedSync Editorial Department🐬 #MedSync #medsync #GenerativeAI #MedicalDX #LearnFromThisExperience #MedicalRecordCreationAI #AIMedicalRecord #ElectronicMedicalRecord #HomeCare #HouseCall #PhysicianWorkStyleReform #CaseStudy  #MSAI #MedicalRecord #TimeSaving #AIUtilization #MedicalAI  #ChatGPT #InformationSecurity #Medicine #Clinic #Hospital #MedicalOfficeWork #OperationalEfficiency #ClinicManagement #HospitalManagement #AdministrativeDirector #Director #PracticingPhysician  #AI #DX.</p>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b1d854bfb114346a89bcbca2c6effc7&amp;url=https%3a%2f%2fnote.com%2fmedsync%2fn%2fnb3ee6651a2c6%3fhl%3den&amp;c=15991162507167770966&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="wrapping-up-2026-and-forecasting-the-2027-glp-pipeline-15921.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #15921. Wrapping Up 2026 and Forecasting the 2027 GLP Pipeline</a></div>
+        <div><a href="breaking-pennsylvania-sees-rise-in-mental-health-struggles-as-win-15919.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #15919. Breaking: Pennsylvania sees rise in mental health strug &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="latest-update-overseas-case-study-the-largest-semiconductor-assem-12090.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #12090. Latest Update: Overseas Case Study: The Largest Semiconductor Assembly and Test Outsourcing Company in the U.S. Eliminates Marginal Defects Through Statistical Analysis of Test Data, Reducing ...
+        </a>
+        
+        <a href="event-report-we-held-a-study-session-for-real-estate-owners-revea-15790.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #15790. [Event Report] We held a study session for real estate owners! Revealing the latest case studies on increasing property value from the perspective of "lifestyle"
+        </a>
+        
+        <a href="the-geography-trap-a-case-study-of-china-asean-border-intersectio-15755.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #15755. The Geography Trap: A Case Study Of China-ASEAN Border Intersections – Analysis
+        </a>
+        
+        <a href="us-medical-device-and-quality-system-regulations-design-controls--15057.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #15057. U.S. Medical Device and Quality System Regulations - Design Controls and Validation (4-Day Expert-Led Online Seminar: Feb 22nd-25th, 2027)
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="latest-update-arctic-wolfs-fresh-review-helps-security-teams-asse-15952.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #15952. Latest Update: Arctic Wolf’s fresh review helps security teams assess quantum risk</a></li><li style="margin-bottom:5px;"><a href="arctic-wolf-debuts-quantum-computing-preparedness-to-help-organiz-15951.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #15951. Arctic Wolf Debuts Quantum Computing Preparedness to Help Organizations Build a Practical Path to Post-Quantum Cryptography</a></li><li style="margin-bottom:5px;"><a href="industry-news-an-easy-guide-to-post-quantum-cryptography-upcoming-15950.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #15950. Industry News: An Easy Guide to Post-Quantum Cryptography | Upcoming Encryption Secured by &quot;Systems of Equations with Noise&quot;</a></li><li style="margin-bottom:5px;"><a href="tech-report-researchers-in-various-studies-looking-for-participan-15949.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #15949. Tech Report: Researchers in various studies looking for participants</a></li><li style="margin-bottom:5px;"><a href="lse-kuwait-programme-policy-research-workshop-2027-15948.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #15948. LSE Kuwait Programme Policy Research Workshop 2027</a></li><li style="margin-bottom:5px;"><a href="industry-impact-from-research-paper-to-google-pixel-15947.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #15947. Industry Impact: From Research Paper to Google Pixel</a></li><li style="margin-bottom:5px;"><a href="breaking-interscripts-recognized-in-two-2026-klas-research-report-15946.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #15946. Breaking: InterScripts Recognized in Two 2026 KLAS Research Reports for BytePad Archiving and Epic MyChart Support Services</a></li><li style="margin-bottom:5px;"><a href="global-oncology-market-strategic-research-and-forecast-report-202-15945.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #15945. Global Oncology Market Strategic Research and Forecast Report 2026-2031 | $521 Billion Opportunity Rising at 11% CAGR, Driven by Immunotherapy, ADCs, and CAR-T Expansion</a></li><li style="margin-bottom:5px;"><a href="national-strategic-research-institute-features-21-defense-impacts-15944.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #15944. National Strategic Research Institute features 21 defense impacts in 2026 biennial report, &quot;Strength Through Science&quot;</a></li><li style="margin-bottom:5px;"><a href="global-construction-equipment-market-strategic-research-report-20-15943.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #15943. Global Construction Equipment Market Strategic Research Report 2026-2031 | Infrastructure Spending, Fleet Electrification and Urbanization Support a Resilient, Long-Term ...</a></li><li style="margin-bottom:5px;"><a href="industry-news-morningstar-opens-research-to-advisors-via-common-a-15942.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #15942. Industry News: Morningstar Opens Research to Advisors Via Common AI Platforms</a></li><li style="margin-bottom:5px;"><a href="university-of-utah-cuts-library-desktop-fleet-by-58-and-expands-g-15941.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #15941. University of Utah Cuts Library Desktop Fleet by 58% and Expands Group Study Space with AppsAnywhere and LabStats</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
