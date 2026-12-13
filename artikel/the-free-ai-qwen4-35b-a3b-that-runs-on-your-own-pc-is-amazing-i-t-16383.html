@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The free AI 'Qwen4-35B-A3B' that runs on your own PC is amazing. I took a deep dive into how to get started with local AI and what to watch out for</title>
+    <meta name="description" content="&quot;I'm a little concerned that when I use AI, the content I input is sent to the cloud.&quot;. &quot;I'd like to avoid paying for ChatGPT or Claude subscription plans ">
+    <meta name="keywords" content="free, runs, amazing, took, deep, dive">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/the-free-ai-qwen4-35b-a3b-that-runs-on-your-own-pc-is-amazing-i-t-16383.html">
+    <meta property="og:title" content="The free AI 'Qwen4-35B-A3B' that runs on your own PC is amazing. I took a deep dive into how to get started with local AI and what to watch out for">
+    <meta property="og:description" content="&quot;I'm a little concerned that when I use AI, the content I input is sent to the cloud.&quot;. &quot;I'd like to avoid paying for ChatGPT or Claude subscription plans ">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/346152355/rectangle_large_type_2_da0f391a3f64217d73c9a92f7f240df1.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/the-free-ai-qwen4-35b-a3b-that-runs-on-your-own-pc-is-amazing-i-t-16383.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "The free AI 'Qwen4-35B-A3B' that runs on your own PC is amazing. I took a deep dive into how to get started wi", "image": ["https://assets.st-note.com/production/uploads/images/346152355/rectangle_large_type_2_da0f391a3f64217d73c9a92f7f240df1.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-07T02:15:00", "dateModified": "2026-12-13T08:19:05.947641", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/the-free-ai-qwen4-35b-a3b-that-runs-on-your-own-pc-is-amazing-i-t-16383.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua5menit/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "The free AI 'Qwen4-35B-A3B' that runs on your own PC is amazing. I took a deep dive into how to get started wi", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/the-free-ai-qwen4-35b-a3b-that-runs-on-your-own-pc-is-amazing-i-t-16383.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding The free AI 'Qwen4-35B-A3B' that runs on your own PC is amazing. I took a deep d?", "acceptedAnswer": {"@type": "Answer", "text": "\"I'm a little concerned that when I use AI, the content I input is sent to the cloud.\"."}}, {"@type": "Question", "name": "What are the key details about The free AI 'Qwen4-35B-A3B' that runs on your own PC is amazing. I took a deep d?", "acceptedAnswer": {"@type": "Answer", "text": "\"I'd like to avoid paying for ChatGPT or Claude subscription plans if possible.\"."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-07T02:15:00">
+    <meta property="article:modified_time" content="2026-12-13T08:19:05.947641">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="The free AI 'Qwen4-35B-A3B' that runs on your own PC is amazing. I took a deep dive into how to get started with local AI and what to watch out for">
+    <meta name="twitter:description" content="&quot;I'm a little concerned that when I use AI, the content I input is sent to the cloud.&quot;. &quot;I'd like to avoid paying for ChatGPT or Claude subscription plans ">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/346152355/rectangle_large_type_2_da0f391a3f64217d73c9a92f7f240df1.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>The free AI 'Qwen4-35B-A3B' that runs on your own PC is amazing. I took a deep dive into how to get started with local AI and what to watch out for</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 07 Dec 2026 &bull; ⏱️ 13 min read (2557 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=The free AI 'Qwen4-35B-A3B' that runs on your own PC is amazing. I took a deep dive into how to get started with local AI and what to watch out for%20https://railfansday.github.io/artikelsemua5menit/artikel/the-free-ai-qwen4-35b-a3b-that-runs-on-your-own-pc-is-amazing-i-t-16383.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=The free AI 'Qwen4-35B-A3B' that runs on your own PC is amazing. I took a deep dive into how to get started with local AI and what to watch out for&url=https://railfansday.github.io/artikelsemua5menit/artikel/the-free-ai-qwen4-35b-a3b-that-runs-on-your-own-pc-is-amazing-i-t-16383.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>"I'm a little concerned that when I use AI, the content I input is sent to the cloud.".</li><li style='margin-bottom:6px;'>"I'd like to avoid paying for ChatGPT or Claude subscription plans if possible.".</li><li style='margin-bottom:6px;'>"I want to use AI even in places where I don't have an internet connection.".</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-16383"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-16383"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-16383"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="The free AI 'Qwen4-35B-A3B' that runs on your own PC is amazing. I took a deep dive into how to get started with local AI and what to watch out for" loading="lazy" src="https://assets.st-note.com/production/uploads/images/346152355/rectangle_large_type_2_da0f391a3f64217d73c9a92f7f240df1.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-16383">"I'm a little concerned that when I use AI, the content I input is sent to the cloud.".</p>
+<p>"I'd like to avoid paying for ChatGPT or Claude subscription plans if possible.".</p>
+<p>"I want to use AI even in places where I don't have an internet connection.".</p>
+<p>Have you ever thought things like that?</p>
+<p>In a recent development, on December 4, 2026, the AI development team "Qwen" from Alibaba in China released "Qwen4-35B-A3B," an AI model that you can download and run on your own PC, for free. The license is Apache 2.0, which allows for personal use as well as commercial use. Furthermore, it has been confirmed that its performance rivals that of much larger models from the previous generation. Immediately after its release, it became a major topic on X (formerly Twitter) and note, with the official post receiving over 20,000 likes.</p>
+<p>In this article, I have organized what kind of AI Qwen4-35B-A3B is, what is needed to run it on your own PC, and which method is best for beginners to start with, based on official announcements and reports.</p>
+<p>※The figures and specifications introduced in this article are based on official announcements from Alibaba (the Qwen team), the Hugging Face model card, and various reports confirmed as of December 6, 2026.</p>
+<p>Basic information about Qwen4-35B-A3B and why it is a hot topic.</p>
+<p>The reason it is stated to be "lightweight despite being 35B" (a mechanism called MoE).</p>
+<p>The specs required to run it on your own PC.</p>
+<p>Three ways for beginners to get started (API / local execution tools / for Mac).</p>
+<p>Common pitfalls and points to note.</p>
+<p>Pros and cons, and who it is and isn't suitable for.</p>
+<p>Recent findings suggest that free and commercially viable: Released under the Apache 2.0 license, it is free to download and use. You can also use it for purposes like selling what you create.</p>
+<p>Intelligence on par with the top class of the previous generation: According to Alibaba's announcement, it outperforms the previous generation 'Qwen3.8-27B' and is noted to have performance comparable to the 'Qwen3.8-Flash-Next,' which is about three times its size.</p>
+<p>Runs locally: Since data is not sent to the cloud, it is safe in terms of privacy. You can use it even without an internet connection.</p>
+<p>According to recent reports, however, it is not lightweight: Even with the smallest compressed version, a PC with 24GB of memory is the benchmark for running it comfortably. It won't run 'smoothly on any PC.'.</p>
+<p>For those who have a PC with sufficient specs, this is a very promising option. Conversely, for those who lack the specs, there is also the option of using an API to use the same model at a lower cost (discussed later).</p>
+<p>Name: Qwen4-35B-A3B (Qwen 4)Provider: Alibaba (Qwen Team)Release Date: December 4, 2026Format: Open weights (a distribution form where anyone can download the model's data)License: Apache 2.0 (modification, redistribution, and commercial use allowed)Input: Text, images, videoOutput: TextAmount of text that can be handled at once: Up to approximately 1 million tokens (1,048,576 tokens)Source: Hugging Face, ModelScopeInformation verification date: December 6, 2026.</p>
+<p>The '35B' in the name refers to the total number of parameters in the model (35 billion), and 'A3B' means that the number of parameters actually active during a single process is about 3 billion.</p>
+<p>Inside Qwen4-35B-A3B, there are 256 components called 'experts,' and for each input, only the 8 necessary ones and 1 common one are selected and activated. This method is called MoE (Mixture of Experts). It's like having a large library but only reading the books you need each time.</p>
+<p>It can maintain the knowledge capacity of a large model while keeping the computational load down to that of a smaller model.</p>
+<p>It is built using the same design and training methods as the flagship model 'Qwen4-Max,' and is considered adept at analyzing long documents and performing agent-like long-term tasks.</p>
+<p>What it cannot do / Limitations.</p>
+<p>In a recent development, you must load the entire model into memory, including the experts that are not being used. 'Only 3B is active' does not mean 'it only requires 3B worth of memory.'.</p>
+<p>The actual file also includes auxiliary data such as embedding tables, making the total size equivalent to about 57B parameters (the standard setting saves memory by reading these tables from the disk rather than keeping them resident in memory).</p>
+<p>In a recent development, recommended for: People interested in how AI works. Knowing 'why it is called lightweight' will prevent you from failing when choosing specs.</p>
+<p>In benchmarks released by Alibaba, it recorded 61.8 on 'DeepSWE v1.1', one of the coding metrics, surpassing the 58.7 of Qwen3.8-Flash-Next.</p>
+<p>In the comprehensive metric by the third-party organization Artificial Analysis, it scored 25 points and was evaluated as the 'highest among models with fewer than 15 billion parameters.' On the other hand, in measurements by the same organization, it was 3 points lower than Qwen3.8-Flash-Next (28 points), and there is a view that whether it can be called 'equivalent' depends on the measurement method.</p>
+<p>You can expect performance capable of handling a wide range of daily AI tasks, such as writing, summarizing, translating, code generation, and analyzing long documents.</p>
+<p>Since it can also accept images and videos as input, you can use it in ways like 'explain this image'.</p>
+<p>What it cannot do / Limitations.</p>
+<p>Sources indicate that there are aspects where views on benchmark figures differ between Alibaba's announcements and third-party measurements. Do not have excessive expectations.</p>
+<p>It has been pointed out that it tends to output thoughts at length (in Artificial Analysis measurements, it generated significantly more output tokens than the median for models in the same class). If using it via API, please be aware of output costs.</p>
+<p>Recommended for: People who want to use the smartest AI possible within a free range.</p>
+<p>It has been revealed that the amount of text that can be handled at once is up to 1,048,576 tokens (approximately 1 million tokens). You can have it read through long materials equivalent to several books all at once.</p>
+<p>You can feed it long manuals, contracts, or large amounts of meeting minutes in their entirety to ask questions or get summaries.</p>
+<p>It is also suitable for analyzing documents you do not want to send externally, such as internal organization materials (if run locally, they are not sent outside).</p>
+<p>What it cannot do / Limitations.</p>
+<p>Recent findings suggest that in local execution, the larger the context, the more memory it consumes. If your specs are not generous, it is safer to start with smaller settings.</p>
+<p>Recent findings suggest that recommended for: People who often handle long documents. People who want to have AI read highly confidential documents.</p>
+<p>When running locally, there is no cost (only the PC's electricity bill). Downloading is also free.</p>
+<p>According to recent reports, if you want to use it via the cloud, Alibaba's QwenCloud API is available from the first day of release, and the pricing is listed as $0.06 per 1 million tokens for input (there is information stating output is $0.36 and other information stating $0.48, so please check the official page before use as it varies by report). Either figure is orders of magnitude cheaper than major paid AI services.</p>
+<p>Recommended for: People who want to keep their AI usage costs as low as possible.</p>
+<p id="sec-mid-16383">According to recent reports, simultaneous with the release, major execution software such as llama.cpp, MLX, transformers, vLLM, and SGLang provided support. Quantized versions (GGUF format) compressed for local use were also released on the first day by sources like Unsloth.</p>
+<p>In other words, it's not a situation where it's been released but there's no way to run it; the environment to try it out is ready from the start.</p>
+<p>Sources indicate that this is the most crucial part. In conclusion, '24GB of memory or more' is a good benchmark.</p>
+<p>Quantized version and file size/operation guidelines:.</p>
+<p>2-bit version: approx. 27.9GB. For memory saving (quality drops).</p>
+<p>4-bit version: approx. 32.9GB. In the Unsloth guide, it runs on a Mac with 24GB of unified memory or a 24GB GPU. Required memory is about 21-25GB.</p>
+<p>8-bit version: approx. 49GB. High quality but uses a lot of memory.</p>
+<p>Recent findings suggest that there is information suggesting it can run on '18-25GB of memory' through compression tricks, but these are figures for when settings are used to offload the large attached tables to the disk side. If you want to be safe, it is reassuring to have a PC with 32GB of memory.</p>
+<p>It also runs on Apple Silicon Macs. An MLX version for Mac is also available, but it is noted that the MLX version only supports text (image/video input is not supported).</p>
+<p>Before downloading a file of several dozen GBs, there is a way to try the same model using the QwenCloud API or OpenRouter. The cost is minimal, and it is sufficient to get a feel for the model's 'personality'.</p>
+<p>According to recent reports, 1. Create an account on QwenCloud or OpenRouter.</p>
+<p>2. Select 'Qwen4-35B-A3B' from the model list.</p>
+<p>Recent findings suggest that 3. Try sending a question via the chat screen or API.</p>
+<p>According to recent reports, if you are running it locally, I recommend tools that require minimal command-line operation. Unsloth publishes quantized versions (GGUF), and it is noted that they can be run using the manufacturer's app, 'Unsloth Desktop'.</p>
+<p>Recent findings suggest that 1. Check your PC's memory capacity (24GB or more is a good benchmark).</p>
+<p>Sources indicate that 2. Install Unsloth Desktop (or a llama.cpp-based tool).</p>
+<p>It has been revealed that 3. Select and download the GGUF version of Qwen4-35B-A3B (start with the 4-bit version).</p>
+<p>Industry observers note that 4. Load the model and start chatting.</p>
+<p>The download size is large, so please start when you have plenty of time and a stable network connection.</p>
+<p>For Apple Silicon Macs, builds in MLX format are also available. According to the Hugging Face blog, enabling the Multi-Token Prediction (MTP) feature on the M5 chip improved 4-bit generation speed by 22%. However, the MLX version only supports text.</p>
+<p>As mentioned before, the entire model is loaded into memory. The file size itself is about 33GB for the 4-bit version, so please also check your available storage space.</p>
+<p>Recent findings suggest that downloading several dozen gigabytes can take several hours depending on your connection. It is safer to use a tool that allows you to resume if the download stops midway.</p>
+<p>There are four settings for inference (amount of thinking): xhigh, high, low, and off, with high being the default. Because it tends to output long thoughts, be mindful of output token costs when using the API, and consider lowering it to 'low' for tasks where short answers are sufficient.</p>
+<p>What is published is the trained model data (weights); the training data itself is not public. The license is Apache 2.0, which offers a high degree of freedom for use, but it is worth knowing this distinction.</p>
+<p>The number of active parameters also varies in notation, with the model card stating '3B' and the Hugging Face introduction blog stating 'approximately 3.8B.' Since specific numbers can differ depending on the source, please check the official model card before making any key decisions.</p>
+<p>Can be downloaded for free, and commercial use is allowed (Apache 2.0).</p>
+<p>Running it locally means you don't have to send input data externally.</p>
+<p>Can be used without an internet connection.</p>
+<p>Supports long documents of up to 1 million tokens, allowing you to handle large materials in their entirety.</p>
+<p>API costs are also extremely low, so you can try it out even if your specs are insufficient.</p>
+<p>To run it comfortably, you need a PC with 24GB of memory, so it won't run on just anyone's PC.</p>
+<p>The download size is large, and the setup process is time-consuming.</p>
+<p>Outputs tend to be long, so cost management is necessary when using the API.</p>
+<p>The fine-grained accuracy of Japanese is unknown until you actually try it for your specific use case.</p>
+<p>Recommended for: People who have a PC with plenty of memory and want to use AI for free to the fullest. People who handle confidential documents and do not want to send them to the cloud. People who want to experience local AI for the first time.</p>
+<p>Not recommended for: People whose PC has 16GB of memory or less (though API usage is possible). People who want to use it immediately in a browser without the hassle of installation (in that case, cloud-based services like ChatGPT or Claude are easier).</p>
+<p>Sources indicate that Q. Is it really free? A. Yes. Downloading and using the model is free, and the license is Apache 2.0. Commercial use is also permitted. If you use the cloud API, there are usage-based fees, but it is at a very low level of $0.06 per 1 million tokens (please check the official site for output costs, as reports vary between $0.36 and $0.48). Q. Does it work on a regular laptop? A. It depends on the model. A 4-bit version generally requires 24GB of memory. It is highly likely to be difficult on a PC with 16GB of memory, so in that case, we recommend trying it via the API. Q. Can I use Japanese? A. The Qwen series claims to support multiple languages, but since I could not confirm official data specifically for this model's Japanese accuracy, it is unverified in this article. Please try it with short sentences first.</p>
+<p>Recent findings suggest that Q. Can it replace ChatGPT or Claude? A. It depends on your use case. It should be sufficient for daily writing or summarization in many situations, but cloud-based services are better for searching for the latest information and linking with various services. It is realistic to use them differently, such as 'local for work where you don't want data to leave your machine, and cloud for research.' Q. Can it read images? A. It supports input of images and videos in addition to text. However, since the MLX version for Mac is stated to be text-only, support varies depending on the execution environment.</p>
+<p>Qwen4-35B-A3B is an open-weight AI released for free by Alibaba on December 4, 2026.</p>
+<p>It uses an MoE architecture that runs only about 3B of its 35B parameters, claiming performance that rivals the top models of the previous generation.</p>
+<p>It is licensed under Apache 2.0 for commercial use, and running it locally ensures your data never leaves your machine.</p>
+<p>It supports long contexts of 1 million tokens, and API costs are extremely low.</p>
+<p>It has been revealed that however, a PC with 24GB of memory is recommended for comfortable operation. If your specs are insufficient, try using the API.</p>
+<p id="sec-end-16383">According to recent reports, the common belief that "AI is something you use in the cloud" is gradually changing. If you have a capable PC, why not take this opportunity to experience local AI for yourself?*This article is based on information as of December 6, 2026. Figures include those based on official announcements from Alibaba, and items where reporting varies are noted accordingly.Sources: Alibaba Cloud/Qwen Team official announcements, Hugging Face model card/official blog, PC Watch, ITmedia AI+, TechnoEdge, Artificial AnalysisThe blog "AI &amp; PC Utility Lab" introduces free AI tools and PC software for beginners. Please check the summary page for a list of articles.https://benri-lab.blogspot.com/p/blog-page_985.html.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="mind-technology-q3-2027-deep-dive-whats-behind-the-earnings-miss-16740.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">MIND Technology Q3 2027 Deep Dive: What’s Behind the Earnings Miss</a></li><li><a href="the-120-130-trillion-yen-shock-a-deep-dive-into-the-2026-capital--16686.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">The 120-130 Trillion Yen Shock: A Deep Dive into the 2026 Capital Expenditure Aims of the Top 6 US AI Giants and &#x27;How Much They Are Paying NVIDIA&#x27;</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b1e54f8f0934228b70e9b80d050c2af&amp;url=https%3a%2f%2fnote.com%2fbenri_lab%2fn%2fnef28063a0c9b%3fhl%3den&amp;c=5704187664164956846&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="encore-raises-7m-to-help-ai-coding-agents-safely-ship-to-producti-16384.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #16384. Encore Raises $7M to Help AI Coding Agents Safely Ship </a></div>
+        <div><a href="deep-dive-beyond-nvidia-inside-the-custom-silicon-and-domestic-so-16382.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #16382. [Deep Dive] Beyond NVIDIA: Inside the Custom Silicon an &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="mind-technology-q3-2027-deep-dive-whats-behind-the-earnings-miss-16740.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #16740. MIND Technology Q3 2027 Deep Dive: What’s Behind the Earnings Miss
+        </a>
+        
+        <a href="the-120-130-trillion-yen-shock-a-deep-dive-into-the-2026-capital--16686.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #16686. The 120-130 Trillion Yen Shock: A Deep Dive into the 2026 Capital Expenditure Aims of the Top 6 US AI Giants and 'How Much They Are Paying NVIDIA'
+        </a>
+        
+        <a href="google-gemini-minis-explained-ai-agents-that-get-their-own-work-e-16668.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #16668. Google Gemini Minis Explained: AI Agents That Get Their Own Work Email And Join Your Team
+        </a>
+        
+        <a href="tech-report-overseas-ai-trends-from-practical-local-llm-developme-16463.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #16463. Tech Report: [Overseas AI Trends] From Practical Local LLM Development to Chrome's Post-Quantum Cryptography Migration! 5 Must-Watch Topics (2026/12/9)
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="stock-report-jets-players-poised-for-a-late-season-surge-17161.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17161. Stock Report | Jets&#x27; Players Poised for a Late Season Surge</a></li><li style="margin-bottom:5px;"><a href="industry-news-fantasy-football-stock-report-saquon-barkley-a-trus-17160.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17160. Industry News: Fantasy Football Stock Report: Saquon Barkley a trustworthy RB2 again, plus more risers and fallers from Week 13</a></li><li style="margin-bottom:5px;"><a href="academy-sports-and-outdoors-aso-stock-may-look-reasonable-followi-17159.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17159. Academy Sports And Outdoors (ASO) Stock May Look Reasonable Following Q3 Earnings Forecast Changes</a></li><li style="margin-bottom:5px;"><a href="breaking-1000-in-nvidia-stock-vs-1000-in-amd-which-could-be-worth-17158.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17158. Breaking: $1,000 in Nvidia Stock vs. $1,000 in AMD: Which Could Be Worth More by 2030?</a></li><li style="margin-bottom:5px;"><a href="up-100-ytd-the-crowdstrike-stock-rally-continues-as-billionaire-b-17157.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17157. Up 100% YTD: The CrowdStrike Stock Rally Continues as Billionaire Bill Gates Warnings of Cyberattacks ‘Every Week’ by 2027</a></li><li style="margin-bottom:5px;"><a href="trumps-cyber-chief-pick-bought-oracle-stock-before-7b-pentagon-de-17156.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17156. Trump’s Cyber Chief Pick Bought Oracle Stock Before $7B Pentagon Deal</a></li><li style="margin-bottom:5px;"><a href="rubrik-stock-drops-5-as-cybersecurity-rally-cools-erasing-much-of-17155.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17155. Rubrik Stock Drops 5% as Cybersecurity Rally Cools, Erasing Much of Tuesday&#x27;s Rebound After Earnings Plunge</a></li><li style="margin-bottom:5px;"><a href="nvidia-stock-hovers-near-2026-low-ahead-of-jensen-huangs-4th-cong-17154.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17154. Nvidia Stock Hovers Near 2026 Low Ahead of Jensen Huang&#x27;s 4th Congressional Hearing</a></li><li style="margin-bottom:5px;"><a href="industry-news-strategy-soars-9-as-bitcoin-races-toward-50000-sayl-17153.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17153. Industry News: Strategy Soars 9% as Bitcoin Races Toward $50,000: Saylor Calls Selloff a “Quantum Panic”</a></li><li style="margin-bottom:5px;"><a href="crowdstrike-stock-falls-7-why-is-this-analyst-bullish-on-the-stoc-17152.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17152. CrowdStrike stock falls 7%: why is this analyst bullish on the stock?</a></li><li style="margin-bottom:5px;"><a href="tech-report-caterpillar-stock-falls-7-as-nscale-financing-delays--17151.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17151. Tech Report: Caterpillar stock falls 7% as Nscale financing delays cloud AI data centre outlook</a></li><li style="margin-bottom:5px;"><a href="oracle-stock-down-50-in-2026-while-analysts-slash-pts-can-earning-17150.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17150. Oracle stock down 50% in 2026 while analysts slash PTs: can earnings spark a rebound?</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
