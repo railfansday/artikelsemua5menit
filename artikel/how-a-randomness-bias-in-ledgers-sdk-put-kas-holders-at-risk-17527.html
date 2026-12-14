@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How a randomness bias in Ledger’s SDK put KAS holders at risk</title>
+    <meta name="description" content="Written by Krishi Chowdhary. It has been revealed that we adhere to a strict editorial policy, ensuring that our content is crafted by an in-house team of ">
+    <meta name="keywords" content="randomness, bias, ledger, holders, risk">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/how-a-randomness-bias-in-ledgers-sdk-put-kas-holders-at-risk-17527.html">
+    <meta property="og:title" content="How a randomness bias in Ledger’s SDK put KAS holders at risk">
+    <meta property="og:description" content="Written by Krishi Chowdhary. It has been revealed that we adhere to a strict editorial policy, ensuring that our content is crafted by an in-house team of ">
+    <meta property="og:image" content="https://techreport.com/wp-content/uploads/2026/12/kas-ledger-randomness-flaw.jpg">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/how-a-randomness-bias-in-ledgers-sdk-put-kas-holders-at-risk-17527.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "How a randomness bias in Ledger’s SDK put KAS holders at risk", "image": ["https://techreport.com/wp-content/uploads/2026/12/kas-ledger-randomness-flaw.jpg"], "datePublished": "2026-12-14T02:40:15+00:00", "dateModified": "2026-12-14T05:38:34.699110", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/how-a-randomness-bias-in-ledgers-sdk-put-kas-holders-at-risk-17527.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua5menit/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "How a randomness bias in Ledger’s SDK put KAS holders at risk", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/how-a-randomness-bias-in-ledgers-sdk-put-kas-holders-at-risk-17527.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding How a randomness bias in Ledger’s SDK put KAS holders at risk?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that we adhere to a strict editorial policy, ensuring that our content is crafted by an in-house team of experts in technology, hardware, software, and more. With years of experience in tech news and product reviews, we focus on providing reliable insights, balanced reviews, and"}}, {"@type": "Question", "name": "What are the key details about How a randomness bias in Ledger’s SDK put KAS holders at risk?", "acceptedAnswer": {"@type": "Answer", "text": "A flaw in the randomness Ledger’s signing software generates put funds held on Ledger’s Kaspa app at risk, and on December 12 it claimed one of the network’s largest wallets. An address tracked as Entity X sent about 1.586 billion KAS, roughly $37 million, in four transactions around 07:39 UTC to an"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-14T02:40:15+00:00">
+    <meta property="article:modified_time" content="2026-12-14T05:38:34.699110">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How a randomness bias in Ledger’s SDK put KAS holders at risk">
+    <meta name="twitter:description" content="Written by Krishi Chowdhary. It has been revealed that we adhere to a strict editorial policy, ensuring that our content is crafted by an in-house team of ">
+    <meta name="twitter:image" content="https://techreport.com/wp-content/uploads/2026/12/kas-ledger-randomness-flaw.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚠️ Warning</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>How a randomness bias in Ledger’s SDK put KAS holders at risk</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 14 Dec 2026 &bull; ⏱️ 4 min read (802 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=How a randomness bias in Ledger’s SDK put KAS holders at risk%20https://railfansday.github.io/artikelsemua5menit/artikel/how-a-randomness-bias-in-ledgers-sdk-put-kas-holders-at-risk-17527.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=How a randomness bias in Ledger’s SDK put KAS holders at risk&url=https://railfansday.github.io/artikelsemua5menit/artikel/how-a-randomness-bias-in-ledgers-sdk-put-kas-holders-at-risk-17527.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>It has been revealed that we adhere to a strict editorial policy, ensuring that our content is crafted by an in-house team of experts in technology, hardware, software, and more.</li><li style='margin-bottom:6px;'>A flaw in the randomness Ledger’s signing software generates put funds held on Ledger’s Kaspa app at risk, and on December 12 it claimed one of the network’s largest wallets.</li><li style='margin-bottom:6px;'>The transfer came a day after Ledger disclosed a bias in the randomness used in its software development kit, the library third-party wallet apps call to build transactions.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-17527"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-17527"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-17527"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="How a randomness bias in Ledger’s SDK put KAS holders at risk" loading="lazy" src="https://techreport.com/wp-content/uploads/2026/12/kas-ledger-randomness-flaw.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-17527">Written by 
+        Krishi Chowdhary.</p>
+<p>It has been revealed that we adhere to a strict editorial policy, ensuring that our content is crafted by an in-house team of experts in technology, hardware, software, and more. With years of experience in tech news and product reviews, we focus on providing reliable insights, balanced reviews, and practical guidance from actual people. Our goal is to help readers make informed decisions. Read more.</p>
+<p>A flaw in the randomness Ledger’s signing software generates put funds held on Ledger’s Kaspa app at risk, and on December 12 it claimed one of the network’s largest wallets. An address tracked as Entity X sent about 1.586 billion KAS, roughly $37 million, in four transactions around 07:39 UTC to an address tied to unlost.money.</p>
+<p>The transfer came a day after Ledger disclosed a bias in the randomness used in its software development kit, the library third-party wallet apps call to build transactions. A signature that leans on weak randomness can let an attacker recover the private key behind it, so every signature made from the same exposed address adds another sample. Entity X had reportedly signed about 68 times from one address, above recognized exposure thresholds, which is why Kaspa’s advice goes further than Ledger’s: a upcoming address inside the same account may not be enough, and reused-address funds should move to a new Kaspa account entirely.</p>
+<p id="sec-mid-17527">Recent findings suggest that kaspa posted its warning the same day as the transfer. The project’s account told Ledger people not to delay: an on-chain message attributed the move to the Ledger vulnerability, and Kaspa noted it had not independently confirmed that claim. It also said that \”any recovery services or people who tell you they can get your currency back are most likely scams.\”  Users who have only received KAS are not considered at risk, per Kaspa.</p>
+<p>The mechanism is the one that has caught other projects this year. Hardware wallets are supposed to draw fresh, unpredictable randomness for every signature; if the SDK’s random number generator is biased, some values occur more often than chance allows, and repeated signatures leak the key bit by bit. The flaw Ledger disclosed on December 11 affected several of its apps, including Kaspa’s, and Ledger told people to patch their operating systems, reinstall apps, and move funds off frequently reused addresses. A weak client-side randomness flaw drained Qubic wallets in similar fashion, and a flaw in Web3Auth’s SDK put millions more at risk.</p>
+<p>In a recent development, kaspa stressed that the bug was in Ledger’s signing software and that the Kaspa protocol itself is unaffected. Whether the Entity X transfer was theft or a protective rescue is unresolved: the on-chain message, attached to a 1 KAS return transaction, called the move a protective response to active attacks, and unlost.money, a platform connected to Shenyu (bitfish), co-founder of F2Pool and Cobo, noted it held the funds and offered reclaim through email verification without asking for recovery seeds. KAS reportedly dipped 2% to 5% right after the transfer, a decline that appeared tied to broader market conditions. Ledger has not commented on the incident.</p>
+<p>It has been revealed that krishi is a seasoned tech journalist with over four years of experience writing about PC hardware, consumer technology, and artificial intelligence. Clarity and accessibility are at the core of Krishi’s writing style. He believes technology writing should empower readers—not confuse them—and he’s committed to ensuring his content is always easy to understand without sacrificing accuracy or depth. Over the years, Krishi has contributed to some of the most reputable names in the industry, including Techopedia, TechRadar, and Tom’s Guide. A man of many talents, Krishi has also proven his mettle as a crypto writer, tackling complex topics with both ease and zeal. His work spans various formats—from in-depth explainers and news coverage to feature pieces and buying guides. Behind the scenes, Krishi operates from a dual-monitor setup (including a 29-inch LG UltraWide) that’s always buzzing with news feeds, technical documentation, and research notes, as well as the occasional gaming sessions that keep him fresh. Krishi thrives on staying current, always ready to dive into the latest announcements, industry shifts, and their far-reaching impacts. When he's not deep into research on the latest PC hardware news, Krishi would love to chat with you about day trading and the financial markets—oh! And cricket, as well.</p>
+<p id="sec-end-17527">The Tech Report editorial policy is centered on providing helpful, accurate content that offers real value to our readers. We only work with experienced writers who have specific knowledge in the topics they cover, including latest developments in technology, software, hardware, and more. Our editorial policy ensures that each topic is researched and curated by our in-house editors. We maintain rigorous journalistic standards, and every article is 100% written by real authors.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="latest-update-ibm-report-five-trends-for-2027-put-ai-costs-cybers-17839.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: IBM Report: Five Trends for 2027 Put AI Costs, Cybersecurity, Business Risk and Quantum Computing in the Spotlight</a></li><li><a href="tech-report-from-drugmakers-to-ivf-clinics-cyberattacks-put-sensi-14920.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b1f80daf0e2439eb9c4042ab16bde0a&amp;url=https%3a%2f%2ftechreport.com%2fnews%2fsoftware%2fhow-a-randomness-bias-in-ledgers-sdk-put-kas-holders-at-risk%2f&amp;c=1318994903322830994&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="metamask-bets-ai-is-shrinking-the-quantum-threat-timeline-for-wal-17528.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #17528. MetaMask Bets AI Is Shrinking the Quantum Threat Timeli</a></div>
+        <div><a href="review-tiny-1-oz-thermal-camera-makes-everyday-life-fascinating-17526.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #17526. Review: Tiny 1-oz thermal camera makes everyday life fa &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="latest-update-ibm-report-five-trends-for-2027-put-ai-costs-cybers-17839.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #17839. Latest Update: IBM Report: Five Trends for 2027 Put AI Costs, Cybersecurity, Business Risk and Quantum Computing in the Spotlight
+        </a>
+        
+        <a href="tech-report-from-drugmakers-to-ivf-clinics-cyberattacks-put-sensi-14920.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #14920. Tech Report: From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk
+        </a>
+        
+        <a href="how-smart-glasses-could-put-your-privacy-at-risk-whether-you-wear-14208.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #14208. How Smart Glasses Could Put Your Privacy At Risk (Whether You Wear Them Or Not)
+        </a>
+        
+        <a href="nearly-6-in-10-people-at-risk-for-hiv-open-to-prep-meta-analysis--17748.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #17748. Nearly 6 in 10 People At Risk for HIV Open to PrEP, Meta-analysis Shows
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="seven-up-advances-circular-economy-climate-action-through-sustain-17851.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17851. Seven-Up advances circular economy, climate action through Sustainability Week 2026</a></li><li style="margin-bottom:5px;"><a href="tech-report-renew-retains-cdp-climate-change-a-rating-for-second--17850.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17850. Tech Report: ReNew Retains CDP Climate Change ‘A’ Rating for Second Consecutive Year, Reinforcing Global Sustainability Leadership</a></li><li style="margin-bottom:5px;"><a href="fervo-energy-named-to-incs-2026-best-in-business-list-17849.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17849. Fervo Energy Named to Inc.’s 2026 Best in Business List</a></li><li style="margin-bottom:5px;"><a href="home-energy-management-systems-global-strategic-business-report-2-17848.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17848. Home Energy Management Systems - Global Strategic Business Report 2026: Capitalize on a US$11 Billion Revenue Surge to 2032</a></li><li style="margin-bottom:5px;"><a href="can-aviloo-partnership-strengthen-assurants-ev-protection-busines-17847.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17847. Can Aviloo Partnership Strengthen Assurant&#x27;s EV Protection Business?</a></li><li style="margin-bottom:5px;"><a href="auto-opkoper-bram-reaches-10000-vehicle-acquisition-milestone-as--17846.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17846. Auto Opkoper Bram Reaches 10,000-Vehicle Acquisition Milestone as Belgium&#x27;s Used-Car Market Evolves</a></li><li style="margin-bottom:5px;"><a href="mls-introduces-winners-of-the-2026-mark-abbott-club-business-awar-17845.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17845. MLS Introduces Winners of the 2026 Mark Abbott Club Business Awards and Matchday Club Awards</a></li><li style="margin-bottom:5px;"><a href="texas-jelani-mcdonald-named-2026-paycom-jim-thorpe-award-winner-17844.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17844. Texas’ Jelani McDonald Named 2026 Paycom Jim Thorpe Award Winner</a></li><li style="margin-bottom:5px;"><a href="bgaming-reveals-2026-year-in-review-17843.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17843. BGaming reveals 2026 Year in Review</a></li><li style="margin-bottom:5px;"><a href="breaking-industry-headwinds-persist-why-these-3-gaming-stocks-sta-17842.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17842. Breaking: Industry Headwinds Persist: Why These 3 Gaming Stocks Stand Out</a></li><li style="margin-bottom:5px;"><a href="breaking-broker-draws-the-cover-line-on-precautionary-cyber-shutd-17841.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17841. Breaking: Broker draws the cover line on precautionary cyber shutdowns</a></li><li style="margin-bottom:5px;"><a href="woolworths-cyber-loss-hits-180-million-as-insurers-notified-17840.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17840. Woolworths cyber loss hits $180 million as insurers notified</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
