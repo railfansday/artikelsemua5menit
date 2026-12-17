@@ -4,8 +4,14 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/artikelsemua5menit/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 01:31:06 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:43:54 -0000</lastBuildDate>
     
+            <item>
+                <title>US Senate passes amended Chinese car ban bill, raising ownership limits to 25%; House vote next</title>
+                <link>https://railfansday.github.io/artikelsemua5menit/artikel/us-senate-passes-amended-chinese-car-ban-bill-raising-ownership-l-19074.html</link>
+                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/us-senate-passes-amended-chinese-car-ban-bill-raising-ownership-l-19074.html</guid>
+                <description>Sources indicate that the US Senate passed an amended version of H.R. 8730, the Connected Vehicle Security Act of 2026, on December 16. The bill targets motor vehicles and related software and hardware associated with foreign entities of concern in China, Russia, North Korea and ...</description>
+            </item>
             <item>
                 <title>Tech Report: NSK Advances Compact EV Drive Bearings as Low-Noise Bearings for EV Powertrains Market Expands</title>
                 <link>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-nsk-advances-compact-ev-drive-bearings-as-low-noise-b-18962.html</link>
@@ -89,12 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-prism-ev-concept-reimagines-the-all-electric-city-v-18494.html</link>
                 <guid>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-prism-ev-concept-reimagines-the-all-electric-city-v-18494.html</guid>
                 <description>This British tech giant claims it's built an EV with a range north of 500 kilometres. Prism claims savings of up to 20% on the build costs of current small electric cars. The rear-facing passenger set-up is neat, but could have safety implications. Industry observers note that tr...</description>
-            </item>
-            <item>
-                <title>EVDANCE Introduces Essentials-First EV Charging Lineup for Home and Travel</title>
-                <link>https://railfansday.github.io/artikelsemua5menit/artikel/evdance-introduces-essentials-first-ev-charging-lineup-for-home-a-18492.html</link>
-                <guid>https://railfansday.github.io/artikelsemua5menit/artikel/evdance-introduces-essentials-first-ev-charging-lineup-for-home-a-18492.html</guid>
-                <description>The upcoming lineup pairs a core-feature 40A Level 2 home charger with EV extension cords and portable charging accessories, helping drivers put more of their budget toward a complete charging setup. LOS ANGELES, Dec. 10, 2026 (GLOBE NEWSWIRE) -- EVDANCE has introduced its Essent...</description>
             </item>
 </channel>
 </rss>
