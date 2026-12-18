@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Build a Local AI Assistant on NVIDIA Jetson Orin Nano</title>
+    <meta name="description" content="Recent findings suggest that the NVIDIA Jetson Orin Nano computer board runs a local AI assistant that generates answers at around 17 tokens per second. Yo">
+    <meta name="keywords" content="build, local, assistant, nvidia, jetson, orin">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua5menit/artikel/how-to-build-a-local-ai-assistant-on-nvidia-jetson-orin-nano-23385.html">
+    <meta property="og:title" content="How to Build a Local AI Assistant on NVIDIA Jetson Orin Nano">
+    <meta property="og:description" content="Recent findings suggest that the NVIDIA Jetson Orin Nano computer board runs a local AI assistant that generates answers at around 17 tokens per second. Yo">
+    <meta property="og:image" content="https://www.geeky-gadgets.com/wp-content/uploads/2026/12/nvidia-jetson-orin-nano-assistant.jpg">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua5menit/artikel/how-to-build-a-local-ai-assistant-on-nvidia-jetson-orin-nano-23385.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "How to Build a Local AI Assistant on NVIDIA Jetson Orin Nano", "image": ["https://www.geeky-gadgets.com/wp-content/uploads/2026/12/nvidia-jetson-orin-nano-assistant.jpg"], "datePublished": "2026-12-12T11:00:00+00:00", "dateModified": "2026-12-18T16:06:05.108124", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua5menit/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua5menit/artikel/how-to-build-a-local-ai-assistant-on-nvidia-jetson-orin-nano-23385.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua5menit/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua5menit/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "How to Build a Local AI Assistant on NVIDIA Jetson Orin Nano", "item": "https://railfansday.github.io/artikelsemua5menit/artikel/how-to-build-a-local-ai-assistant-on-nvidia-jetson-orin-nano-23385.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding How to Build a Local AI Assistant on NVIDIA Jetson Orin Nano?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that the NVIDIA Jetson Orin Nano computer board runs a local AI assistant that generates answers at around 17 tokens per second. You can reach it through a web app, with scripts checking which machine your question concerns before retrieving its data. Raid Owl indicates how t"}}, {"@type": "Question", "name": "What are the key details about How to Build a Local AI Assistant on NVIDIA Jetson Orin Nano?", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, you can use the NVIDIA Jetson Orin Nano, rather than the original Jetson Nano, to run a language model on the device itself. The home lab assistant, called Little Carl, uses it to answer questions about hardware, storage, network activity and Docker containers, while the"}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-12T11:00:00+00:00">
+    <meta property="article:modified_time" content="2026-12-18T16:06:05.108124">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to Build a Local AI Assistant on NVIDIA Jetson Orin Nano">
+    <meta name="twitter:description" content="Recent findings suggest that the NVIDIA Jetson Orin Nano computer board runs a local AI assistant that generates answers at around 17 tokens per second. Yo">
+    <meta name="twitter:image" content="https://www.geeky-gadgets.com/wp-content/uploads/2026/12/nvidia-jetson-orin-nano-assistant.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>How to Build a Local AI Assistant on NVIDIA Jetson Orin Nano</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 12 Dec 2026 &bull; ⏱️ 5 min read (1062 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=How to Build a Local AI Assistant on NVIDIA Jetson Orin Nano%20https://railfansday.github.io/artikelsemua5menit/artikel/how-to-build-a-local-ai-assistant-on-nvidia-jetson-orin-nano-23385.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=How to Build a Local AI Assistant on NVIDIA Jetson Orin Nano&url=https://railfansday.github.io/artikelsemua5menit/artikel/how-to-build-a-local-ai-assistant-on-nvidia-jetson-orin-nano-23385.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Recent findings suggest that the NVIDIA Jetson Orin Nano computer board runs a local AI assistant that generates answers at around 17 tokens per second.</li><li style='margin-bottom:6px;'>According to recent reports, you can use the NVIDIA Jetson Orin Nano, rather than the original Jetson Nano, to run a language model on the device itself.</li><li style='margin-bottom:6px;'>At about $400, the Jetson Orin Nano used in the project has 8 GB of memory, the main constraint on the model and assistant features it can run.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-23385"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-23385"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-23385"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="How to Build a Local AI Assistant on NVIDIA Jetson Orin Nano" loading="lazy" src="https://www.geeky-gadgets.com/wp-content/uploads/2026/12/nvidia-jetson-orin-nano-assistant.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-23385">Recent findings suggest that the NVIDIA Jetson Orin Nano computer board runs a local AI assistant that generates answers at around 17 tokens per second. You can reach it through a web app, with scripts checking which machine your question concerns before retrieving its data. Raid Owl indicates how to connect these pieces while restricting the assistant to a fixed list of permitted actions. Then follow the setup from choosing a model that fits the board’s memory to adjusting the settings that keep it running.</p>
+<p>According to recent reports, you can use the NVIDIA Jetson Orin Nano, rather than the original Jetson Nano, to run a language model on the device itself. The home lab assistant, called Little Carl, uses it to answer questions about hardware, storage, network activity and Docker containers, while the main assistant is called regular Carl.</p>
+<p>At about $400, the Jetson Orin Nano used in the project has 8 GB of memory, the main constraint on the model and assistant features it can run. Raid Owl recommends having a use case in mind before buying and looking for a cheaper used unit.</p>
+<p>NVIDIA’s Qwen3 4B catalog lists the Jetson Orin Nano as the minimum Jetson for its configuration, not the original Jetson Nano, whose production module has 4 GB of memory.</p>
+<p>It has been revealed that for this project, the Orin Nano is a system-on-a-chip fitted to a carrier board that also provides GPIO and camera inputs. Its specifications include:.</p>
+<p>It has been revealed that with 16 GB of memory, the Jetson Orin NX module is listed at $999, following a price increase from $599 back in July 2026. Now making it about two and a half times as much. A Mac mini offers more power, higher memory options and full macOS, but costs more.</p>
+<p>Little Carl runs Qwen3-4B-Instruct-2507 Q4_K_M through llama-server, with a maximum context of 8K tokens. It was the largest mature model that fit comfortably on the device.</p>
+<p>According to recent reports, qwen3-4B-Instruct-2507 supports non-thinking mode and has a native context of 262,144 tokens, although this build uses the smaller limit above. Qwen model weights are available in the Qwen team’s Hugging Face and ModelScope repositories.</p>
+<p>It has been revealed that rather than ask the model to work out how to inspect the home lab, the project uses a helper script on the lab hardware. When called, the script reports information such as hardware metrics, storage and container details from a fixed list of machines.</p>
+<p>This division matters because the small model does not reliably call tools or select its own data. In testing, it could invent hardware and figures, and the helper-script approach was more reliable than giving the model an SSH key and letting it decide what to do.</p>
+<p>In a recent development, the memory limit also ruled out simply shrinking the existing Hermes assistant for this setup. Hermes has a dedicated profile, is backed by approximately $40,000 in AI hardware and relies on skills and tools that a more capable model can call reliably. Models that fit comfortably did not leave enough overhead for features such as larger contexts, accurate tool calling and scheduled jobs.</p>
+<p id="sec-mid-23385">It has been revealed that little Carl uses two passes to narrow each question to the relevant hardware before answering. First, the model receives the question along with a list of machines and reference terms, then selects the hardware it thinks the question concerns.</p>
+<p>A Python script checks that selection against the actual hardware list and retrieves data for the selected machines, giving the assistant a narrower set of information for its answer. The check can be messy, but may be necessary when resources are limited.</p>
+<p>It has been revealed that this extra step addresses a problem with the earlier helper-script approach: the model could associate a question with data from the wrong machine. In one instance, it attributed an AI model to Spark 2 even though Spark 1 served it and the other Sparks shared memory through tensor parallelism.</p>
+<p>According to recent reports, the project’s llama-server setup needs a smaller prompt cache than its default. The default is 8 GB, while the device has roughly 7.5 GB of usable RAM; with llama-server storing every prompt it received, the server eventually ran out of memory and stopped.</p>
+<p>In a recent development, setting cache RAM to 64 MB fixed the issue for this assistant, which does not keep long contexts. Most cases would benefit from a larger cache, so the cap is tied to this short-context setup rather than a general recommendation.</p>
+<p>Sources indicate that A simple web app sends each question to a Python script, which invokes llama-server and collects basic metrics while waiting for an answer. Little Carl handles one question and one answer at a time.</p>
+<p>In measurements, the setup processed prompts at around 600 tokens per second and generated output at around 17 tokens per second. Raid Owl considers that fast enough for the assistant’s single-response format.</p>
+<p>Little Carl connects to lab machines over SSH, but its access is limited to an allow list of permitted actions. It cannot install or delete anything, or run actions outside that list.</p>
+<p>Recent findings suggest that in our view, the smart part is not the cheap board but the design. The small model only picks from a fixed list, and a script checks its answer, so the setup works around the model’s weaknesses. We think this suits home lab owners who enjoy tinkering and want quick answers about their own machines. It is not for anyone who wants a chatty assistant, or one that takes actions for them.</p>
+<p>According to recent reports, keep Little Carl’s role narrow: this build is for asking about your lab, not handing its management to a small model. It gives you a use for a spare board or a cheaper used unit without replacing a more capable assistant. If you want to experiment with local AI for home lab questions, Little Carl on the NVIDIA Jetson Orin Nano could be a project worth building.</p>
+<p>Here are more guides from our previous articles and guides related to NVIDIA Jetson Orin Nano that you may find helpful.</p>
+<p id="sec-end-23385">Recent findings suggest that disclosure: Some of our articles include affiliate links. If you buy something through one of these links, Geeky Gadgets may earn an affiliate commission. Learn about our  Disclosure Policy.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-ai-automators-lead-explains-how-to-build-google-nano--19305.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: AI Automators Lead Explains How to Build Google Nano Banana 3 Campaigns</a></li><li><a href="latest-update-data-center-build-outs-are-really-slowing-down-afte-21049.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: Data Center Build-Outs Are “Really Slowing Down” After the Midterms, per Dan Niles. Nvidia Feels It First</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b2559ecc7d34ca8aceb918a3af4d396&amp;url=https%3a%2f%2fwww.geeky-gadgets.com%2fnvidia-jetson-orin-nano-assistant%2f&amp;c=4037091496911767159&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="latest-update-gpuai-surpasses-1-million-annualized-revenue-run-ra-23386.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #23386. Latest Update: GPU.ai Surpasses $1 Million Annualized R</a></div>
+        <div><a href="latest-update-coinbases-tokenized-nvidia-stock-trades-around-the--23384.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #23384. Latest Update: Coinbase’s tokenized Nvidia stock trades &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="latest-update-data-center-build-outs-are-really-slowing-down-afte-21049.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #21049. Latest Update: Data Center Build-Outs Are “Really Slowing Down” After the Midterms, per Dan Niles. Nvidia Feels It First
+        </a>
+        
+        <a href="tech-report-ai-automators-lead-explains-how-to-build-google-nano--19305.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #19305. Tech Report: AI Automators Lead Explains How to Build Google Nano Banana 3 Campaigns
+        </a>
+        
+        <a href="breaking-lumana-leverages-nvidia-ai-to-expand-retail-video-survei-23518.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #23518. Breaking: Lumana Leverages NVIDIA AI to Expand Retail Video Surveillance Applications
+        </a>
+        
+        <a href="ai-in-aviation-global-market-report-2026-2030-capitalize-on-274-c-23462.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #23462. AI in Aviation - Global Market Report 2026-2030 | Capitalize on 27.4% CAGR and $16.47B in Revenue by 2030 with AWS, Microsoft, NVIDIA, Boeing, and Airbus
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="tech-report-social-media-influencer-shot-and-killed-during-livest-23534.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #23534. Tech Report: Social media influencer shot and killed during livestream</a></li><li style="margin-bottom:5px;"><a href="why-cartels-are-gunning-down-social-media-influencers-in-mexico-23533.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #23533. Why cartels are gunning down social media influencers in Mexico</a></li><li style="margin-bottom:5px;"><a href="milwaukee-art-museum-introduces-195-million-commitment-from-the-h-23532.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #23532. Milwaukee Art Museum Introduces $1.95 Million Commitment from the Herzfeld Foundation to Strengthen its Photography and Media Arts Program</a></li><li style="margin-bottom:5px;"><a href="how-we-analyzed-thousands-of-social-media-posts-from-robert-f-ken-23531.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #23531. How we analyzed thousands of social media posts from Robert F. Kennedy Jr.</a></li><li style="margin-bottom:5px;"><a href="industry-news-clicks-fear-and-influence-how-robert-f-kennedy-jr-b-23530.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #23530. Industry News: Clicks, fear and influence: How Robert F. Kennedy Jr. built a social media empire on vaccine misinformation</a></li><li style="margin-bottom:5px;"><a href="sen-baldwin-discusses-farm-bill-in-online-press-conference-with-m-23529.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #23529. Sen. Baldwin discusses farm bill in online press conference with media</a></li><li style="margin-bottom:5px;"><a href="agriculture-secretary-brooke-rollins-vows-supreme-court-fight-aft-23528.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #23528. Agriculture Secretary Brooke Rollins vows Supreme Court fight after judge blocks Christian holiday emails</a></li><li style="margin-bottom:5px;"><a href="top-broker-talks-mortgage-outlook-and-building-through-social-med-23527.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #23527. Top broker talks mortgage outlook and building through social media</a></li><li style="margin-bottom:5px;"><a href="tech-report-stop-the-real-estate-bait-and-switch-how-message-matc-23526.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #23526. Tech Report: Stop the real estate bait and switch. How message matching improves lead conversion</a></li><li style="margin-bottom:5px;"><a href="trump-media-is-merging-with-a-nuclear-fusion-manufacturer-yes-you-23525.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #23525. Trump Media is merging with a nuclear fusion manufacturer. Yes, you read that correctly.</a></li><li style="margin-bottom:5px;"><a href="ios-273-brings-back-a-private-relay-ip-leak-with-no-listed-hotd0g-23524.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #23524. iOS 27.3 brings back a Private Relay IP leak, with no listed hotd0g fix</a></li><li style="margin-bottom:5px;"><a href="fuel-sales-and-grand-theft-auto-drive-up-britains-retail-sales-23523.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #23523. Fuel sales and Grand Theft Auto drive up Britain’s retail sales</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
