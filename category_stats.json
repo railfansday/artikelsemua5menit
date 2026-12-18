@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-17T22:42:09.239141",
-  "total_articles": 5451,
+  "generated_at": "2026-12-18T08:57:59.547490",
+  "total_articles": 4884,
   "by_category": {
-    "General": 1999,
-    "AI & Tech": 2251,
-    "EV & Auto": 296,
-    "Business & Policy": 589,
-    "Gadgets": 185,
-    "Hardware & Chips": 131
+    "General": 1899,
+    "Business & Policy": 453,
+    "AI & Tech": 1822,
+    "Hardware & Chips": 199,
+    "EV & Auto": 289,
+    "Gadgets": 222
   },
   "top_sources": {
-    "Bing": 5426,
+    "Bing": 4859,
     "TechCrunch": 13,
     "The Verge": 9,
     "Yahoo": 2,
