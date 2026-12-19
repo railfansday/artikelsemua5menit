@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-19T08:27:24.215031",
-  "total_articles": 5746,
+  "generated_at": "2026-12-19T16:10:44.932846",
+  "total_articles": 5184,
   "by_category": {
-    "General": 2401,
-    "Business & Policy": 623,
-    "AI & Tech": 1689,
-    "EV & Auto": 464,
-    "Gadgets": 304,
-    "Hardware & Chips": 265
+    "Business & Policy": 584,
+    "AI & Tech": 1624,
+    "General": 2199,
+    "EV & Auto": 380,
+    "Hardware & Chips": 153,
+    "Gadgets": 244
   },
   "top_sources": {
-    "Bing": 5740,
-    "Yahoo": 4,
+    "Bing": 5180,
+    "Yahoo": 2,
     "Indiatoday": 1,
     "9to5mac": 1
   }
