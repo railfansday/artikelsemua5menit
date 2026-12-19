@@ -3,224 +3,220 @@
   <title>Global News Desk - Atom Feed</title>
   <link href="https://railfansday.github.io/artikelsemua5menit/atom.xml" rel="self"/>
   <link href="https://railfansday.github.io/artikelsemua5menit/"/>
-  <updated>2026-12-18T22:01:08Z</updated>
+  <updated>2026-12-19T08:27:37Z</updated>
   <id>https://railfansday.github.io/artikelsemua5menit/</id>
   <entry>
-    <title>Vite Flaw Exploited to Steal AI Coding Tool Logins</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/vite-flaw-exploited-to-steal-ai-coding-tool-logins-24587.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/vite-flaw-exploited-to-steal-ai-coding-tool-logins-24587.html</id>
-    <updated>2026-12-18T21:56:08Z</updated>
-    <summary>Attackers have exploited a critical Vite flaw to plant a backdoor that targeted AI coding tool logins, including Anthropic Claude Code and OpenAI Codex. Threat intelligence firm Lupovis remarked in research by Xavier Bellekens, published December 13, that the attacks hit its Vite...</summary>
+    <title>Bitcoin Quantum Debate: Scaramucci Outlines Two Price Scenarios</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/bitcoin-quantum-debate-scaramucci-outlines-two-price-scenarios-25751.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/bitcoin-quantum-debate-scaramucci-outlines-two-price-scenarios-25751.html</id>
+    <updated>2026-12-19T08:25:58Z</updated>
+    <summary>Anthony Scaramucci has outlined two possible outcomes for Bitcoin, linking its long-term valuation to the network’s response to quantum computing. The SkyBridge Capital founder sees Bitcoin reaching $300,000 or falling to zero. However, he maintains his Bitcoin position and expec...</summary>
   </entry>
   <entry>
-    <title>A ‘dirty’ 8-year-old Linux bug just got a working root exploit</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/a-dirty-8-year-old-linux-bug-just-got-a-working-root-exploit-24586.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/a-dirty-8-year-old-linux-bug-just-got-a-working-root-exploit-24586.html</id>
-    <updated>2026-12-18T21:53:51Z</updated>
-    <summary>In a recent development, A newly introduced security vulnerability in the Linux kernel is causing problems: a flaw known as ‘Dirty Wrap’ has come to light, which allows local users without special privileges to gain root privileges in a very short space of time. What makes this p...</summary>
+    <title>Latest Update: ‘Next Major Investment Horizon’: Kevin O’Leary Sees Big Opportunity in Quantum Computing Even as Stocks Tumble</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-next-major-investment-horizon-kevin-oleary-sees-big-25750.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-next-major-investment-horizon-kevin-oleary-sees-big-25750.html</id>
+    <updated>2026-12-19T08:25:57Z</updated>
+    <summary>Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below. Kevin O'Leary calls quantum computing the "next major investment horizon," arguing the technology could help protect financial systems and digital assets against next-generation c...</summary>
   </entry>
   <entry>
-    <title>Latest Update: OpenEverest delivers modular approach and faster delivery for databases and large language model services running on Kubernetes</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-openeverest-delivers-modular-approach-and-faster-de-24585.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-openeverest-delivers-modular-approach-and-faster-de-24585.html</id>
-    <updated>2026-12-18T21:52:30Z</updated>
-    <summary>Fifteen database and AI provider options added to Hub. RALEIGH, N.C., Dec. 14, 2026 (GLOBE NEWSWIRE) -- OpenEverest, the Cloud Native Computing Foundation (CNCF) open source Database-as-a-Service project, today released the first alpha of OpenEverest 2.0. Version 2.0 is built on ...</summary>
+    <title>Breaking: ELLIPAL Unveils Titan PQC Roadmap and Outlines Its Preparations for Post-Quantum Bitcoin</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/breaking-ellipal-unveils-titan-pqc-roadmap-and-outlines-its-prepa-25749.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/breaking-ellipal-unveils-titan-pqc-roadmap-and-outlines-its-prepa-25749.html</id>
+    <updated>2026-12-19T08:25:47Z</updated>
+    <summary>Firmware upgrade planned for existing Titan 2.0 devices, with initial network support targeted for January 2027. Industry observers note that SINGAPORE, Dec. 18, 2026 (GLOBE NEWSWIRE) -- ELLIPAL today announced its roadmap for bringing post-quantum transaction signing to Titan 2....</summary>
   </entry>
   <entry>
-    <title>Industry News: Bex attackers abuse GitHub Actions logs to steal cloud secrets</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-bex-attackers-abuse-github-actions-logs-to-steal-cl-24584.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-bex-attackers-abuse-github-actions-logs-to-steal-cl-24584.html</id>
-    <updated>2026-12-18T21:51:33Z</updated>
-    <summary>An attacker who gained the ability to push code to the Bex project’s GitHub repository used the access to steal production credentials, including cloud infrastructure tokens and Kubernetes secrets, by modifying scripts executed by the project’s GitHub Actions workflows and abusin...</summary>
-  </entry>
-  <entry>
-    <title>Iren launches cloud service in Canada</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/iren-launches-cloud-service-in-canada-24583.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/iren-launches-cloud-service-in-canada-24583.html</id>
-    <updated>2026-12-18T21:48:43Z</updated>
-    <summary>Iren's cloud platform is now live at its Mackenzie data center. Iren's cloud services are now online in Canada. Sources indicate that the company posted on X that its first "managed services capacity is online and has been handed over to a customer at our Mackenzie campus in Brit...</summary>
-  </entry>
-  <entry>
-    <title>Critical VMware vulnerabilities allow code execution on the host</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/critical-vmware-vulnerabilities-allow-code-execution-on-the-host-24582.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/critical-vmware-vulnerabilities-allow-code-execution-on-the-host-24582.html</id>
-    <updated>2026-12-18T21:48:22Z</updated>
-    <summary>Broadcom on Thursday published advisories about four critical vulnerabilities in VMware, but the good news is that there are no reports, yet, of active exploitation, and Broadcom has issued patches for three of the four. The first advisory featured 13 fixes, including those for t...</summary>
-  </entry>
-  <entry>
-    <title>In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/in-other-news-deloitte-breach-affects-390k-googles-gemini-titaniu-24581.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/in-other-news-deloitte-breach-affects-390k-googles-gemini-titaniu-24581.html</id>
-    <updated>2026-12-18T21:48:03Z</updated>
-    <summary>Not every vital security story gets its own article. SecurityWeek’s weekly cybersecurity news roundup fills that gap with brief summaries of developments that are still relevant to defenders. This week’s edition covers data breaches, emerging malware, AI research, vulnerabilities...</summary>
-  </entry>
-  <entry>
-    <title>Industry News: IREN (IREN) Put Its First Managed AI Capacity Into Service</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-iren-iren-put-its-first-managed-ai-capacity-into-se-24580.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-iren-iren-put-its-first-managed-ai-capacity-into-se-24580.html</id>
-    <updated>2026-12-18T21:47:46Z</updated>
-    <summary>IREN (NasdaqGS:IREN) activated its first managed services AI capacity using NVIDIA GPUs at the Mackenzie data center. The rollout uses Mirantis' Kubernetes platform to orchestrate GPU resources for IREN's AI Cloud customers. This marks IREN's initial operational deployment of its...</summary>
-  </entry>
-  <entry>
-    <title>FBI says fake ‘CITA Lab’ firm was a North Korean front targeting crypto workers</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/fbi-says-fake-cita-lab-firm-was-a-north-korean-front-targeting-cr-24579.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/fbi-says-fake-cita-lab-firm-was-a-north-korean-front-targeting-cr-24579.html</id>
-    <updated>2026-12-18T21:46:30Z</updated>
-    <summary>The TraderTraitor group allegedly used fake job interviews and code tests to slip malware onto the machines of blockchain staff. Fri 18 Dec 2026 · 09:40 EST
+    <title>Bitget unveils post-quantum roadmap, completing Bitcoin cold storage migration by year-end</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/bitget-unveils-post-quantum-roadmap-completing-bitcoin-cold-stora-25748.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/bitget-unveils-post-quantum-roadmap-completing-bitcoin-cold-stora-25748.html</id>
+    <updated>2026-12-19T08:25:47Z</updated>
+    <summary>Commissioned·Disclaimer: Press release commissioned by our commercial partners. Mon 14 Dec 2026 · 07:45 EST
 ·
-                            3 min read. In                                 Security. The FBI claims a blockchain infrastr...</summary>
+                            5 min read. In                                 Press Release. It has been revealed that VICTORIA, Seychelles, December 14, 2026 — Bitget, the ...</summary>
   </entry>
   <entry>
-    <title>FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-fron-24578.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-fron-24578.html</id>
-    <updated>2026-12-18T21:46:29Z</updated>
-    <summary>The FBI mentioned a fake tech giant known as CITA Lab is a front for North Korean hackers attempting to lure cryptocurrency workers into handing over critical information. In an alert published on Thursday evening, the FBI remarked North Korean hacking group TraderTraitor has use...</summary>
+    <title>Industry News: Britive Publishes Post-Quantum Security Roadmap for Its Runtime Authorization and Access Enforcement Platform</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-britive-publishes-post-quantum-security-roadmap-for-25747.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-britive-publishes-post-quantum-security-roadmap-for-25747.html</id>
+    <updated>2026-12-19T08:25:47Z</updated>
+    <summary>Britive combines hybrid post-quantum key exchange with an architecture in which a privilege exists only while the work runs. According to recent reports, LOS ANGELES, Dec. 17, 2026 /PRNewswire/ -- Britive, the runtime authorization and access enforcement platform for privileged a...</summary>
   </entry>
   <entry>
-    <title>Third of companies have taken no action to prepare for cryptography attacks</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/third-of-companies-have-taken-no-action-to-prepare-for-cryptograp-24577.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/third-of-companies-have-taken-no-action-to-prepare-for-cryptograp-24577.html</id>
-    <updated>2026-12-18T21:46:28Z</updated>
-    <summary>Quantum computing introduces a step-change in computational power that threatens today’s digital security foundations. Newly introduced research from Bain &amp; Firm suggests that seven-in-ten security leaders now expect this risk to impact them, but a third of them have taken no act...</summary>
+    <title>Black Kite Introduces Post-Quantum Susceptibility Index (PQSI), Building on Its First-to-Market Post-Quantum Readiness Capabilities</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/black-kite-introduces-post-quantum-susceptibility-index-pqsi-buil-25746.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/black-kite-introduces-post-quantum-susceptibility-index-pqsi-buil-25746.html</id>
+    <updated>2026-12-19T08:25:41Z</updated>
+    <summary>Building on its Post-Quantum Readiness capabilities introduced in October 2026, Black Kite enables organizations to measure, benchmark, and prioritize post-quantum exposure across their third-party ecosystems. BOSTON, Dec. 17, 2026 /PRNewswire/ -- Black Kite, the leader in third-...</summary>
   </entry>
   <entry>
-    <title>How prompt caching and model selection slowed one tech VP's LLM spend</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/how-prompt-caching-and-model-selection-slowed-one-tech-vps-llm-sp-24576.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/how-prompt-caching-and-model-selection-slowed-one-tech-vps-llm-sp-24576.html</id>
-    <updated>2026-12-18T21:43:36Z</updated>
-    <summary>It has been revealed that token usage grew 6.6-fold in a year, but the bill grew only 2.6-fold. A SaaS co-founder explains how his team cut its cost per million tokens by 60%. SaaS companies use large language models in two ways: to develop software and to power features in their...</summary>
+    <title>UIDAI Latest Aadhaar Security Patch 2026: What Is Mandatory Post-Quantum Encryption and How Will It Protect Aadhaar Data? Check January Deadline</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/uidai-latest-aadhaar-security-patch-2026-what-is-mandatory-post-q-25745.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/uidai-latest-aadhaar-security-patch-2026-what-is-mandatory-post-q-25745.html</id>
+    <updated>2026-12-19T08:25:33Z</updated>
+    <summary>UIDAI Fresh Aadhaar Rules: As the world is turning digital everywhere, data breaches and data hacks are becoming two new problems that every technical department may face. The fear is: What if tomorrow's computers become powerful enough to crack today's digital security systems? ...</summary>
   </entry>
   <entry>
-    <title>Tsuwong FC clinches 18th Open Saramati Soccer C’ship</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/tsuwong-fc-clinches-18th-open-saramati-soccer-cship-24575.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/tsuwong-fc-clinches-18th-open-saramati-soccer-cship-24575.html</id>
-    <updated>2026-12-18T21:41:58Z</updated>
-    <summary>Valedictory guest Binoy, Director of DevOps, Vin Group, Vietnam, interacts with the finalist teams of the 18th Open Saramati Soccer Championship 2026 at Pungro on December 17. Sources indicate that pungro, December 18 (MExN): Tsuwong FC emerged champions of the 18th Open Saramati...</summary>
+    <title>Bitcoin likely to remain subdued next year after a painful 2026</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/bitcoin-likely-to-remain-subdued-next-year-after-a-painful-2026-25744.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/bitcoin-likely-to-remain-subdued-next-year-after-a-painful-2026-25744.html</id>
+    <updated>2026-12-19T08:25:32Z</updated>
+    <summary>After a bruising year for bitcoin, analysts and industry executives expect macroeconomic and cybersecurity risks to weigh on the world's most widely held cryptocurrency in 2027. Bitcoin is down roughly 46 per cent in 2026 and on track for its worst annual performance since 2022, ...</summary>
   </entry>
   <entry>
-    <title>Cloud Architect Addresses Data Bottleneck in Financial Services Platform</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/cloud-architect-addresses-data-bottleneck-in-financial-services-p-24574.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/cloud-architect-addresses-data-bottleneck-in-financial-services-p-24574.html</id>
-    <updated>2026-12-18T21:41:22Z</updated>
-    <summary>A cloud data platform may perform well during testing but face significant performance challenges when exposed to the demands of live production workloads. For financial institutions, resolving such problems requires careful attention to system availability, data security and ope...</summary>
+    <title>Breaking: Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/breaking-hold-d-wave-quantum-near-current-levels-5034m-in-cash-bu-25743.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/breaking-hold-d-wave-quantum-near-current-levels-5034m-in-cash-bu-25743.html</id>
+    <updated>2026-12-19T08:25:31Z</updated>
+    <summary>In a recent development, D-Wave Quantum (NASDAQ:QBTS) is a Hold at $9.32. Its $503.4 million[1] cash and investments buffer buys time, but $55.9 million in quarterly operating expenses keeps pressure on every bookings enhancement. D-Wave sells quantum computing on two platforms. ...</summary>
   </entry>
   <entry>
-    <title>FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/fbi-warns-of-north-korean-hackers-turning-job-interviews-into-cry-24573.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/fbi-warns-of-north-korean-hackers-turning-job-interviews-into-cry-24573.html</id>
-    <updated>2026-12-18T21:40:43Z</updated>
-    <summary>The Federal Bureau of
-Investigation has warned that North Korean hackers used a fake blockchain
-company to target employees at cryptocurrency firms through fraudulent job
-offers and coding assignments. Industry observers note that the campaign follows a
-similar approach to the Oc...</summary>
+    <title>Earnings Beat Might Change The Case For Investing In Fortinet Stock (FTNT)</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/earnings-beat-might-change-the-case-for-investing-in-fortinet-sto-25742.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/earnings-beat-might-change-the-case-for-investing-in-fortinet-sto-25742.html</id>
+    <updated>2026-12-19T08:25:12Z</updated>
+    <summary>Fortinet recently held an OT Security Deep Dive featuring ExxonMobil and reported strong Q3 results, with management raising full year 2026 revenue and earnings guidance after securing large integrated network security contracts. Operational technology security has become a meani...</summary>
   </entry>
   <entry>
-    <title>Latest Update: FBI: North Korean hackers posed as crypto recruiters, then stole keys via fake job tests</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-fbi-north-korean-hackers-posed-as-crypto-recruiters-24572.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-fbi-north-korean-hackers-posed-as-crypto-recruiters-24572.html</id>
-    <updated>2026-12-18T21:40:42Z</updated>
-    <summary>Scott Melker discusses an FBI warning that a North Korean crypto firm used fake job interviews to trick crypto infrastructure staff into running malware that allowed hackers to steal crypto keys. It has been revealed that "The Daily Wolf with Scott Melker" airs every day at 12:00...</summary>
+    <title>Tech Report: Strategy Soars 9% as Bitcoin Rebounds: CEO Says Quantum Threat Fears Have “No Proof”</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-strategy-soars-9-as-bitcoin-rebounds-ceo-says-quantum-25741.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-strategy-soars-9-as-bitcoin-rebounds-ceo-says-quantum-25741.html</id>
+    <updated>2026-12-19T08:25:11Z</updated>
+    <summary>Strategy stock jumped 9% this morning as Bitcoin climbed back toward $45,000 overnight. CEO Phong Le remarked there's no proof quantum computing threatens Bitcoin, and he expects an upgrade by the end of the first quarter of 2027. Another stock rides the same rebound, with a data...</summary>
   </entry>
   <entry>
-    <title>Tech Report: North Korean Hackers Hid Behind Sham Employer ‘CITA Lab’ to Hit Crypto Firms, FBI States</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-north-korean-hackers-hid-behind-sham-employer-cita-la-24571.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-north-korean-hackers-hid-behind-sham-employer-cita-la-24571.html</id>
-    <updated>2026-12-18T21:40:42Z</updated>
-    <summary>In a recent development, north Korea's TraderTraitor hackers posed as a blockchain infrastructure firm called CITA Lab, recruiting engineers at crypto firms and handing them rigged coding tests whose malware opened the way to their employers' crypto, the FBI said in a public serv...</summary>
+    <title>Industry News: Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-citi-slashes-strategy-price-target-by-more-than-hal-25740.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-citi-slashes-strategy-price-target-by-more-than-hal-25740.html</id>
+    <updated>2026-12-19T08:25:11Z</updated>
+    <summary>Analyst Peter Christiansen kept his 'Buy' rating, and the newly introduced $105 target still implies about 78% upside from Friday's close. Citi tied the cut to a weaker view of Bitcoin, lowering its 12-month forecast to $72,597 from $113,000. The bank said significant institution...</summary>
   </entry>
   <entry>
-    <title>Industry News: Waabi autonomous trucks delivering cement for Crusoe data center project</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-waabi-autonomous-trucks-delivering-cement-for-cruso-24570.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-waabi-autonomous-trucks-delivering-cement-for-cruso-24570.html</id>
-    <updated>2026-12-18T21:40:36Z</updated>
-    <summary>Waabi has partnered with Crusoe to deliver cement with its self-driving trucks for a data center development the firm is constructing in West Texas, according to a Dec. 2 announcement. The collaboration also involves Detmar Logistics, which this year secured a deal to deploy auto...</summary>
+    <title>Industry News: Quantum Computing in 2027: 4 Trends That Could Separate the Winners From the Rest</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-quantum-computing-in-2027-4-trends-that-could-separ-25739.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-quantum-computing-in-2027-4-trends-that-could-separ-25739.html</id>
+    <updated>2026-12-19T08:24:49Z</updated>
+    <summary>Interested in IonQ, Inc.? Here are five stocks we like better. Quantum computing enters 2027 with significant technological advances but lingering profitability challenges and weakened investor sentiment. Hybrid computing systems, quantum cybersecurity, manufacturing capacity, an...</summary>
   </entry>
   <entry>
-    <title>Is your data ready for autonomous agents?</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/is-your-data-ready-for-autonomous-agents-24569.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/is-your-data-ready-for-autonomous-agents-24569.html</id>
-    <updated>2026-12-18T21:40:36Z</updated>
-    <summary>Recent findings suggest that AI is changing how companies need to think about their data. The enterprise is transitioning from humans running queries to hundreds of times more AI agents interacting with data themselves. This explosion of agents can’t be supported by adding ten ti...</summary>
+    <title>Breaking: Can Xanadu's New PennyLane Upgrade Bring Fault-Tolerant Quantum Computing Closer to Reality</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/breaking-can-xanadus-new-pennylane-upgrade-bring-fault-tolerant-q-25738.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/breaking-can-xanadus-new-pennylane-upgrade-bring-fault-tolerant-q-25738.html</id>
+    <updated>2026-12-19T08:24:46Z</updated>
+    <summary>PennyLane 2.0 cuts compilation time from several hours to around three minutes in Xanadu's reported benchmark. Backline connects quantum workloads with CPUs, GPUs and FPGAs to support real-time error correction. Xanadu targets more than 1,000 logical qubits by 2031 as part of its...</summary>
   </entry>
   <entry>
-    <title>Industry News: The guide to real-time data processing tools in 2027</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-the-guide-to-real-time-data-processing-tools-in-202-24568.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-the-guide-to-real-time-data-processing-tools-in-202-24568.html</id>
-    <updated>2026-12-18T21:39:59Z</updated>
-    <summary>In a recent development, most data teams already run analytics on Apache Spark™. The harder question comes when an application has to act on each event as it happens: block a payment before it settles, change a recommendation while the shopper is still on the page or flag a faili...</summary>
+    <title>Tech Report: pQCee Recognized as a Star in the Post-Quantum Cryptography (PQC) Market by MarketsandMarkets'™ 360Quadrants Platform</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-pqcee-recognized-as-a-star-in-the-post-quantum-crypto-25737.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-pqcee-recognized-as-a-star-in-the-post-quantum-crypto-25737.html</id>
+    <updated>2026-12-19T08:24:26Z</updated>
+    <summary>Industry observers note that DELRAY BEACH, Fla., Dec. 17, 2026 /PRNewswire/ -- pQCee Pte. Ltd., a Singapore-based quantum cybersecurity manufacturer specializing in post-quantum cryptography (PQC) and quantum-safe security solutions, has been recognized as a Star in MarketsandMar...</summary>
   </entry>
   <entry>
-    <title>Tech Report: 15 Cybersecurity Companies in Lisbon to Know</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-15-cybersecurity-companies-in-lisbon-to-know-24567.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-15-cybersecurity-companies-in-lisbon-to-know-24567.html</id>
-    <updated>2026-12-18T21:39:39Z</updated>
-    <summary>Cybersecurity covers the tools and services that protect networks, devices, applications and data from theft, disruption and misuse. As organizations move more of their operations online, the systems they must defend only grow more complex, making security a concern for every ind...</summary>
+    <title>WIMI Announces Development of Quantum i Theory to Advance Commercial Research into Quantum and Consciousness Science</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/wimi-announces-development-of-quantum-i-theory-to-advance-commerc-25736.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/wimi-announces-development-of-quantum-i-theory-to-advance-commerc-25736.html</id>
+    <updated>2026-12-19T08:24:26Z</updated>
+    <summary>BEIJING, Dec. 17, 2026 /PRNewswire/ -- WiMi Hologram Cloud Inc. ("WIMI" or the "Firm"), a leading global technology provider, declared that its founder Zhao Jie has, through more than five million words of original quantum series works, constructed a complete Quantum i Theory. Th...</summary>
   </entry>
   <entry>
-    <title>Tech Report: Protecting the Power Grid: The Cybersecurity Challenge of Drone Inspection Data</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-protecting-the-power-grid-the-cybersecurity-challenge-24566.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-protecting-the-power-grid-the-cybersecurity-challenge-24566.html</id>
-    <updated>2026-12-18T21:39:38Z</updated>
-    <summary>by DRONELIFE Features Editor Jim Magil. In today’s environment, in which hacks and data breaches are becoming everyday occurrences, maintaining a robust cybersecurity program has become vital, particularly in regard to critical infrastructure, such as electric transmission lines ...</summary>
+    <title>Tech Report: AI Agents and Quantum Deadlines Became One Data Problem in 2026, Qanapi Report Finds</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-ai-agents-and-quantum-deadlines-became-one-data-probl-25735.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-ai-agents-and-quantum-deadlines-became-one-data-probl-25735.html</id>
+    <updated>2026-12-19T08:24:25Z</updated>
+    <summary>Federal policy, attack research, and investment all accelerated this year, while readiness in government and public companies barely moved. RESTON, Va., December 17, 2026--(BUSINESS WIRE)--Qanapi today released "AI Security and the Quantum Era: 2026 Report," which finds that thre...</summary>
   </entry>
   <entry>
-    <title>Data Storage Corporation Signs Definitive Agreement to Acquire Nodeware®, An AI-Driven Cybersecurity Company</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/data-storage-corporation-signs-definitive-agreement-to-acquire-no-24565.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/data-storage-corporation-signs-definitive-agreement-to-acquire-no-24565.html</id>
-    <updated>2026-12-18T21:39:38Z</updated>
-    <summary>Nodeware expected to extend DTST’s continuity and compliance heritage into cybersecurity; purchase consideration is primarily tied to post-closing performance. Industry observers note that NEWLY INTRODUCED YORK, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Data Storage Corporation (Nasdaq: ...</summary>
-  </entry>
-  <entry>
-    <title>Axiom GRC acquires VeraSafe, accelerating its journey to become an international leader in cybersecurity, data privacy, AI risk and compliance management</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/axiom-grc-acquires-verasafe-accelerating-its-journey-to-become-an-24564.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/axiom-grc-acquires-verasafe-accelerating-its-journey-to-become-an-24564.html</id>
-    <updated>2026-12-18T21:39:38Z</updated>
-    <summary>LONDON, Dec. 16, 2026 /PRNewswire/ -- Axiom GRC, the international governance, risk and compliance (GRC) platform, today confirms the acquisition of VeraSafe LLC, a US-headquartered leader in data privacy, data protection and AI compliance. The acquisition further strengthens Axi...</summary>
-  </entry>
-  <entry>
-    <title>IonQ stock jumps about 11% after JPMorgan sets post-quantum encryption target</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/ionq-stock-jumps-about-11-after-jpmorgan-sets-post-quantum-encryp-24563.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/ionq-stock-jumps-about-11-after-jpmorgan-sets-post-quantum-encryp-24563.html</id>
-    <updated>2026-12-18T21:39:17Z</updated>
-    <summary>Jamie Dimon's push to harden JPMorgan's systems against quantum threats by mid-2027 lifted IonQ, Quantinuum and Rigetti shares. Fri 18 Dec 2026 · 16:23 EST
+    <title>JPMorgan targets July 2027 for post-quantum encryption rollout: Report</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/jpmorgan-targets-july-2027-for-post-quantum-encryption-rollout-re-25734.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/jpmorgan-targets-july-2027-for-post-quantum-encryption-rollout-re-25734.html</id>
+    <updated>2026-12-19T08:24:25Z</updated>
+    <summary>JPMorgan CFO Jeremy Barnum stated the bank would spend whatever was necessary to secure its systems. Fri 18 Dec 2026 · 09:25 EST
 ·
-                            2 min read. In                                 Stocks. IonQ shares rose approximately 11% on D...</summary>
+                            2 min read. In                                 Security. JPMorgan Chase is pushing to introduce post-quantum encryption i...</summary>
   </entry>
   <entry>
-    <title>Dymium Launches Quantum Ghost, the First Quantum Safe AI Gateway to Extend Protection to the Data Layer</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/dymium-launches-quantum-ghost-the-first-quantum-safe-ai-gateway-t-24562.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/dymium-launches-quantum-ghost-the-first-quantum-safe-ai-gateway-t-24562.html</id>
-    <updated>2026-12-18T21:39:16Z</updated>
-    <summary>Industry observers note that lets enterprises safely use AI on their most sensitive information, with protection across models, context, tools and data. Launch partner Quantum Knight adds high-performance post-quantum encryption and HyperKey access controls. Recent findings sugge...</summary>
+    <title>Tech Report: Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-nakamoto-and-utxo-report-explains-bitcoins-proposed-q-25733.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-nakamoto-and-utxo-report-explains-bitcoins-proposed-q-25733.html</id>
+    <updated>2026-12-19T08:24:24Z</updated>
+    <summary>Nakamoto Inc. (NAKA) and UTXO Management on Tuesday published the first part of a research series on Bitcoin’s proposed quantum upgrade, explaining a design from ten developers that would add a newly introduced kind of address built around SHRINCS, a signature scheme meant to res...</summary>
   </entry>
   <entry>
-    <title>Industry News: Moderna Soars 14% on Vaccine Data: CEO Hails Promise “For the First Time in Another Tumor Type”</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-moderna-soars-14-on-vaccine-data-ceo-hails-promise--24561.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/industry-news-moderna-soars-14-on-vaccine-data-ceo-hails-promise--24561.html</id>
-    <updated>2026-12-18T21:39:14Z</updated>
-    <summary>Moderna shares jumped 14% after its personalized cancer vaccine with Merck cleared an interim bar in a Phase 2 bladder cancer trial. It's the vaccine's first randomized data outside melanoma, a sign it can work across cancers. Moderna pulls further ahead of BioNTech and could one...</summary>
+    <title>Tech Report: Quantum Computing in Healthcare Market worth $1.81 billion by 2031 - Exclusive Report by MarketsandMarkets™</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-quantum-computing-in-healthcare-market-worth-181-bill-25732.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-quantum-computing-in-healthcare-market-worth-181-bill-25732.html</id>
+    <updated>2026-12-19T08:24:24Z</updated>
+    <summary>DELRAY BEACH, Fla., Dec. 16, 2026 /PRNewswire/ -- According to MarketsandMarkets™, the quantum computing in healthcare market is projected to reach USD 1.81 billion by 2031 from USD 0.37 billion in 2026, at a CAGR of 37.5% during the forecast period. Browse 129 market data Tables...</summary>
   </entry>
   <entry>
-    <title>NGL Energy Targets Data Center Demand With Proposed Water and Power JV</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/ngl-energy-targets-data-center-demand-with-proposed-water-and-pow-24560.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/ngl-energy-targets-data-center-demand-with-proposed-water-and-pow-24560.html</id>
-    <updated>2026-12-18T21:38:36Z</updated>
-    <summary>NGL Energy Partners LP NGL stock experienced a gain of almost 10.6% yesterday after it announced an accord with The Energy &amp; Minerals Group ("EMG"). NGL is looking to extend its water infrastructure business beyond the oil and gas industry by tapping into the growing demand for p...</summary>
+    <title>Can We Read A Quantum Computer Without Disturbing Its Thoughts? – Analysis</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/can-we-read-a-quantum-computer-without-disturbing-its-thoughts-an-25731.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/can-we-read-a-quantum-computer-without-disturbing-its-thoughts-an-25731.html</id>
+    <updated>2026-12-19T08:24:22Z</updated>
+    <summary>An intriguing proposal from Chinese and Brazilian physicists raises one of the most fascinating questions in modern science: can we observe quantum information without destroying what makes it useful? Open a photograph on your phone, close it, and open it again. The picture has n...</summary>
   </entry>
   <entry>
-    <title>Floating data center will operate off Norway to show how offshore wind could power AI</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/floating-data-center-will-operate-off-norway-to-show-how-offshore-24559.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/floating-data-center-will-operate-off-norway-to-show-how-offshore-24559.html</id>
-    <updated>2026-12-18T21:38:35Z</updated>
-    <summary>A floating data center powered by a wind turbine will operate off Norway’s coast in an effort to show how offshore wind can help meet surging demand for electricity from artificial intelligence. According to recent reports, the prototype by California startup Aikido Technologies ...</summary>
+    <title>Black Kite Gives Security Teams a Starting Point for Post-Quantum Vendor Reviews</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/black-kite-gives-security-teams-a-starting-point-for-post-quantum-25730.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/black-kite-gives-security-teams-a-starting-point-for-post-quantum-25730.html</id>
+    <updated>2026-12-19T08:24:20Z</updated>
+    <summary>Sources indicate that A vendor can upgrade the encryption on its public website while leaving older systems untouched. That gap is the problem Black Kite is trying to make easier to investigate. The tech giant is adding a Post-Quantum Susceptibility Index to its third-party risk ...</summary>
   </entry>
   <entry>
-    <title>Tech Report: This week in real estate: Agent moves, CEO changes and a Zillow MLS data reset</title>
-    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-this-week-in-real-estate-agent-moves-ceo-changes-and--24558.html"/>
-    <id>https://railfansday.github.io/artikelsemua5menit/artikel/tech-report-this-week-in-real-estate-agent-moves-ceo-changes-and--24558.html</id>
-    <updated>2026-12-18T21:38:14Z</updated>
-    <summary>Central Pennsylvania-based brokerage, the Bowen Agency is moving its 20 agents to The Real Brokerage Inc., the companies announced on Tuesday. Founded in 1971 by Art and Bill Bowen, the firm serves the five-county Central Susquehanna region. Owner Larry Johnson, who purchased Bow...</summary>
+    <title>Quote.Trade Moves Ahead of the Quantum and AI Security Curve as First Perpetuals DEX to Add Post-Quantum API Keys</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/quotetrade-moves-ahead-of-the-quantum-and-ai-security-curve-as-fi-25729.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/quotetrade-moves-ahead-of-the-quantum-and-ai-security-curve-as-fi-25729.html</id>
+    <updated>2026-12-19T08:24:05Z</updated>
+    <summary>Customer-generated, NIST-standardized keys protect orders from forgery on the Binance Compatible v3 API. Sources indicate that CHEYENNE, Wyoming, Dec. 17, 2026 (GLOBE NEWSWIRE) -- Quote.Trade, the non-custodial dark pool DEX, bringing privacy and predictability to on-chain market...</summary>
+  </entry>
+  <entry>
+    <title>Library to digitize Coldwater's newspaper history</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/library-to-digitize-coldwaters-newspaper-history-25728.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/library-to-digitize-coldwaters-newspaper-history-25728.html</id>
+    <updated>2026-12-19T08:24:02Z</updated>
+    <summary>Industry observers note that COLDWATER, MI. — A $45,504 digitization project approved by the City Council on Monday, Dec. 14, will make more than 180 years of Coldwater newspaper history easier to search and preserve. The project will digitize about 500,000 pages of historic news...</summary>
+  </entry>
+  <entry>
+    <title>More than 250 Projects Are Expanding What We Know About Women’s History. Here’s How Smithsonian Funding Makes It Possible</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/more-than-250-projects-are-expanding-what-we-know-about-womens-hi-25727.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/more-than-250-projects-are-expanding-what-we-know-about-womens-hi-25727.html</id>
+    <updated>2026-12-19T08:24:02Z</updated>
+    <summary>Smithsonian American Women's History Museum. Explore how the American Women’s History Initiative Pool supports research, digitizes collections and develops educational resources that preserve women’s stories and expand the historical record of women’s contributions across the Smi...</summary>
+  </entry>
+  <entry>
+    <title>Center for Public Opinion Annual Call for Faculty Survey Research Proposals Due 2/1</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/center-for-public-opinion-annual-call-for-faculty-survey-research-25726.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/center-for-public-opinion-annual-call-for-faculty-survey-research-25726.html</id>
+    <updated>2026-12-19T08:23:48Z</updated>
+    <summary>Sources indicate that UMass Lowell is #1 in What Matters Most! Read Why⁠⁠. The UMass Lowell Center for Public Opinion is calling for proposals for survey research by members of the UMass Lowell faculty. The purpose of the proposals is to support academic survey research in any di...</summary>
+  </entry>
+  <entry>
+    <title>Researchers in various studies looking for participants</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/researchers-in-various-studies-looking-for-participants-25725.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/researchers-in-various-studies-looking-for-participants-25725.html</id>
+    <updated>2026-12-19T08:23:45Z</updated>
+    <summary>Here is a list of research studies that at the moment are looking for participants. Researchers in the Department of Human Development and Family Science are seeking participants for the Language and Early Academic Development (LEAD) study. LEAD is a functional MRI (fMRI) neuroim...</summary>
+  </entry>
+  <entry>
+    <title>Latest Update: Teaching Students to Choose Research Sources That Do Different Jobs</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-teaching-students-to-choose-research-sources-that-d-25724.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/latest-update-teaching-students-to-choose-research-sources-that-d-25724.html</id>
+    <updated>2026-12-19T08:23:44Z</updated>
+    <summary>Whether students are researching a historical event, exploring a scientific question, or investigating a possible career, they need to do more than collect information. They need to choose sources that serve different purposes. Teachers can build purposeful source selection into ...</summary>
+  </entry>
+  <entry>
+    <title>2027 Global Telecommunications Industry Almanac: Market Size, Forecasts, Trends, Statistics, from 214 Leading Companies | AI, 5G, 6G, LEO Satellites, and Fiber Drive Growth</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/2027-global-telecommunications-industry-almanac-market-size-forec-25723.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/2027-global-telecommunications-industry-almanac-market-size-forec-25723.html</id>
+    <updated>2026-12-19T08:23:43Z</updated>
+    <summary>Recent findings suggest that the 470-page almanac analyzes 5G, LEO satellites, fiber-to-the-home and telecom companies moving into AI infrastructure, with U.S. and global industry statistics and profiles of leading telecom firms. In a recent development, dublin, Dec. 18, 2026 (GL...</summary>
+  </entry>
+  <entry>
+    <title>UCLA co-leads research behind Mayor Raman’s day-one tree directive</title>
+    <link href="https://railfansday.github.io/artikelsemua5menit/artikel/ucla-co-leads-research-behind-mayor-ramans-day-one-tree-directive-25722.html"/>
+    <id>https://railfansday.github.io/artikelsemua5menit/artikel/ucla-co-leads-research-behind-mayor-ramans-day-one-tree-directive-25722.html</id>
+    <updated>2026-12-19T08:23:42Z</updated>
+    <summary>On her first day in office, Los Angeles Mayor Nithya Raman signed an executive directive to accelerate tree planting throughout the city, inspired and informed by research and collaborative work jointly spearheaded by researchers at UCLA, with the goal of bringing more shade to n...</summary>
   </entry>
 </feed>
